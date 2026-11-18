@@ -1,0 +1,19 @@
+# The Big Idea
+
+**Status:** Leaning
+
+Minecraft is great because people play it for completely different reasons. Some of us build huge things, some build farms and machines, some want the best gear and the hardest fights, some explore, collect or just hang out. Most of us do a mix.
+
+The trouble is that vanilla only really has one long-term goal: get Diamond and Netherite gear and kill the Dragon. Once you're done with that, there's not much pulling you back, and if you're not into that path you can fall behind.
+
+Super Awesome Craft tries to fix that.
+
+## The rules we're designing by
+
+1. **It still feels like Minecraft.** Mining, crafting, building and fighting work the way you expect. If you know vanilla, you know how to start.
+2. **Comfort is cheap, power is earned.** Good tools, durability, storage and getting around should come early, and you shouldn't need to fight anything for them. Builders shouldn't have to grind combat gear just to build comfortably. Combat power comes from beating challenges. See [Gear and Comfort](Gear-and-Comfort).
+3. **Progress is yours, and others can help you catch up.** Your progress is your own. When someone on the server beats a big challenge, it becomes easier for everyone else, but nobody is forced to keep up. See [Eras](Eras).
+4. **Dungeons, not boring boss arenas.** Big challenges are dungeons full of enemies, ending in a final fight in a room built for it. No trapping bosses in bedrock. See [Eras](Eras).
+5. **Every playstyle has something that matters.** Big builds, settlements, collecting and long grinds should all count for something.
+6. **Nothing wrecks your builds.** No challenge or raid ever breaks player-placed blocks.
+7. **Farms and redstone keep working.** Anything contraptions depend on stays exactly like vanilla. When we want something different, we add a new version next to the old one.
