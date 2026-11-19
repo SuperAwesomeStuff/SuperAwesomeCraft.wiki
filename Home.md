@@ -2,7 +2,7 @@
 
 Super Awesome Craft is a big rework of Minecraft we're building for our server. It still **feels like Minecraft**: you punch trees, mine, build and fight the same way. What changes is **what you're working toward** and **why you'd keep logging in** after the first week.
 
-You don't need to install anything to play. You'll join with normal Minecraft, and the server handles the rest.
+To play, you'll install a modpack through a launcher like the Modrinth App or Prism Launcher. It's a one-click install, and it updates itself.
 
 ## We want your ideas
 
