@@ -19,13 +19,13 @@ That also makes combat gear about being **strong**, not just comfortable.
 
 XP is gone. No XP bar, no orbs, nothing costs levels. No more AFK-ing at an XP farm just so you can enchant.
 
-## No more durability (Idea)
+## No more durability (Decided)
 
 Tools, weapons and armor **never break**. That means no Mending, no Unbreaking, and no repairing at the anvil.
 
-Terraria works this way and it's fine. The catch is that ores might stop mattering as much, so other things (upgrades, enchanting, building towns) would need to use them up instead. **What do you think?**
+Terraria works this way and it's fine. Ores still matter because upgrades, enchanting and building towns use them up.
 
-## Tools that level up (Leaning)
+## Tools that level up (Decided)
 
 Instead of a separate skills system, **your tools get better the more you use them**.
 

@@ -5,7 +5,7 @@
 | **Era** | A stage of the game with its own area, materials and gear. See [Eras](Eras). |
 | **Era Gate** | The dungeon at the end of an Era. Clearing it unlocks the next Era for you. |
 | **Final fight** | The last fight of an Era Gate, in an arena built into the dungeon. |
-| **Catch-up** | Once anyone clears an Era Gate, that Era gets easier for everyone else. |
+| **Shared progress** | Once anyone clears an Era Gate, the next dimension opens for everyone. |
 | **Comfort** | Quality-of-life gear and tools. Cheap and early. See [Gear and Comfort](Gear-and-Comfort). |
 | **Technique** | A toggleable trick a levelled tool can do, like mining a whole ore vein. |
 | **Codex** | Your permanent list of Techniques and recipes you've learned. |
