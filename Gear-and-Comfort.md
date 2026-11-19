@@ -17,7 +17,7 @@ That also makes combat gear about being **strong**, not just comfortable.
 
 ## No more XP (Decided)
 
-XP is gone. No XP bar, no orbs, nothing costs levels. No more AFK-ing at an XP farm just so you can enchant.
+XP is gone. No XP bar, no orbs, nothing costs levels. No more AFK-ing at an XP farm just so you can enchant. The anvil is just for renaming things now, and it's free.
 
 ## No more durability (Decided)
 
@@ -42,7 +42,7 @@ Inspired by a mod called Ascendant Arcana:
 
 - **No random rolls.** Each enchantment level has a fixed recipe of materials. Higher levels need stuff from later Eras.
 - **Every item has a capacity**, a limit on how much enchanting it can hold. You pick what matters to you instead of stacking everything on one item.
-- Raw stats (speed, damage, protection) come from **upgrade parts** you fit at the smithing table instead.
+- Raw stats (speed, damage, protection) come from **Augments** you fit at the smithing table instead.
 - A **library of enchanted books** on Chiseled Bookshelves makes your enchanting table stronger, so collecting books is a project that pays off.
 
 ## Gear choices

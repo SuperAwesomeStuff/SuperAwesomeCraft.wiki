@@ -6,8 +6,10 @@ Instead of one ladder ending at the Dragon, the game is split into a handful of 
 
 ## How an Era works
 
-- Each Era ends with an **Era Gate**: a **dungeon** full of enemies and traps, ending in a **final fight** in an arena built into the dungeon.
-- Clearing a Gate opens the **next Era for everyone**: a new dimension to explore, new materials, new gear, new trades.
+- Each Era ends at a **Stronghold**: a **dungeon** full of enemies and traps, ending in a **final fight** in an arena built into it. They're named for where they lead: the **Nether Stronghold** holds the first portal to the Nether, and so on.
+- Win the final fight and the Stronghold's **portal opens** for everyone: a new dimension to explore, new materials, new gear.
+- Inside the new dimension, gather materials to **build your own portals** back home, so you don't have to trek back to the Stronghold every time.
+- There are **several Strongholds** of each kind in the world, placed in ways you can learn to predict. Want to fight one again? Find another, or perform a **ritual** to reset a cleared one (like respawning the Ender Dragon). Loot is rolled for each player.
 - Final fights happen where the dungeon puts them. You can't drag them somewhere easier. (Looking at you, Wither.)
 
 ## One Era per dimension (Decided)
@@ -19,7 +21,7 @@ The current idea is that each Era is a **dimension**:
 3. ☁️ **A new sky dimension** (think the Aether)
 4. 🌌 **The End**, rebuilt as a real dungeon with a proper final fight, not just the Dragon
 
-Each one has its own ores, its own tier of tools, and its own Era Gate.
+Each one has its own ores, its own tier of tools, and its own Stronghold.
 
 ## Extra hearts (Idea)
 
@@ -31,7 +33,9 @@ Each Era's **new** ores and dungeon walls need that Era's tools to mine, like pi
 
 ## Progress is shared
 
-Clearing an Era Gate gives you what you need to **open a portal to the next dimension**. Once that portal exists, **anyone can go through it and do anything there.** No "you haven't unlocked this yet".
+Once a portal to a new dimension exists, **anyone can go through it and do anything there.** No "you haven't unlocked this yet".
+
+Once the world has opened a new Era, **villagers start trading that dimension's materials**, and anyone who's been there can bring stuff back for friends.
 
 So if your friends say "come check this out", you just go. And if you'd rather build than fight, you can skip the dungeons and still visit every dimension. See [Gear and Comfort](Gear-and-Comfort).
 
