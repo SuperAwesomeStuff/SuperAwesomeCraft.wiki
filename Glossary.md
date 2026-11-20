@@ -10,7 +10,7 @@
 | **Technique** | A toggleable trick a levelled tool can do, like mining a whole ore vein. |
 | **Codex** | Your permanent list of Techniques and recipes you've learned. |
 | **Mastery** | What you get for maxing a tool type: new tools of that type start ahead. |
-| **Augment** | A part you slot into gear for raw stats like speed or protection. |
+| **Augment** | A part you slot into gear for raw stats like speed or protection. Might get cut. |
 | **Capacity** | How much enchanting an item can hold. |
 | **Power** | Combat gear and extra hearts. Earned through Eras. |
 | **Settlement** | A player-built town that villagers move into. See [Settlements and Raids](Settlements-and-Raids). |
