@@ -23,7 +23,7 @@ XP is gone. No XP bar, no orbs, nothing costs levels. No more AFK-ing at an XP f
 
 Tools, weapons and armor **wear out but never break**. At zero they just stop working until you fix them, so you never lose anything.
 
-- **Fixing is easy.** Put the item in a crafting grid with the material it's made of. Each one fixes half. Netherite gear uses diamonds. The item's tooltip tells you what repairs it. Free, no XP, no anvil.
+- **Fixing is easy.** Put the item in a crafting grid with the material it's made of. Each one fixes half. Netherite gear uses diamonds. The item's tooltip tells you what repairs it (bows use string, tridents prismarine shards, shields iron). Free, no XP, no anvil.
 - **Unbreaking is back**, so you repair less often.
 - **No Mending.** Repairs are cheap enough that you won't miss it.
 
@@ -49,7 +49,7 @@ Enchanting is how you **shape your gear to how you play**. It's built on what we
 - **Changed your mind?** Take an enchantment off at the table to free the slot. You lose what you paid for it.
 - **Mix and match.** Sharpness, Smite and the other damage enchantments can go on the same sword, and the different Protections on the same armour, as long as you have the slots.
 - **Villagers can sell the basics**, but never Blaze Rods, Shulker Shells, combat or loot books, or enchanted gear.
-- **Found books still help.** Apply one at the table for free, though it still uses a slot. Found books never go above level III.
+- **Found books are free levels.** Put an enchanted book in a material slot and it pays for one level of its enchantment, then loses that level. A Sharpness III book gives you three free levels.
 - **New enchantments**, each doing something no old one does:
   - **Excavating** digs 3×3 and **Felling** chops a whole tree (crouch to break just one block).
   - **Reach** on chestplates (place and break blocks further away; doesn't help in fights), **Magnetism** (your drops fly to you), **Smelting** (sand comes out as glass), **Harvesting** (hoes till 3×3 and replant crops), **Step Assist** (walk up blocks).
