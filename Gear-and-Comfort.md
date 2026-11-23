@@ -23,7 +23,7 @@ XP is gone. No XP bar, no orbs, nothing costs levels. No more AFK-ing at an XP f
 
 Tools, weapons and armor **wear out but never break**. At zero they just stop working until you fix them, so you never lose anything.
 
-- **Fixing is easy.** Put the item in a crafting grid with the material it's made of. Each one fixes half. Netherite gear uses diamonds. Free, no XP, no anvil.
+- **Fixing is easy.** Put the item in a crafting grid with the material it's made of. Each one fixes half. Netherite gear uses diamonds. The item's tooltip tells you what repairs it. Free, no XP, no anvil.
 - **Unbreaking is back**, so you repair less often.
 - **No Mending.** Repairs are cheap enough that you won't miss it.
 
@@ -32,7 +32,7 @@ Tools, weapons and armor **wear out but never break**. At zero they just stop wo
 Enchanting is how you **shape your gear to how you play**. It's built on what went wrong last time: everyone maxed out in a few hours, everyone ended up with the same gear, and you could just buy it all from Villagers.
 
 - **It starts early.** The enchanting table is the normal recipe with amethyst blocks instead of obsidian and lapis instead of diamonds.
-- **Everything happens at the table.** Put your item in, pick an enchantment, see exactly what it costs, pay. No random rolls.
+- **Everything happens at the table.** Put your item in, pick an enchantment from the list, put its materials in the two slots, and press Enchant. No random rolls.
 - **Every enchantment takes one slot**, whatever its level. Better materials have more slots:
 
   | Material | Slots |
