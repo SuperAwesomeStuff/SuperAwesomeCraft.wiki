@@ -23,7 +23,7 @@ XP is gone. No XP bar, no orbs, nothing costs levels. No more AFK-ing at an XP f
 
 Tools, weapons and armor **wear out but never break**. At zero they just stop working until you fix them, so you never lose anything.
 
-- **Fixing is easy.** Put the item in a crafting grid with the material it's made of. Each one fixes half. Free, no XP, no anvil.
+- **Fixing is easy.** Put the item in a crafting grid with the material it's made of. Each one fixes half. Netherite gear uses diamonds. Free, no XP, no anvil.
 - **Unbreaking is back**, so you repair less often.
 - **No Mending.** Repairs are cheap enough that you won't miss it.
 
@@ -31,7 +31,7 @@ Tools, weapons and armor **wear out but never break**. At zero they just stop wo
 
 Enchanting is how you **shape your gear to how you play**. It's built on what went wrong last time: everyone maxed out in a few hours, everyone ended up with the same gear, and you could just buy it all from Villagers.
 
-- **It starts early.** The enchanting table is a book, 2 lapis and 4 amethyst blocks. No diamonds, no obsidian.
+- **It starts early.** The enchanting table is the normal recipe with amethyst blocks instead of obsidian and lapis instead of diamonds.
 - **Everything happens at the table.** Put your item in, pick an enchantment, see exactly what it costs, pay. No random rolls.
 - **Every enchantment takes one slot**, whatever its level. Better materials have more slots:
 
@@ -47,12 +47,12 @@ Enchanting is how you **shape your gear to how you play**. It's built on what we
 - **Levels IV and V also need 4 Blaze Rods each**, so the very best levels wait for the Nether.
 - **Three upgrades add a slot each**, once per item: a Diamond Block with a Gold Block, a Nether Star, and 4 Shulker Shells from the End.
 - **Changed your mind?** Take an enchantment off at the table to free the slot. You lose what you paid for it.
-- **Mix and match, up to a shared limit.** Damage enchantments on one weapon add up to at most 5 levels, so Sharpness V or Sharpness III + Smite I + Bane of Arthropods I. The Protections on one armour piece add up to at most 4, so Protection IV or Protection II + Blast Protection II. Each one still takes a slot.
+- **Mix and match.** Sharpness, Smite and the other damage enchantments can go on the same sword, and the different Protections on the same armour, as long as you have the slots.
 - **Villagers can sell the basics**, but never Blaze Rods, Shulker Shells, combat or loot books, or enchanted gear.
 - **Found books still help.** Apply one at the table for free, though it still uses a slot. Found books never go above level III.
 - **New enchantments**, each doing something no old one does:
   - **Excavating** digs 3×3 and **Felling** chops a whole tree (crouch to break just one block).
-  - **Reach** (place and break further away), **Magnetism** (your drops fly to you), **Smelting** (sand comes out as glass), **Harvesting** (hoes till 3×3 and replant crops), **Step Assist** (walk up blocks).
+  - **Reach** on chestplates (place and break blocks further away; doesn't help in fights), **Magnetism** (your drops fly to you), **Smelting** (sand comes out as glass), **Harvesting** (hoes till 3×3 and replant crops), **Step Assist** (walk up blocks).
   - **Beheading** (mob heads), **Bane of Illagers**, **Frost Aspect** (slows instead of burns), **Rebounding** (armour that knocks attackers away) and **Bulwark** (shields).
 - **Old names where it's the same thing.** Breach, the mace's armour piercing, can go on swords and axes too.
 - **Found books still help.** Apply one at the table for free, though it still uses a slot.
