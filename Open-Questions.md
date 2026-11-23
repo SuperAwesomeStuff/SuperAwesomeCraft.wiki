@@ -15,7 +15,7 @@ These are the big things we haven't figured out. **This is where your input matt
 6. What should the **glider** (the step between horse and Elytra) be?
 7. Should raids be **opt-in** for towns that don't want them?
 8. What should replace Emeralds as the way people trade?
-9. What **Techniques** do you want your tools to unlock? Builder tools especially.
+9. What **builder tools** would make big projects easier?
 10. What should the **sky dimension** be like?
 11. Where should tool and armor **stats** come from? See [Gear and Comfort](Gear-and-Comfort).
 12. Do you want **PvP** or minigame spaces? How would they work without ruining things for people who don't?
