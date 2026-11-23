@@ -53,7 +53,7 @@ Enchanting is how you **shape your gear to how you play**. It's built on what we
 - **New enchantments**, each doing something no old one does:
   - **Excavating** digs 3×3 and **Felling** chops a whole tree (crouch to break just one block).
   - **Reach** on chestplates (place and break blocks further away; doesn't help in fights), **Magnetism** (your drops fly to you), **Smelting** (sand comes out as glass), **Harvesting** (hoes till 3×3 and replant crops), **Step Assist** (walk up blocks).
-  - **Beheading** (mob heads), **Bane of Illagers**, **Frost Aspect** (slows instead of burns), **Rebounding** (armour that knocks attackers away) and **Bulwark** (shields).
+  - **Beheading** (mob heads; works on every mob if you also run the Vanilla Tweaks *More Mob Heads* pack), **Bane of Illagers**, **Frost Aspect** (slows instead of burns), **Rebounding** (armour that knocks attackers away) and **Bulwark** (shields).
 - **Old names where it's the same thing.** Breach, the mace's armour piercing, can go on swords and axes too.
 - **Found books still help.** Apply one at the table for free, though it still uses a slot.
 
