@@ -8,8 +8,7 @@
 | **Shared progress** | Progress you can see and touch: once anyone clears a Stronghold, its portal is there for everyone. Nothing unlocks invisibly. |
 | **Comfort** | Quality-of-life gear and tools. Cheap and early. See [Gear and Comfort](Gear-and-Comfort). |
 | **Augment** | A part you slot into gear for raw stats like speed or protection. Might get cut. |
-| **Upgrade slot** | Room on an item for stat enchantments like Efficiency or Sharpness. Each level uses one. Better materials have more. |
-| **Ability slot** | Room on an item for one game-changing enchantment, like Silk Touch, Fortune or 3×3 digging. Most items have one. |
+| **Slot** | Room on an item for one enchantment, at any level. Better materials have more. |
 | **Power** | Combat gear and extra hearts. Earned through Eras. |
 | **Settlement** | A player-built town that villagers move into. See [Settlements and Raids](Settlements-and-Raids). |
 | **Prosperity** | How developed a Settlement is. Unlocks trades and services. |

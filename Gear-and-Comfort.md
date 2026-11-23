@@ -33,12 +33,23 @@ Enchanting is how you **shape your gear to how you play**. It's built on what we
 
 - **It starts early.** The enchanting table is a book, 2 lapis and 4 amethyst blocks. No diamonds, no obsidian.
 - **Everything happens at the table.** Put your item in, pick an enchantment, see exactly what it costs, pay. No random rolls.
-- **Every item has limited room.** Stat enchantments like Efficiency or Sharpness use **upgrade slots**, one per level. Game-changing ones like Silk Touch, Fortune or 3×3 digging use the **ability slot**, and most items only have one. So you choose: Silk Touch pick or Fortune pick?
-- **Better materials, more room.** A diamond pick has more slots than an iron one, and Netherite more again. Each new dimension also has a rare way to add one more slot.
+- **Every enchantment takes one slot**, whatever its level. Better materials have more slots:
+
+  | Material | Slots |
+  | --- | --- |
+  | Wood, stone, gold, leather | 1 |
+  | Copper, iron, chainmail, bow, crossbow, shield, fishing rod | 2 |
+  | Diamond, trident, mace | 3 |
+  | Netherite | 4 |
+
+  A diamond pick fits Efficiency, Unbreaking, and then your choice: Silk Touch, Fortune or 3×3 digging?
+- **Each level costs a pile of one material.** 32 of something common (redstone for Efficiency, amethyst for Sharpness, lapis for Fortune, iron for Unbreaking) or 4 of something rare (diamonds for 3×3 digging).
+- **Levels IV and V also need 4 Blaze Rods each**, so the very best levels wait for the Nether.
+- **Three upgrades add a slot each**, once per item: a Diamond Block with a Gold Block, a Nether Star, and 4 Shulker Shells from the End.
 - **Changed your mind?** Take an enchantment off at the table to free the slot. You lose what you paid for it.
-- **Mix and match.** Sharpness, Smite and the other damage enchantments can go on the same sword, and the different Protections on the same armour, as long as you have the slots. A bit of Sharpness and a lot of Smite makes a great Nether sword; Blast Protection on every piece makes a creeper-proof mining set.
-- **Higher levels need stuff from further away.** Low levels use common materials. The best levels need materials from later dimensions.
-- **Comfort is cheap.** Efficiency, Silk Touch and Unbreaking only need early materials, and Librarians sell comfort books. Combat and loot enchantments can't be bought.
+- **Mix and match, up to a shared limit.** Damage enchantments on one weapon add up to at most 5 levels, so Sharpness V or Sharpness III + Smite I + Bane of Arthropods I. The Protections on one armour piece add up to at most 4, so Protection IV or Protection II + Blast Protection II. Each one still takes a slot.
+- **Villagers can sell the basics**, but never Blaze Rods, Shulker Shells, combat or loot books, or enchanted gear.
+- **Found books still help.** Apply one at the table for free, though it still uses a slot. Found books never go above level III.
 - **New enchantments**, each doing something no old one does:
   - **Excavating** digs 3×3 and **Felling** chops a whole tree (crouch to break just one block).
   - **Reach** (place and break further away), **Magnetism** (your drops fly to you), **Smelting** (sand comes out as glass), **Harvesting** (hoes till 3×3 and replant crops), **Step Assist** (walk up blocks).
