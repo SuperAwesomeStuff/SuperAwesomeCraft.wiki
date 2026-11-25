@@ -43,8 +43,9 @@ Enchanting is how you **shape your gear to how you play**. It's built on what we
   | Netherite | 4 |
 
   A diamond pick fits Efficiency, Unbreaking, and then your choice: Silk Touch, Fortune or 3×3 digging?
-- **Each level costs a pile of one material.** 32 of something common (redstone for Efficiency, amethyst for Sharpness, lapis for Fortune, iron for Unbreaking) or 4 of something rare (diamonds for 3×3 digging).
-- **Levels IV and V also need 4 Blaze Rods each**, so the very best levels wait for the Nether.
+- **Each enchantment has one material, and each level costs more.** Level I is 16, level II is 32, level III is 48, and so on (redstone for Efficiency, amethyst for Sharpness, lapis for Fortune, copper for Unbreaking). A few rare ones cost 4 per level instead (blaze rods for Fire Aspect, TNT for 3×3 digging).
+- **Levels IV and V also need 4 Blaze Rods each**, so the very best levels wait for the Nether. Efficiency doesn't, so fast mining never waits on the Nether.
+- **Fortune III is all Overworld:** 96 lapis in total.
 - **Three upgrades add a slot each**, once per item: a Diamond Block with a Gold Block, a Nether Star, and 4 Shulker Shells from the End.
 - **Changed your mind?** Take an enchantment off at the table to free the slot. You lose what you paid for it.
 - **Mix and match.** Sharpness, Smite and the other damage enchantments can go on the same sword, and the different Protections on the same armour, as long as you have the slots.
