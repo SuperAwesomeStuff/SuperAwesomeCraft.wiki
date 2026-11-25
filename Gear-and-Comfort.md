@@ -17,7 +17,7 @@ That also makes combat gear about being **strong**, not just comfortable.
 
 ## No more XP (Decided)
 
-XP is gone. No XP bar, no orbs, nothing costs levels. No more AFK-ing at an XP farm just so you can enchant. The anvil is just for renaming things now, and it's free.
+XP is gone. No XP bar, no orbs, nothing costs levels. No more AFK-ing at an XP farm just so you can enchant. The anvil is free now, and only does two things: renaming, and combining two enchanted books (two level I books make a level II).
 
 ## Durability, but it's never a big deal (Leaning)
 
@@ -46,15 +46,15 @@ Enchanting is how you **shape your gear to how you play**. It's built on what we
 - **Each enchantment has one material, and each level costs more** ([full list](Enchanting-Recipes)). Level I is 16, level II is 32, level III is 48, and so on (redstone for Efficiency, amethyst for Sharpness, lapis for Fortune, copper for Unbreaking). A few rare ones cost 4 per level instead (blaze rods for Fire Aspect, TNT for 3×3 digging).
 - **Levels IV and V also need 4 Blaze Rods each**, so the very best levels wait for the Nether. Efficiency doesn't, so fast mining never waits on the Nether.
 - **Fortune III is all Overworld:** 96 lapis in total.
-- **Three upgrades add a slot each**, once per item: a Diamond Block with a Gold Block, a Wither Skeleton Skull from the Nether, and a Chorus Flower from the End.
+- **Three upgrades add a slot each**, once per item: a Diamond Block with a Gold Block, a Wither Skeleton Skull from the Nether, and 4 Shulker Shells from the End.
 - **Changed your mind?** Take an enchantment off at the table to free the slot. You lose what you paid for it.
 - **Mix and match.** Sharpness, Smite and the other damage enchantments can go on the same sword, and the different Protections on the same armour, as long as you have the slots.
-- **Villagers can sell the basics**, but never Blaze Rods, Wither Skeleton Skulls, Chorus Flowers, combat or loot books, or enchanted gear.
-- **Found books are free levels.** Put an enchanted book in a material slot and it pays for one level of its enchantment, then loses that level. A Sharpness III book gives you three free levels.
+- **Villagers can sell the basics**, but never Blaze Rods, Wither Skeleton Skulls, Shulker Shells, combat or loot books, or enchanted gear.
+- **Found books are free levels.** Put an enchanted book in a material slot and it pays for one level of its enchantment, then loses that level. **A book only pays up to its own level:** to take a pick from Unbreaking I to Unbreaking II, you need an Unbreaking II (or better) book. So a cheap Efficiency I book can't pay for Efficiency V.
 - **New enchantments**, each doing something no old one does:
-  - **Excavating** digs 3×3 and **Felling** chops a whole tree (crouch to break just one block).
-  - **Reach** on chestplates (place and break blocks further away; doesn't help in fights), **Magnetism** (your drops fly to you; not in the test build yet), **Smelting** (sand comes out as glass), **Harvesting** (hoes till 3×3 and replant crops; not in the test build yet), **Step Assist** (walk up blocks).
-  - **Beheading** (mob heads; works on every mob if you also run the Vanilla Tweaks *More Mob Heads* pack), **Bane of Illagers**, **Frost Aspect** (slows instead of burns), **Rebounding** (armour that knocks attackers away) and **Bulwark** (shields).
+  - **Excavating** digs 3×3 (a bit slower, unless you're fast enough to mine instantly anyway) and **Felling** chops a whole tree (crouch to break just one block).
+  - **Reach** on chestplates (place and break blocks further away; doesn't help in fights), **Magnetism** (what you mine or kill goes straight into your inventory), **Smelting** (sand comes out as glass), **Harvesting** (hoes till 3×3, and right-clicking a ripe crop harvests and replants it), **Step Assist** (walk up blocks).
+  - **Beheading** (mob heads; works on every mob if you also run the Vanilla Tweaks *More Mob Heads* pack), **Bane of Illagers**, **Frost Aspect** (slows instead of burns), **Rebounding** (armour that knocks attackers away) and **Bulwark** (shields: less knockback, and a chance to disarm whoever you block).
 - **Old names where it's the same thing.** Breach, the mace's armour piercing, can go on swords and axes too.
 
 Enchanting went through several designs before this one. See [Retired Enchanting Designs](Retired-Enchanting-Designs) for what we tried.
