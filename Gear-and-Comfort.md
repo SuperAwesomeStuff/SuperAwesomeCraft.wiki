@@ -50,7 +50,7 @@ Enchanting is how you **shape your gear to how you play**. It's built on what we
 - **Changed your mind?** Take an enchantment off at the table to free the slot. You lose what you paid for it.
 - **Mix and match.** Sharpness, Smite and the other damage enchantments can go on the same sword, and the different Protections on the same armour, as long as you have the slots.
 - **Villagers can sell the basics**, but never Blaze Rods, Wither Skeleton Skulls, Shulker Shells, combat or loot books, or enchanted gear.
-- **Found books are free levels.** Put an enchanted book in a material slot and it pays for one level of its enchantment, then loses that level. **A book only pays up to its own level:** to take a pick from Unbreaking I to Unbreaking II, you need an Unbreaking II (or better) book. So a cheap Efficiency I book can't pay for Efficiency V.
+- **Found books are shortcuts.** Put an enchanted book in a material slot and it takes that enchantment straight up to the book's level, for free. A Sharpness III book takes your sword to Sharpness III in one go. It only helps if the book is a higher level than your gear, and levels IV and V still need their Blaze Rods.
 - **New enchantments**, each doing something no old one does:
   - **Excavating** digs 3×3 (a bit slower, unless you're fast enough to mine instantly anyway) and **Felling** chops a whole tree (crouch to break just one block).
   - **Reach** on chestplates (place and break blocks further away; doesn't help in fights), **Magnetism** (what you mine or kill goes straight into your inventory), **Smelting** (sand comes out as glass), **Harvesting** (hoes till 3×3, and right-clicking a ripe crop harvests and replants it), **Step Assist** (walk up blocks).

@@ -7,7 +7,7 @@
 - **Most enchantments get pricier each level.** Level I costs 16 of its material, and every level after costs 16 more: 16, 32, 48, 64, 80.
 - **A few use something rare** and cost a flat 4 per level.
 - **Levels IV and V also need 4 Blaze Rods each.** Efficiency is the exception.
-- **Found enchanted books** pay for one level each, up to the book's own level. Put the book in a material slot instead of the material.
+- **Found enchanted books** take an enchantment straight up to the book's level. Put the book in a material slot instead of the materials. Levels IV and V still need their Blaze Rods.
 - **Books combine at the anvil** for free: two level I books make a level II book.
 
 Example: Sharpness V costs 16 + 32 + 48 + 64 + 80 = 240 Amethyst Shards, plus 8 Blaze Rods for levels IV and V.
