@@ -23,7 +23,7 @@ XP is gone. No XP bar, no orbs, nothing costs levels. No more AFK-ing at an XP f
 
 Tools, weapons and armor **wear out but never break**. At zero they just stop working until you fix them, so you never lose anything.
 
-- **Fixing is easy.** Put the item in a crafting grid with the material it's made of. Each one fixes half. Netherite gear uses diamonds. The item's tooltip tells you what repairs it (bows use string, tridents prismarine shards, shields iron). Free, no XP, no anvil.
+- **Fixing is easy.** Put the item in a crafting grid with the material it's made of. Each one fixes half. Netherite gear uses diamonds. The item's tooltip tells you what repairs it (bows use string, tridents prismarine shards, shields iron, elytra popped chorus fruit). Free, no XP, no anvil.
 - **Unbreaking is back**, so you repair less often.
 - **No Mending.** Repairs are cheap enough that you won't miss it.
 
@@ -46,10 +46,10 @@ Enchanting is how you **shape your gear to how you play**. It's built on what we
 - **Each enchantment has one material, and each level costs more.** Level I is 16, level II is 32, level III is 48, and so on (redstone for Efficiency, amethyst for Sharpness, lapis for Fortune, copper for Unbreaking). A few rare ones cost 4 per level instead (blaze rods for Fire Aspect, TNT for 3×3 digging).
 - **Levels IV and V also need 4 Blaze Rods each**, so the very best levels wait for the Nether. Efficiency doesn't, so fast mining never waits on the Nether.
 - **Fortune III is all Overworld:** 96 lapis in total.
-- **Three upgrades add a slot each**, once per item: a Diamond Block with a Gold Block, a Nether Star, and 4 Shulker Shells from the End.
+- **Three upgrades add a slot each**, once per item: a Diamond Block with a Gold Block, a Wither Skeleton Skull from the Nether, and a Chorus Flower from the End.
 - **Changed your mind?** Take an enchantment off at the table to free the slot. You lose what you paid for it.
 - **Mix and match.** Sharpness, Smite and the other damage enchantments can go on the same sword, and the different Protections on the same armour, as long as you have the slots.
-- **Villagers can sell the basics**, but never Blaze Rods, Shulker Shells, combat or loot books, or enchanted gear.
+- **Villagers can sell the basics**, but never Blaze Rods, Wither Skeleton Skulls, Chorus Flowers, combat or loot books, or enchanted gear.
 - **Found books are free levels.** Put an enchanted book in a material slot and it pays for one level of its enchantment, then loses that level. A Sharpness III book gives you three free levels.
 - **New enchantments**, each doing something no old one does:
   - **Excavating** digs 3×3 and **Felling** chops a whole tree (crouch to break just one block).
