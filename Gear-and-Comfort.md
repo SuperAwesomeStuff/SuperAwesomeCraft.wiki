@@ -53,7 +53,7 @@ Enchanting is how you **shape your gear to how you play**. It's built on what we
 - **Found books are shortcuts.** Put an enchanted book in a material slot and it takes that enchantment straight up to the book's level, for free. A Sharpness III book takes your sword to Sharpness III in one go. It only helps if the book is a higher level than your gear, and levels IV and V still need their Blaze Rods.
 - **New enchantments**, each doing something no old one does:
   - **Excavating** digs 3×3 (a bit slower, unless you're fast enough to mine instantly anyway) and **Felling** chops a whole tree (crouch to break just one block).
-  - **Reach** on chestplates (place and break blocks further away; doesn't help in fights), **Magnetism** (what you mine or kill goes straight into your inventory), **Smelting** (sand comes out as glass), **Harvesting** (hoes till 3×3, and right-clicking a ripe crop harvests and replants it), **Step Assist** (walk up blocks).
+  - **Reach** on chestplates (place and break blocks further away; doesn't help in fights), **Magnetism** (what you mine or kill goes straight into your inventory), **Smelting** (sand comes out as glass), **Harvesting** (your hoe works 3×3: it mines hay, leaves and moss 3×3, tills 3×3, and right-clicking ripe crops harvests and replants the 3×3), **Step Assist** (walk up blocks).
   - **Beheading** (mob heads; works on every mob if you also run the Vanilla Tweaks *More Mob Heads* pack), **Bane of Illagers**, **Frost Aspect** (slows instead of burns), **Rebounding** (armour that knocks attackers away) and **Bulwark** (shields: less knockback, and a chance to disarm whoever you block).
 - **Old names where it's the same thing.** Breach, the mace's armour piercing, can go on swords and axes too.
 
