@@ -1,6 +1,6 @@
 # Gear and Comfort
 
-**Status:** Leaning. Apart from no XP, everything about gear is an early draft and could change a lot before the first playtest.
+**Status:** Leaning. Apart from no XP, everything about gear could still change after the first playtest. Enchanting, durability and repair are in the [test build](Playing-the-Test-Build).
 
 Gear is split into two kinds.
 
@@ -43,7 +43,7 @@ Enchanting is how you **shape your gear to how you play**. It's built on what we
   | Netherite | 4 |
 
   A diamond pick fits Efficiency, Unbreaking, and then your choice: Silk Touch, Fortune or 3×3 digging?
-- **Each enchantment has one material, and each level costs more.** Level I is 16, level II is 32, level III is 48, and so on (redstone for Efficiency, amethyst for Sharpness, lapis for Fortune, copper for Unbreaking). A few rare ones cost 4 per level instead (blaze rods for Fire Aspect, TNT for 3×3 digging).
+- **Each enchantment has one material, and each level costs more** ([full list](Enchanting-Recipes)). Level I is 16, level II is 32, level III is 48, and so on (redstone for Efficiency, amethyst for Sharpness, lapis for Fortune, copper for Unbreaking). A few rare ones cost 4 per level instead (blaze rods for Fire Aspect, TNT for 3×3 digging).
 - **Levels IV and V also need 4 Blaze Rods each**, so the very best levels wait for the Nether. Efficiency doesn't, so fast mining never waits on the Nether.
 - **Fortune III is all Overworld:** 96 lapis in total.
 - **Three upgrades add a slot each**, once per item: a Diamond Block with a Gold Block, a Wither Skeleton Skull from the Nether, and a Chorus Flower from the End.
@@ -53,10 +53,11 @@ Enchanting is how you **shape your gear to how you play**. It's built on what we
 - **Found books are free levels.** Put an enchanted book in a material slot and it pays for one level of its enchantment, then loses that level. A Sharpness III book gives you three free levels.
 - **New enchantments**, each doing something no old one does:
   - **Excavating** digs 3×3 and **Felling** chops a whole tree (crouch to break just one block).
-  - **Reach** on chestplates (place and break blocks further away; doesn't help in fights), **Magnetism** (your drops fly to you), **Smelting** (sand comes out as glass), **Harvesting** (hoes till 3×3 and replant crops), **Step Assist** (walk up blocks).
+  - **Reach** on chestplates (place and break blocks further away; doesn't help in fights), **Magnetism** (your drops fly to you; not in the test build yet), **Smelting** (sand comes out as glass), **Harvesting** (hoes till 3×3 and replant crops; not in the test build yet), **Step Assist** (walk up blocks).
   - **Beheading** (mob heads; works on every mob if you also run the Vanilla Tweaks *More Mob Heads* pack), **Bane of Illagers**, **Frost Aspect** (slows instead of burns), **Rebounding** (armour that knocks attackers away) and **Bulwark** (shields).
 - **Old names where it's the same thing.** Breach, the mace's armour piercing, can go on swords and axes too.
-- **Found books still help.** Apply one at the table for free, though it still uses a slot.
+
+Enchanting went through several designs before this one. See [Retired Enchanting Designs](Retired-Enchanting-Designs) for what we tried.
 
 ## Where do raw stats come from? (Idea)
 

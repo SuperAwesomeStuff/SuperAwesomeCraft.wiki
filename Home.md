@@ -2,7 +2,7 @@
 
 Super Awesome Craft is a big rework of Minecraft we're building for our server. It still **feels like Minecraft**: you punch trees, mine, build and fight the same way. What changes is **what you're working toward** and **why you'd keep logging in** after the first week.
 
-To play, you'll install a modpack through a launcher like the Modrinth App or Prism Launcher. It's a one-click install, and it updates itself.
+To play, you import a modpack file into a launcher like the Modrinth App or Prism Launcher. See [Playing the Test Build](Playing-the-Test-Build).
 
 ## We want your ideas
 
@@ -19,7 +19,8 @@ This is being designed **with** the group, not just for it. Nothing here is fina
 | **Decided** | We've agreed on it. It can still change if playtesting says so. |
 | **Leaning** | The current plan, but open to pushback. |
 | **Idea** | Just an idea. Tell us what you think. |
+| **Retired** | Something we tried and dropped, kept so you can see why. |
 
 ## Where things stand
 
-The project is in the **design** phase. Nothing is playable yet. Right now we're deciding what the game should be before building it.
+Season 1 (Gear) is being built. Its first part, the new enchanting, durability and repair, is playable in the [test build](Playing-the-Test-Build). The rest of the game is still being designed.

@@ -3,12 +3,15 @@
 **Start here**
 - [The Big Idea](The-Big-Idea)
 - [What Went Wrong Last Time](What-Went-Wrong-Last-Time)
+- [Playing the Test Build](Playing-the-Test-Build)
 - [How to Share Ideas](How-to-Share-Ideas)
 - [Open Questions](Open-Questions)
 
 **The game**
 - [Eras](Eras)
 - [Gear and Comfort](Gear-and-Comfort)
+  - [Enchanting Recipes](Enchanting-Recipes)
+  - [Retired Enchanting Designs](Retired-Enchanting-Designs)
 - [Settlements and Raids](Settlements-and-Raids)
 - [Getting Around](Getting-Around)
 - [Exploring and Loot](Exploring-and-Loot)
