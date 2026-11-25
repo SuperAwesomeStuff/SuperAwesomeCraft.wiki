@@ -6,6 +6,7 @@
 - [Playing the Test Build](Playing-the-Test-Build)
 - [How to Share Ideas](How-to-Share-Ideas)
 - [Open Questions](Open-Questions)
+- [Season 1 Wishlist](Season-1-Wishlist)
 
 **The game**
 - [Eras](Eras)

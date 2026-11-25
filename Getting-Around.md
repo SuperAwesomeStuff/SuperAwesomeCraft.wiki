@@ -31,3 +31,5 @@ Travel should be **painless but not free**.
 
 - Ways to get **back home** or to **another player** quickly (recall items, teleport items).
 - What should the glider actually be, and how do you get one?
+- A **grapple hook**.
+- Ways to do what **/home**, **/spawn** and **/tp** do, but as normal survival items or blocks instead of commands.
