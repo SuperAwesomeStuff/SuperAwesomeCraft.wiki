@@ -13,7 +13,7 @@
 - [Gear and Comfort](Gear-and-Comfort)
   - [Enchanting Recipes](Enchanting-Recipes)
   - [Retired Enchanting Designs](Retired-Enchanting-Designs)
-- [Settlements and Raids](Settlements-and-Raids)
+- [Villages and Raids](Villages-and-Raids)
 - [Getting Around](Getting-Around)
 - [Exploring and Loot](Exploring-and-Loot)
 - [Death and Graves](Death-and-Graves)

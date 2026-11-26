@@ -10,9 +10,10 @@
 | **Augment** | A part you slot into gear for raw stats like speed or protection. Might get cut. |
 | **Slot** | Room on an item for one enchantment, at any level. Better materials have more. |
 | **Power** | Combat gear and extra hearts. Earned through Eras. |
-| **Settlement** | A player-built town that villagers move into. See [Settlements and Raids](Settlements-and-Raids). |
-| **Prosperity** | How developed a Settlement is. Unlocks trades and services. |
-| **Raid** | Waves of enemies attacking a Settlement. Never breaks player blocks. |
+| **Village** | A normal Minecraft village, either one that spawned or one players started, that can grow and level up. See [Villages and Raids](Villages-and-Raids). |
+| **Steward** | The one villager in each village whose job block is the bell. You go to him for pay, quests and the village's checklist. |
+| **Prosperity** | A village's level. Raising it levels up its villagers and unlocks better trades. |
+| **Raid** | Waves of enemies attacking a village. Never breaks player blocks. |
 | **Travel cart** | The fast minecart for getting around. Vanilla minecarts don't change. |
 | **Gold rail** | A strong rail that makes travel carts go even faster. |
 | **Grave** | Where your items go when you die. Never despawns. See [Death and Graves](Death-and-Graves). |

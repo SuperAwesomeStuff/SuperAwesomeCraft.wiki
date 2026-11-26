@@ -8,13 +8,13 @@ These are the big things we haven't figured out. **This is where your input matt
 2. **What should the dungeons be like?** What makes a fight fun for you? What makes one annoying?
 3. **What would keep you playing after week 2?** What made you stop on past servers?
 4. **What long-term projects do you want?** Big builds, collections, tunnels, giant storage systems. What would make them feel worth it?
-5. **How should towns grow?** See [Settlements and Raids](Settlements-and-Raids).
+5. **How should villages grow?** What should each level need, and what quests would you actually do? See [Villages and Raids](Villages-and-Raids).
 
 ## Smaller stuff
 
 6. What should the **glider** (the step between horse and Elytra) be?
-7. Should raids be **opt-in** for towns that don't want them?
-8. What should replace Emeralds as the way people trade?
+7. Should raids be **opt-in** for villages that don't want them?
+8. How much should village quests and daily pay give you?
 9. What **builder tools** would make big projects easier?
 10. What should the **sky dimension** be like?
 11. Where should tool and armor **stats** come from? See [Gear and Comfort](Gear-and-Comfort).

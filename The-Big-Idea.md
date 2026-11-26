@@ -28,6 +28,6 @@ Three things sit under it:
 2. **Comfort is cheap, power is earned.** Good tools, durability, storage and getting around should come early, and you shouldn't need to fight anything for them. Builders shouldn't have to grind combat gear just to build comfortably. Combat power comes from beating challenges. See [Gear and Comfort](Gear-and-Comfort).
 3. **Progress is shared by building and giving.** When someone beats a big challenge and opens a portal to a new dimension, anyone can go through. Nothing else unlocks behind the scenes: if you'd rather go off on your own and do everything yourself, you can. See [Eras](Eras).
 4. **Dungeons, not boring boss arenas.** Big challenges are dungeons full of enemies, ending in a final fight in a room built for it. No trapping bosses in bedrock. See [Eras](Eras).
-5. **Every playstyle has something that matters.** Big builds, settlements, collecting and long grinds should all count for something.
+5. **Every playstyle has something that matters.** Big builds, villages, collecting and long grinds should all count for something.
 6. **Nothing wrecks your builds.** No challenge or raid ever breaks player-placed blocks.
 7. **Farms and redstone keep working.** Anything contraptions depend on stays exactly like vanilla. When we want something different, we add a new version next to the old one.

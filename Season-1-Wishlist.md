@@ -1,13 +1,13 @@
 # Season 1 Wishlist
 
-**Status:** Decided that all of these are in Season 1. How each one works is still an **Idea**.
+**Status:** Decided that all of these are in Season 1. How each one works is still an **Idea**, except villages, which are partly decided (see [Villages and Raids](Villages-and-Raids)).
 
-Everything on this page is coming in Season 1, alongside the new enchanting. None of them are designed yet, so the details can still change.
+Everything on this page is coming in Season 1, alongside the new enchanting. Most of them aren't designed yet, so the details can still change.
 
 ## In Season 1
 
 - **Better beacons.** How far a beacon reaches would depend on the blocks you build it from. There might be a way to make its effects stronger, and maybe some new effects.
-- **New Villager trading**, in the same spirit as the Super Awesome Villagers datapack from last time.
+- **Villages that grow.** A Steward at the bell, quests and daily pay, village levels that unlock better trades, Builder villagers, guards and raids. Trading keeps the spirit of the Super Awesome Villagers datapack from last time. See [Villages and Raids](Villages-and-Raids).
 - **Better ways to get around:** the horse changes, the fast travel cart, maybe a glider or a grapple hook. See [Getting Around](Getting-Around).
 - **Graves**, with ways to find them, get your stuff back from far away, or go back to them. See [Death and Graves](Death-and-Graves).
 - **Getting home, getting to spawn and reaching friends** without typing commands, using normal survival items or blocks.
