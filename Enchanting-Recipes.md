@@ -9,6 +9,7 @@
 - **Levels IV and V also need 4 Blaze Rods each.** Efficiency is the exception.
 - **Found enchanted books** take an enchantment straight up to the book's level. Put the book in a material slot instead of the materials. Levels IV and V still need their Blaze Rods.
 - **Books combine at the anvil** for free: two level I books make a level II book.
+- **Moving to a better item is free.** At the anvil, put the new, unenchanted item on the left and the enchanted one on the right. Everything moves over, if it fits the new item's slots. The old item is used up.
 
 Example: Sharpness V costs 16 + 32 + 48 + 64 + 80 = 240 Amethyst Shards, plus 8 Blaze Rods for levels IV and V.
 

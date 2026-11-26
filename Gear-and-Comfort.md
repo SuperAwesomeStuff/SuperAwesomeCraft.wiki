@@ -17,7 +17,7 @@ That also makes combat gear about being **strong**, not just comfortable.
 
 ## No more XP (Decided)
 
-XP is gone. No XP bar, no orbs, nothing costs levels. No more AFK-ing at an XP farm just so you can enchant. The anvil is free now, and only does two things: renaming, and combining two enchanted books (two level I books make a level II).
+XP is gone. No XP bar, no orbs, nothing costs levels. No more AFK-ing at an XP farm just so you can enchant. The anvil is free now, and only does three things: renaming, combining two enchanted books (two level I books make a level II), and moving enchantments onto a new item.
 
 ## Durability, but it's never a big deal (Leaning)
 
@@ -48,6 +48,7 @@ Enchanting is how you **shape your gear to how you play**. It's built on what we
 - **Fortune III is all Overworld:** 96 lapis in total.
 - **Three upgrades add a slot each**, once per item: a Diamond Block with a Gold Block, a Wither Skeleton Skull from the Nether, and 4 Shulker Shells from the End.
 - **Changed your mind?** Take an enchantment off at the table to free the slot. You lose what you paid for it.
+- **Upgrading keeps your enchantments.** Found diamonds? Put a new diamond pickaxe on the left of an anvil and your enchanted iron one on the right, and the enchantments (and any slot upgrades) move over for free. The old pickaxe is used up. It works for any material of the same kind of item, as long as the enchantments fit the new item's slots and it has no enchantments yet. So enchant early: it's never wasted.
 - **Mix and match.** Sharpness, Smite and the other damage enchantments can go on the same sword, and the different Protections on the same armour, as long as you have the slots.
 - **Villagers can sell the basics**, but never Blaze Rods, Wither Skeleton Skulls, Shulker Shells, combat or loot books, or enchanted gear.
 - **Found books are shortcuts.** Put an enchanted book in a material slot and it takes that enchantment straight up to the book's level, for free. A Sharpness III book takes your sword to Sharpness III in one go. It only helps if the book is a higher level than your gear, and levels IV and V still need their Blaze Rods.
