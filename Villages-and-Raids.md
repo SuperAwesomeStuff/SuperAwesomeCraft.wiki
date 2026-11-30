@@ -4,7 +4,7 @@
 
 ## What's built so far
 
-The latest test build (0.2.6) has these parts of villages:
+The latest test build (0.2.7) has these parts of villages:
 
 - **You can craft bells**, and a villager with no job near a bell becomes its **Steward**.
 - **The first Steward to take a bell starts a village,** and the bell gets that village's name.
