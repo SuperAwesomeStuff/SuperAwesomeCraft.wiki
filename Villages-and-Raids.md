@@ -4,7 +4,7 @@
 
 ## What's built so far
 
-The latest test build (0.2.9) has every part of villages:
+The latest test build (0.2.11) has every part of villages:
 
 - **You can craft bells**, and a villager with no job near a bell becomes its **Steward**. He wears a blue robe and hat trimmed with gold, so he's easy to spot.
 - **The first Steward to take a bell starts a village,** and the bell gets that village's name.
@@ -39,11 +39,15 @@ The latest test build (0.2.9) has every part of villages:
 
 ## The bell and the Steward
 
+![The Builder (yellow hard hat), the Engineer, and the Steward (blue robe and hat) by his bell](images/village-villagers.png)
+
 **The Steward** is a villager whose job block is the **bell**. He's who you talk to for:
 
 - quests,
 - levelling the village up,
 - seeing how the village is doing and how much you've helped.
+
+![The Steward's Village tab: the level and what the next one needs](images/steward-village.png)
 
 **The bell is the village.** The first Steward to claim a bell makes it that village's bell, and the village's level, quests and your standing are tied to it.
 
@@ -102,14 +106,25 @@ Then you start the level-up and **raiders notice the village is doing well**.
 **Don't like building?** Hire a **Builder villager**.
 
 - Right-click him and pick any vanilla village building, from any biome. Every design is available from the start.
-- Press **Plan it in front of me**. A **ghost** of the building appears 2 blocks in front of you, outlined in blue, with its door facing you. Walk around it to check it's the right way round, then **Turn** it or move it up and down. Red marks show anything in the way.
+- See it in 3D on his screen first, and drag the picture to turn it.
+- Press **Plan it in front of me**. A **ghost** of the building appears 2 blocks in front of you, with its door facing you. Walk around it to check it's the right way round, then **Turn** it or move it up and down. Anything in the way shows red.
 - Put the materials in a chest next to his bench. His screen lists what's still missing. Then press **Build** and he builds it block by block.
 - It costs the same blocks as building it yourself, nothing more. Chests come empty.
 - He never breaks your blocks. If something's in the way he waits and tells you where.
 
+![The Builder's screen: every vanilla village building, a 3D preview you can drag to turn, and what to put in his chest](images/builder-screen.png)
+
+The ghost looks like a Litematica schematic: see-through blocks with a blue film where nothing's built yet, red where something's in the way, orange where the right block faces the wrong way, and a yellow box around the whole building.
+
+![A planned house's ghost, with one block in the way (red)](images/builder-ghost.png)
+
+![The same house after the Builder finished it](images/builder-finished.png)
+
 ## Earning Emeralds
 
 **Quests belong to the whole village.**
+
+![The Steward's Quests tab](images/steward-quests.png)
 
 - **No setup:** anyone can work on any quest, with no signing up or inviting friends.
 - **Everyone gets paid** for what they put in. Two people working on the same quest are teaming up, not competing.
@@ -136,9 +151,13 @@ Then you start the level-up and **raiders notice the village is doing well**.
 - **Newcomers catch up fast.** The top discount takes a few days of helping, not the whole Season.
 - **There's no daily pay.** Nobody earns Emeralds just for having been around longer.
 
+![The Steward's You tab: your standing, discount and where it came from](images/steward-you.png)
+
 **Selling to villagers.** Villagers buy farmed and hunted stuff (crops, meat, fish, wool, mob drops), but never ores or diamonds.
 
-- **Each village wants a set amount of each thing per day,** shown on the trade screen. Past that, it pays almost nothing until the next day.
+- **Each village wants a set amount of each thing per day,** shown on the Steward's Market tab. Past that, it pays almost nothing until the next day.
+
+![The Steward's Market tab: what the village still buys today](images/steward-market.png)
 
 ## Trading
 
