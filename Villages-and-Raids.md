@@ -4,7 +4,7 @@
 
 ## What's built so far
 
-The latest test build (0.2.4) has these parts of villages:
+The latest test build (0.2.5) has these parts of villages:
 
 - **You can craft bells**, and a villager with no job near a bell becomes its **Steward**.
 - **The first Steward to take a bell starts a village,** and the bell gets that village's name.
@@ -18,7 +18,11 @@ The latest test build (0.2.4) has these parts of villages:
 
 - **Discounts for helping.** Quests, winning raids, and spending time in the village and fighting off mobs near it give you standing there. More standing means cheaper trades: 10% off as a Friend, 20% as Trusted, 30% as a Hero. The Steward's **You** tab shows where your standing comes from.
 
-The new trades, crowding, Charters and the Builder come in later builds.
+- **Villager Charters.** Right-click a Wandering Trader and he hands you a Charter (4 per visit). Use it on the ground and a grown-up villager with no job appears.
+- **Leads work on villagers.**
+- **Crowding.** Villagers that sleep crammed together (or can't sleep at all) get grumpy and charge more until the next night.
+
+The new trades and the Builder come in later builds.
 
 ## The basics
 
@@ -53,7 +57,7 @@ The bell still rings and warns about raiders like normal. A village can have mor
 
 ## Getting villagers
 
-- **Villager Charters.** The Wandering Trader gives away 4 Charters every visit. Each one spawns a grown-up villager with no job, so you can start a village anywhere, even before you have any Emeralds.
+- **Villager Charters.** The Wandering Trader gives away 4 Charters every visit: right-click him and he hands you one. Each one spawns a grown-up villager with no job, so you can start a village anywhere, even before you have any Emeralds.
 - **Leads work on villagers,** so moving them is easy.
 
 ## Levelling up a village
