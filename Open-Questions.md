@@ -14,7 +14,7 @@ These are the big things we haven't figured out. **This is where your input matt
 
 6. What should the **glider** (the step between horse and Elytra) be?
 7. Should raids be **opt-in** for villages that don't want them?
-8. How much should village quests and daily pay give you?
+8. How much should village quests pay, and how big should the discounts for helping be?
 9. What **builder tools** would make big projects easier?
 10. What should the **sky dimension** be like?
 11. Where should tool and armor **stats** come from? See [Gear and Comfort](Gear-and-Comfort).

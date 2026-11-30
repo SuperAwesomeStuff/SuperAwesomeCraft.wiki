@@ -10,9 +10,11 @@
 | **Augment** | A part you slot into gear for raw stats like speed or protection. Might get cut. |
 | **Slot** | Room on an item for one enchantment, at any level. Better materials have more. |
 | **Power** | Combat gear and extra hearts. Earned through Eras. |
-| **Village** | A normal Minecraft village, either one that spawned or one players started, that can grow and level up. See [Villages and Raids](Villages-and-Raids). |
-| **Steward** | The one villager in each village whose job block is the bell. You go to him for pay, quests and the village's checklist. |
-| **Prosperity** | A village's level. Raising it levels up its villagers and unlocks better trades. |
+| **Village** | A normal Minecraft village, either one that spawned or one players started, that can level up. Its bell is what makes it that village. See [Villages and Raids](Villages-and-Raids). |
+| **Steward** | A villager whose job block is the bell. You go to him for quests and levelling the village up. The village keeps working without him. |
+| **Prosperity** | A village's level, from 1 to 5. Raising it levels up its villagers and unlocks better trades. |
+| **Standing** | How much you've helped a village. The more you have, the cheaper that village's trades are for you. |
+| **Crowding** | When too many villagers sleep close together. It makes their trades cost more. |
 | **Raid** | Waves of enemies attacking a village. Never breaks player blocks. |
 | **Travel cart** | The fast minecart for getting around. Vanilla minecarts don't change. |
 | **Gold rail** | A strong rail that makes travel carts go even faster. |

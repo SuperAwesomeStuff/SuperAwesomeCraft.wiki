@@ -1,77 +1,127 @@
 # Villages and Raids
 
-Each part below has its own label: **Decided**, **Leaning** or **Idea**. Villages are coming in Season 1.
+**Status:** Decided. The numbers will change once we've playtested. Villages are coming in Season 1.
 
-## Villages
+## The basics
 
-**Decided.**
+- **Normal villages get an upgrade.** Every village counts, and you can start your own anywhere.
+- **As many villages as you like.** Run your own, or team up with friends. Anyone can use any village.
+- **Ignoring a village costs nothing.** Villages don't need feeding or looking after. Getting involved just earns you rewards.
+- **Your stuff is safe.** Villagers never take items from you or your chests. You only lose items you choose to hand over.
+- **One village is enough.** Villages in different biomes sell slightly different things, like cheaper sand in the desert, but you never *have* to start a second one.
+- **Vanilla still works the same.** Breeding, iron golems, raids and Ravagers behave like normal.
 
-- **Normal villages get an upgrade.** Every village that spawns in the world counts. You can also start your own anywhere by bringing villagers to a bell.
-- **As many villages as you like.** Run your own, or team up with friends on one or a few. There's no limit.
-- **Everything is available from one village.** Villages in different biomes might sell slightly different things, like cheaper sand in the desert, but you never *have* to start a second village to get something.
-- **Vanilla villagers still work the same.** Breeding, iron golems, beds and job blocks all behave like normal.
+## The bell and the Steward
 
-## The Steward
+**The Steward** is a villager whose job block is the **bell**. He's who you talk to for:
 
-**Decided.**
+- quests,
+- levelling the village up,
+- seeing how the village is doing and how much you've helped.
 
-- **What he is:** a villager whose job block is the **bell**. Each village has one Steward, and he stays close to his bell.
-- **The bell still works normally:** it still rings and still warns about raiders.
-- **What you go to him for:**
-  - collecting your pay,
-  - picking up quests,
-  - checking what the village needs to grow,
-  - seeing how the village is doing.
-- **You're the chief.** He's the one who keeps the books, so you can play the village's leader if you want.
+**The bell is the village.** The first Steward to claim a bell makes it that village's bell, and the village's level, quests and your standing are tied to it.
+
+- **Break the bell and place it somewhere else,** and the village moves with it.
+- **The bell can't be lost by accident.** Lava, fire and explosions don't hurt it, it never disappears on the ground, and if it falls out of the world it comes back.
+- **To get rid of a village,** craft its bell with a piece of paper. That clears it, and the village is gone for good.
+- **If two villages grow into each other,** each villager belongs to the nearest village's bell. Villages never merge.
+- **If every villager dies but the bell is fine,** the village keeps everything. Bring villagers back and it picks up where it left off.
+
+**You can craft bells** from 5 gold ingots and a stick, so you can start a village anywhere.
+
+The bell still rings and warns about raiders like normal. A village can have more than one Steward.
+
+## Getting villagers
+
+- **Villager Charters.** The Wandering Trader gives away 4 Charters every visit. Each one spawns a grown-up villager with no job, so you can start a village anywhere, even before you have any Emeralds.
+- **Leads work on villagers,** so moving them is easy.
+
+## Levelling up a village
+
+Villages have **5 levels**, the same as villagers in vanilla (Novice to Master). When the village levels up, **every villager in it levels up** and sells better stuff.
+
+**To level up, the village needs:**
+
+- enough villagers with a bed and a job (any bed and any job block, built however you like),
+- enough different jobs,
+- enough finished quests. Nothing else to pay, and never Emeralds.
+
+Then you start the level-up and **raiders notice the village is doing well**.
+
+- **Win the raid** and the village levels up.
+- **Lose** and nothing breaks; your finished quests still count, so just try again.
+- **It's a normal Minecraft raid,** just like vanilla. Friends can help, and raids never break your builds.
+
+**Levels 1 to 3 only need overworld stuff.** Level 4 is the Nether level and level 5 is the End level: they need quests in those dimensions, and unlock their building blocks (Nether bricks, basalt and blackstone at level 4, End stone and purpur at level 5).
+
+**First guess at what each level needs** (we'll change these after playtesting):
+
+| Level | Villagers with a bed and a job | Different jobs | Quests finished |
+| --- | ---: | ---: | --- |
+| 2 | 5 | 3 | 5 |
+| 3 | 10 | 5 | 15 |
+| 4 | 16 | 8 | 30, including 6 Nether quests |
+| 5 | 24 | 11 | 50, including 8 End quests |
+
+**Most normal villages start at level 1.** About 1 in 5 is already big enough for level 2, so you just finish a few quests and win the raid.
+
+## Buildings
+
+**Build however you like.** Nothing checks your buildings. A villager counts as soon as he has a bed and a job block, just like vanilla.
+
+**Villagers don't like sleeping crammed together.** If more than 3 other villagers sleep within about 6 blocks of one, he gets grumpy and his prices go up (up to 50% more) until the next night. A villager who can't sleep (no bed, or he can't reach it) is grumpy too, so shutting villagers in tiny cells doesn't work. Normal village houses never cause this; a wall of beds does.
+
+**Don't like building?** Hire a **Builder villager**.
+
+- Pick any vanilla village building, from any biome, and a spot. Every design is available from the start.
+- Put the materials in his chest, and he builds it block by block.
+- No extra cost, and he never breaks your blocks.
 
 ## Earning Emeralds
 
-**Leaning.** Instead of selling stacks of ore to villagers, you earn Emeralds by helping a village.
+**Quests belong to the whole village.**
 
-- **Quest board.** The Steward has a list of jobs that changes every so often. Bring some food, catch a certain fish, brew a potion, clear out a nearby pillager outpost, or defend the village from a band of mobs.
-- **Daily pay.** If you've done a lot for a village, the villagers pay you a daily wage for your help.
+- **No setup:** anyone can work on any quest, with no signing up or inviting friends.
+- **Everyone gets paid** for what they put in. Two people working on the same quest are teaming up, not competing.
 
-**Ideas to keep it fair:**
+**How the board works:**
 
-- **One daily limit per player,** however many villages you run, so starting ten villages doesn't mean ten times the money.
-- **Pay saves up for a few days** if you miss them, so skipping a day doesn't hurt.
-- **Pay comes from real help,** like quests, defending and building, not from standing around AFK or a mob farm.
+- **6 new quests every hour.** There's a mix of gathering, cooking and crafting, fighting, exploring, and animals.
+- **New kinds of quests unlock as the village levels up.** Brewing and Nether quests start at level 3, getting ready for level 4, and there's always at least one on the board when you need them.
+- **Quests never run out.** Once anyone has started a quest, it stays until it's done.
+- **Hand in what you already have.** Stuff you gathered earlier counts.
 
-## Growing a village
+**Quest pay.** You're paid for everything you hand in or kill, straight away, and there's a bonus for everyone who helped when the quest is finished.
 
-**Leaning.**
+- **Up to 6 quests in progress** at once. When that's full, finish one before starting another.
+- **Stuck on a quest?** Anyone can drop it at the Steward. You keep what you were already paid; only the bonus is lost.
+- **Quests never ask for ores.**
 
-**Prosperity is the village's level,** a bit like upgrading your town hall in Clash of Clans. Each level has a checklist:
+**Helping gets you discounts.** The more you help a village, the more **standing** you have there, and the cheaper its trades get for you: up to 30% off.
 
-- enough villagers,
-- buildings for certain jobs,
-- some materials.
+- **What gives standing:** quests, helping win raids and handing items to the village.
+- **Hanging around and fighting off mobs at night count a little too,** up to a small daily amount, so AFKing or a mob farm won't get you far.
+- **The Steward always shows where your standing came from** and how big your discount is.
+- **Newcomers catch up fast.** The top discount takes a few days of helping, not the whole Season.
+- **There's no daily pay.** Nobody earns Emeralds just for having been around longer.
 
-**When a village levels up:** every villager in it levels up and sells better stuff.
+**Selling to villagers.** Villagers buy farmed and hunted stuff (crops, meat, fish, wool, mob drops), but never ores or diamonds.
 
-**Two ways to get the buildings:**
+- **Each village wants a set amount of each thing per day,** shown on the trade screen. Past that, it pays almost nothing until the next day.
 
-- **Build it yourself,** in any style you like. Then show it to the Steward, and he tells you if anything's missing (like a door or a light).
-- **Hire a Builder villager.** Pick the spot and the kind of building, hand over the materials, and he builds it. If you don't enjoy building, you can still grow a village.
+## Trading
 
-## Defending a village
+- **Lots of building blocks,** cheap, from level 1.
+- **Better trades at each level.** Diamond tools, weapons and armor (not enchanted) from level 4.
+- **Shorter menus:** villager menus are kept short, with new kinds of villager for the extra trades.
+- **Fixed prices.** Prices never change from curing villagers, gossip or Hero of the Village. Your standing discount is the only thing that makes them cheaper, and crowding is the only thing that makes them pricier.
+- **Never sold:** things that make you stronger, like blaze rods, wither skeleton skulls, shulker shells, netherite and combat enchanted books.
 
-**Leaning.**
+## Not coming in Season 1
 
-**Survive a raid to level up.** To reach the next level, the village has to survive a raid.
-
-- **Losing only costs time.** If the raid wins, you try again later.
-- **Your builds are safe.** Raids never break player-placed blocks.
-- **Friends can help.**
-
-**Guards.** You can turn villagers into archers and other guards, like in Colony Survival. Players who don't like fighting can still defend a village with walls and guards.
-
-**Idea:** guards use arrows from a shared village chest, so anyone can chip in by keeping it stocked.
+- **Guards** (villagers you turn into archers). People could use them for mob farms.
 
 ## Still to decide
 
-- What does each level need?
-- What kinds of quests should there be, and how much should they pay?
-- What exactly counts as a "building"?
-- How do you move villagers to a new spot without it being a pain?
-- Should anyone be able to use any village's Steward, or only people who've helped it?
+- Exactly what each level needs, and what each villager sells.
+- Which quests there are, how much they pay, and how much standing each discount needs.
