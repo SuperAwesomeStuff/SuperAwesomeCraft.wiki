@@ -4,9 +4,9 @@
 
 ## What's built so far
 
-The latest test build (0.2.8) has every part of villages:
+The latest test build (0.2.9) has every part of villages:
 
-- **You can craft bells**, and a villager with no job near a bell becomes its **Steward**.
+- **You can craft bells**, and a villager with no job near a bell becomes its **Steward**. He wears a blue robe and hat trimmed with gold, so he's easy to spot.
 - **The first Steward to take a bell starts a village,** and the bell gets that village's name.
 - **Moving the bell moves the village,** and the bell can't be lost to lava, fire, explosions or the void. Craft it with paper to end the village.
 - **Talk to the Steward** to see the village's level and what the next level needs.
@@ -102,7 +102,7 @@ Then you start the level-up and **raiders notice the village is doing well**.
 **Don't like building?** Hire a **Builder villager**.
 
 - Right-click him and pick any vanilla village building, from any biome. Every design is available from the start.
-- Press **Plan it in front of me**. An outline of particles shows where it will go, 2 blocks in front of you. You can turn it or move it up and down. Red marks show anything in the way.
+- Press **Plan it in front of me**. A **ghost** of the building appears 2 blocks in front of you, outlined in blue, with its door facing you. Walk around it to check it's the right way round, then **Turn** it or move it up and down. Red marks show anything in the way.
 - Put the materials in a chest next to his bench. His screen lists what's still missing. Then press **Build** and he builds it block by block.
 - It costs the same blocks as building it yourself, nothing more. Chests come empty.
 - He never breaks your blocks. If something's in the way he waits and tells you where.
