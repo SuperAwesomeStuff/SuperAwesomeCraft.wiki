@@ -31,6 +31,8 @@
 
 The bell still rings and warns about raiders like normal. A village can have more than one Steward.
 
+**Until a Steward claims a bell,** a village's villagers only sell their level 1 trades, and there are no quests. Normal villages already have a bell, so a Steward usually turns up on his own.
+
 ## Getting villagers
 
 - **Villager Charters.** The Wandering Trader gives away 4 Charters every visit. Each one spawns a grown-up villager with no job, so you can start a village anywhere, even before you have any Emeralds.
@@ -87,7 +89,8 @@ Then you start the level-up and **raiders notice the village is doing well**.
 **How the board works:**
 
 - **6 new quests every hour.** There's a mix of gathering, cooking and crafting, fighting, exploring, and animals.
-- **New kinds of quests unlock as the village levels up.** Brewing and Nether quests start at level 3, getting ready for level 4, and there's always at least one on the board when you need them.
+- **New kinds of quests unlock as the village levels up.** Pillager outposts and overworld structures at level 2, brewing and the Nether at level 3, getting to the End at level 4, and the End itself at level 5. When the next level needs Nether or End quests, there's always at least one on the board.
+- **Fighting quests point you at a place,** like "kill 15 pillagers near the outpost at X, Z". One outpost only ever has one quest, so clearing it once never pays twice.
 - **Quests never run out.** Once anyone has started a quest, it stays until it's done.
 - **Hand in what you already have.** Stuff you gathered earlier counts.
 
@@ -115,6 +118,7 @@ Then you start the level-up and **raiders notice the village is doing well**.
 - **Better trades at each level.** Diamond tools, weapons and armor (not enchanted) from level 4.
 - **Shorter menus:** villager menus are kept short, with new kinds of villager for the extra trades.
 - **Fixed prices.** Prices never change from curing villagers, gossip or Hero of the Village. Your standing discount is the only thing that makes them cheaper, and crowding is the only thing that makes them pricier.
+- **Enchanted books:** librarians only sell books for comfort enchantments (like Efficiency or Silk Touch), never combat or loot ones.
 - **Never sold:** things that make you stronger, like blaze rods, wither skeleton skulls, shulker shells, netherite and combat enchanted books.
 
 ## Not coming in Season 1
@@ -123,5 +127,6 @@ Then you start the level-up and **raiders notice the village is doing well**.
 
 ## Still to decide
 
-- Exactly what each level needs, and what each villager sells.
+- Whether the numbers for each level are right, and what each villager sells.
+- The recipes for the Builder's bench, and whether 5 gold ingots and a stick is right for a bell.
 - Which quests there are, how much they pay, and how much standing each discount needs.
