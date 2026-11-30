@@ -4,7 +4,7 @@
 
 ## What's built so far
 
-The latest test build (0.2.3) has these parts of villages:
+The latest test build (0.2.4) has these parts of villages:
 
 - **You can craft bells**, and a villager with no job near a bell becomes its **Steward**.
 - **The first Steward to take a bell starts a village,** and the bell gets that village's name.
@@ -16,7 +16,9 @@ The latest test build (0.2.3) has these parts of villages:
 
 - **Levelling up.** When the Steward's Village tab is all green, press **Start the level-up**. Raiders notice and attack: win the raid and the village goes up a level. Lose and nothing is lost; try again.
 
-Discounts for helping, the new trades, crowding, Charters and the Builder come in later builds.
+- **Discounts for helping.** Quests, winning raids, and spending time in the village and fighting off mobs near it give you standing there. More standing means cheaper trades: 10% off as a Friend, 20% as Trusted, 30% as a Hero. The Steward's **You** tab shows where your standing comes from.
+
+The new trades, crowding, Charters and the Builder come in later builds.
 
 ## The basics
 
