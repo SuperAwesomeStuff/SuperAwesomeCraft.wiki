@@ -4,7 +4,7 @@
 
 ## What's built so far
 
-The latest test build (0.2.7) has these parts of villages:
+The latest test build (0.2.8) has every part of villages:
 
 - **You can craft bells**, and a villager with no job near a bell becomes its **Steward**.
 - **The first Steward to take a bell starts a village,** and the bell gets that village's name.
@@ -26,7 +26,7 @@ The latest test build (0.2.7) has these parts of villages:
 - **Selling to villagers.** Farmers, Butchers, Fishermen, Shepherds and Clerics buy farmed and hunted stuff, up to a daily amount per village (the Steward's **Market** tab shows it).
 - **The Engineer,** a new villager who sells redstone. His job block is the Crafter.
 
-The Builder comes in a later build.
+- **The Builder.** Craft a **Builder's Bench** (2 paper on top, a brick and a crafting table below) and a villager with no job will take it. See below.
 
 ## The basics
 
@@ -101,9 +101,11 @@ Then you start the level-up and **raiders notice the village is doing well**.
 
 **Don't like building?** Hire a **Builder villager**.
 
-- Pick any vanilla village building, from any biome, and a spot. Every design is available from the start.
-- Put the materials in his chest, and he builds it block by block.
-- No extra cost, and he never breaks your blocks.
+- Right-click him and pick any vanilla village building, from any biome. Every design is available from the start.
+- Press **Plan it in front of me**. An outline of particles shows where it will go, 2 blocks in front of you. You can turn it or move it up and down. Red marks show anything in the way.
+- Put the materials in a chest next to his bench. His screen lists what's still missing. Then press **Build** and he builds it block by block.
+- It costs the same blocks as building it yourself, nothing more. Chests come empty.
+- He never breaks your blocks. If something's in the way he waits and tells you where.
 
 ## Earning Emeralds
 
@@ -154,5 +156,5 @@ Then you start the level-up and **raiders notice the village is doing well**.
 ## Still to decide
 
 - Whether the numbers for each level are right, and what each villager sells.
-- The recipes for the Builder's bench, and whether 5 gold ingots and a stick is right for a bell.
+- Whether the Builder's bench recipe (2 paper, a brick and a crafting table) and the bell recipe (5 gold ingots and a stick) are right, and whether he builds too fast or too slow.
 - Which quests there are, how much they pay, and how much standing each discount needs.
