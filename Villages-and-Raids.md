@@ -4,14 +4,16 @@
 
 ## What's built so far
 
-Test build 0.2.0 has the first part of villages:
+The latest test build (0.2.1) has these parts of villages:
 
 - **You can craft bells**, and a villager with no job near a bell becomes its **Steward**.
 - **The first Steward to take a bell starts a village,** and the bell gets that village's name.
 - **Moving the bell moves the village,** and the bell can't be lost to lava, fire, explosions or the void. Craft it with paper to end the village.
 - **Talk to the Steward** to see the village's level and what the next level needs.
+- **Villagers trade at their village's level.** Villagers outside a village only sell level 1 trades.
+- **Villagers don't level up from trading,** and **prices don't change:** trading a lot doesn't make things dearer, and curing villagers, gossip and Hero of the Village no longer give discounts. (Hero of the Village still gives its gifts.)
 
-Levelling up, quests, discounts, the new trades and the Builder come in later builds.
+Levelling up, quests, discounts for helping, the new trades and the Builder come in later builds.
 
 ## The basics
 
