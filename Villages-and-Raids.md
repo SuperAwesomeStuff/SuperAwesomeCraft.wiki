@@ -4,7 +4,7 @@
 
 ## What's built so far
 
-The latest test build (0.2.5) has these parts of villages:
+The latest test build (0.2.6) has these parts of villages:
 
 - **You can craft bells**, and a villager with no job near a bell becomes its **Steward**.
 - **The first Steward to take a bell starts a village,** and the bell gets that village's name.
@@ -22,7 +22,11 @@ The latest test build (0.2.5) has these parts of villages:
 - **Leads work on villagers.**
 - **Crowding.** Villagers that sleep crammed together (or can't sleep at all) get grumpy and charge more until the next night.
 
-The new trades and the Builder come in later builds.
+- **The new trades.** Every villager of a job sells the same things, with more unlocking as the village levels up: lots of building blocks, tools and armor, Nether blocks and diamond gear at level 4, End blocks at level 5. See [Village Trades](Village-Trades) for the full lists.
+- **Selling to villagers.** Farmers, Butchers, Fishermen, Shepherds and Clerics buy farmed and hunted stuff, up to a daily amount per village (the Steward's **Market** tab shows it).
+- **The Engineer,** a new villager who sells redstone. His job block is the Crafter.
+
+The Builder comes in a later build.
 
 ## The basics
 
@@ -138,7 +142,7 @@ Then you start the level-up and **raiders notice the village is doing well**.
 
 - **Lots of building blocks,** cheap, from level 1.
 - **Better trades at each level.** Diamond tools, weapons and armor (not enchanted) from level 4.
-- **Shorter menus:** villager menus are kept short, with new kinds of villager for the extra trades.
+- **Shorter menus:** villager menus are kept short, with new kinds of villager for the extra trades (the Engineer sells redstone). Full lists: [Village Trades](Village-Trades).
 - **Fixed prices.** Prices never change from curing villagers, gossip or Hero of the Village. Your standing discount is the only thing that makes them cheaper, and crowding is the only thing that makes them pricier.
 - **Enchanted books:** librarians only sell books for comfort enchantments (like Efficiency or Silk Touch), never combat or loot ones.
 - **Never sold:** things that make you stronger, like blaze rods, wither skeleton skulls, shulker shells, netherite and combat enchanted books.
