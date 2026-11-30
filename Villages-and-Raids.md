@@ -4,7 +4,7 @@
 
 ## What's built so far
 
-The latest test build (0.2.2) has these parts of villages:
+The latest test build (0.2.3) has these parts of villages:
 
 - **You can craft bells**, and a villager with no job near a bell becomes its **Steward**.
 - **The first Steward to take a bell starts a village,** and the bell gets that village's name.
@@ -14,7 +14,9 @@ The latest test build (0.2.2) has these parts of villages:
 - **Villagers don't level up from trading,** and **prices don't change:** trading a lot doesn't make things dearer, and curing villagers, gossip and Hero of the Village no longer give discounts. (Hero of the Village still gives its gifts.)
 - **Quests.** Open the Steward's **Quests** tab. Hand in items with the button, and kills, breeding and visits count wherever you are. Exploring quests are visits: just go stand in the place. Animal quests count the animals you breed.
 
-Levelling up (and its raid), discounts for helping, the new trades and the Builder come in later builds. Until levelling up arrives, finished quests still count toward the next level, so nothing is wasted.
+- **Levelling up.** When the Steward's Village tab is all green, press **Start the level-up**. Raiders notice and attack: win the raid and the village goes up a level. Lose and nothing is lost; try again.
+
+Discounts for helping, the new trades, crowding, Charters and the Builder come in later builds.
 
 ## The basics
 

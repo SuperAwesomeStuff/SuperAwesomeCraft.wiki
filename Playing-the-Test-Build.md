@@ -41,5 +41,6 @@ To learn how the new systems get played, a server running the mod keeps a log in
 - how much you use enchantments like Excavating, Felling and Magnetism
 - when villages start, move or end, and when a villager becomes a Steward
 - what you do for village quests: what you hand in, finish or drop, and what it paid
+- when a village's level-up raid starts, and whether it's won or lost
 
 It doesn't record chat or anything outside the game. It stays on the server; we only read it to see what to change. Singleplayer worlds don't keep it. To turn it off on your own server, set `"enabled": false` in `config/superawesomecraft/playtest-log.json` and restart.
