@@ -35,7 +35,7 @@ Each Era's **new** ores and dungeon walls need that Era's tools to mine, like pi
 
 Once a portal to a new dimension exists, **anyone can go through it and do anything there.** No "you haven't unlocked this yet".
 
-Anyone who's been there can **bring stuff back for friends**. That's the only kind of catch-up: nothing switches on for the whole server behind the scenes. (Idea: a villager starts trading a new dimension's materials once someone gives it some.)
+Anyone who's been there can **bring stuff back for friends**. That's the only kind of catch-up: nothing switches on for the whole server behind the scenes. Villages work the same way: a village sells a dimension's building blocks once its players level it up with quests in that dimension (see [Villages and Raids](Villages-and-Raids)).
 
 So if your friends say "come check this out", you just go. And if you'd rather build than fight, you can skip the dungeons and still visit every dimension. See [Gear and Comfort](Gear-and-Comfort).
 

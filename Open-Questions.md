@@ -13,9 +13,8 @@ These are the big things we haven't figured out. **This is where your input matt
 ## Smaller stuff
 
 6. What should the **glider** (the step between horse and Elytra) be?
-7. Should raids be **opt-in** for villages that don't want them?
-8. How much should village quests pay, and how big should the discounts for helping be?
-9. What **builder tools** would make big projects easier?
-10. What should the **sky dimension** be like?
-11. Where should tool and armor **stats** come from? See [Gear and Comfort](Gear-and-Comfort).
-12. Do you want **PvP** or minigame spaces? How would they work without ruining things for people who don't?
+7. How much should village quests pay, and how big should the discounts for helping be?
+8. What **builder tools** would make big projects easier?
+9. What should the **sky dimension** be like?
+10. Where should tool and armor **stats** come from? See [Gear and Comfort](Gear-and-Comfort).
+11. Do you want **PvP** or minigame spaces? How would they work without ruining things for people who don't?
