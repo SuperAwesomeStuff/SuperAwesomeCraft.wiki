@@ -2,6 +2,17 @@
 
 **Status:** Decided. The numbers will change once we've playtested. Villages are coming in Season 1.
 
+## What's built so far
+
+Test build 0.2.0 has the first part of villages:
+
+- **You can craft bells**, and a villager with no job near a bell becomes its **Steward**.
+- **The first Steward to take a bell starts a village,** and the bell gets that village's name.
+- **Moving the bell moves the village,** and the bell can't be lost to lava, fire, explosions or the void. Craft it with paper to end the village.
+- **Talk to the Steward** to see the village's level and what the next level needs.
+
+Levelling up, quests, discounts, the new trades and the Builder come in later builds.
+
 ## The basics
 
 - **Normal villages get an upgrade.** Every village counts, and you can start your own anywhere.

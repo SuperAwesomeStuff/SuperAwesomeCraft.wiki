@@ -39,5 +39,6 @@ To learn how the new systems get played, a server running the mod keeps a log in
 - where and how you die, and when you change dimension
 - every 5 minutes: where you are, your health, and the gear you're carrying
 - how much you use enchantments like Excavating, Felling and Magnetism
+- when villages start, move or end, and when a villager becomes a Steward
 
 It doesn't record chat or anything outside the game. It stays on the server; we only read it to see what to change. Singleplayer worlds don't keep it. To turn it off on your own server, set `"enabled": false` in `config/superawesomecraft/playtest-log.json` and restart.
