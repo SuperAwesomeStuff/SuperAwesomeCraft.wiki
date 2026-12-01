@@ -4,14 +4,14 @@
 
 ## What's built so far
 
-The latest test build (0.2.12) has every part of villages:
+The latest test build (0.2.13) has every part of villages:
 
 - **You can craft bells**, and a villager with no job near a bell becomes its **Steward**. He wears a blue robe and hat trimmed with gold, so he's easy to spot.
 - **The first Steward to take a bell starts a village,** and the bell gets that village's name.
 - **Moving the bell moves the village,** and the bell can't be lost to lava, fire, explosions or the void. Craft it with paper to end the village.
 - **Talk to the Steward** to see the village's level and what the next level needs.
 - **Villagers trade at their village's level.** Villagers outside a village only sell level 1 trades.
-- **Villagers don't level up from trading,** and **prices don't change:** trading a lot doesn't make things dearer, and curing villagers, gossip and Hero of the Village no longer give discounts. (Hero of the Village still gives its gifts.)
+- **Villagers don't level up from trading,** and **prices don't change:** trading a lot doesn't make things dearer, and curing villagers and gossip no longer give discounts. **Hero of the Village works like vanilla:** win a raid and the village's prices drop for 40 minutes, and villagers throw you gifts.
 - **Quests.** Open the Steward's **Quests** tab. Hand in items with the button, and kills, breeding and visits count wherever you are. Exploring quests are visits: just go stand in the place. Animal quests count the animals you breed. Every quest is listed on [Village Quests](Village-Quests).
 
 - **Levelling up.** When the Steward's Village tab is all green, press **Start the level-up**. Raiders notice and attack: win the raid and the village goes up a level. Lose and nothing is lost; try again.
@@ -165,7 +165,7 @@ The ghost looks like a Litematica schematic: see-through blocks with a blue film
 - **Lots of building blocks,** cheap, from level 1.
 - **Better trades at each level.** Diamond tools, weapons and armor (not enchanted) from level 4.
 - **Shorter menus:** villager menus are kept short, with new kinds of villager for the extra trades (the Engineer sells redstone). Full lists: [Village Trades](Village-Trades).
-- **Fixed prices.** Prices never change from curing villagers, gossip or Hero of the Village. Your standing discount is the only thing that makes them cheaper, and crowding is the only thing that makes them pricier.
+- **Fixed prices.** Prices never change from curing villagers or gossip. Your standing discount and Hero of the Village (as in vanilla) are the only things that make them cheaper, and crowding is the only thing that makes them pricier.
 - **Enchanted books:** librarians only sell books for comfort enchantments (like Efficiency or Silk Touch), never combat or loot ones.
 - **Never sold:** things that make you stronger, like blaze rods, wither skeleton skulls, shulker shells, netherite and combat enchanted books.
 
