@@ -4,7 +4,7 @@
 
 ## What's built so far
 
-The latest test build (0.2.14) has every part of villages:
+The latest test build (0.2.15) has every part of villages:
 
 - **You can craft bells**, and a villager with no job near a bell becomes its **Steward**. He wears a blue robe and hat trimmed with gold, so he's easy to spot.
 - **The first Steward to take a bell starts a village,** and the bell gets that village's name.
@@ -22,8 +22,8 @@ The latest test build (0.2.14) has every part of villages:
 - **Leads work on villagers.**
 - **Crowding.** Villagers that sleep crammed together (or can't sleep at all) get grumpy and charge more until the next night.
 
-- **The new trades.** Every villager of a job sells the same things, with more unlocking as the village levels up: lots of building blocks, tools and armor, Nether blocks and diamond gear at level 4, End blocks at level 5. See [Village Trades](Village-Trades) for the full lists.
-- **Selling to villagers.** Farmers, Butchers, Fishermen, Shepherds and Clerics buy farmed and hunted stuff, up to a daily amount per village (the Steward's **Market** tab shows it).
+- **The new trades.** Every villager of a job sells the same things, with more unlocking as the village levels up: lots of building blocks, tools and armor, Nether blocks, diamond gear and horse armor at level 4, and End blocks, Ender Chests, firework rockets, sponges and more at level 5. See [Village Trades](Village-Trades) for the full lists.
+- **Selling to villagers.** Farmers, Butchers, Fishermen, Shepherds and Clerics buy farmed and hunted stuff, up to a daily amount per village that resets every Minecraft day, 20 minutes of play (the Steward's **Market** tab shows it and counts down to the next day).
 - **The Engineer,** a new villager who sells redstone. His job block is the Crafter.
 
 - **The Builder** is turned off in the test build for now while we work on him. Server owners can turn him back on (see [Playing the Test Build](Playing-the-Test-Build)). Then you craft a **Builder's Bench** (2 paper on top, a brick and a crafting table below) and a villager with no job will take it. See below.
@@ -91,8 +91,8 @@ Then you start the level-up and **raiders notice the village is doing well**.
 | --- | ---: | --- | --- |
 | 2 | 5 | 5 | at most 3 waves |
 | 3 | 10 | 15 | at most 5 waves |
-| 4 | 16 | 30, including 6 Nether quests | normal |
-| 5 | 24 | 50, including 8 End quests | normal |
+| 4 | 16 | 25, including 6 Nether quests | normal |
+| 5 | 24 | 35, including 6 End quests | normal |
 
 **Most normal villages start at level 1.** About 1 in 5 is already big enough for level 2, so you just finish a few quests and win the raid.
 
@@ -130,11 +130,11 @@ The ghost looks like a Litematica schematic: see-through blocks with a blue film
 
 **How the board works:**
 
-- **6 new quests every hour, and a new one as soon as a quest is finished,** so a busy server never runs out. There's a mix of gathering, cooking and crafting, fighting, exploring, and animals.
-- **Quests match how far along you are.** Level 1 quests are things you could do while passing through in your first few hours. Level 2 expects some mining and maybe a small farm. Level 3 is getting ready for the Nether and exploring it, level 4 getting ready for the End, and level 5 is for after the dragon. When the next level needs Nether or End quests, there's always at least one on the board.
+- **6 new quests every hour, and a new one as soon as a quest is finished,** so a busy server never runs out. There's a mix of gathering, cooking and crafting, fighting, exploring, and animals, and never more than 2 of one kind.
+- **Quests match how far along you are.** Level 1 quests are things you could do while passing through in your first few hours. Level 2 expects some mining and maybe a small farm. Level 3 is getting ready for the Nether and exploring it, level 4 getting ready for the End, and level 5 is for after the dragon. From level 3 there are always 1 or 2 Nether or End quests on the board, never more, and when the next level needs them at least one is the kind it needs.
 - **Bigger villages ask for more.** Early quests keep showing up, but ask for more (and pay more) the bigger the village gets.
 - **Every quest, with its amount and pay at each level, is on the [Village Quests](Village-Quests) page.**
-- **Fighting quests point you at a place,** like "kill 15 pillagers near the outpost at X, Z". One outpost only ever has one quest, so clearing it once never pays twice.
+- **Fighting quests point you at a place,** like "Kill Pillagers at X, Z" (near the outpost there). One outpost only ever has one quest, so clearing it once never pays twice.
 - **Quests never run out.** Once anyone has started a quest, it stays until it's done.
 - **Hand in what you already have.** Stuff you gathered earlier counts.
 
@@ -163,7 +163,7 @@ The ghost looks like a Litematica schematic: see-through blocks with a blue film
 ## Trading
 
 - **Lots of building blocks,** cheap, from level 1.
-- **Better trades at each level.** Diamond tools, weapons and armor (not enchanted) from level 4.
+- **Better trades at each level.** Most villagers get something new at levels 3, 4 and 5: diamond tools, weapons, armor (not enchanted) and horse armor from level 4, and after the dragon things like Ender Chests, firework rockets, sponges, froglights, an anvil and armor trims. When a village levels up, it tells you how many new trades it unlocked.
 - **Shorter menus:** villager menus are kept short, with new kinds of villager for the extra trades (the Engineer sells redstone). Full lists: [Village Trades](Village-Trades).
 - **Fixed prices.** Prices never change from curing villagers or gossip. Your standing discount and Hero of the Village (as in vanilla) are the only things that make them cheaper, and crowding is the only thing that makes them pricier.
 - **Enchanted books:** librarians only sell books for comfort enchantments (like Efficiency or Silk Touch), never combat or loot ones.

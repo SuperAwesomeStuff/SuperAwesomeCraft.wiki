@@ -5,7 +5,7 @@
 Every villager of a job sells the same things at the same prices. A village's level decides how far down each list its villagers go: a level 3 village sells everything marked level 1 to 3. Villagers outside a village only sell level 1.
 
 - **Discounts for helping** (up to 30% better prices) and **crowding** (up to 50% worse) change what villagers sell you. On things sold by the stack you get more (or fewer) items for the same Emerald: at the top discount, 16 Cobblestone becomes 23. On single items, like tools and books, the Emerald price changes instead. What villagers pay you never changes, except that Hero of the Village works as in vanilla.
-- **Buying from you:** villagers only buy farmed and hunted stuff. Each village buys a set amount of each thing per day at the listed price (see the Steward's **Market** tab). After that it pays almost nothing until the next day.
+- **Buying from you:** villagers only buy farmed and hunted stuff. Each village buys a set amount of each thing per day at the listed price (see the Steward's **Market** tab). After that it pays almost nothing until the next day. A day here is a Minecraft day: every 20 minutes of play.
 - **Never sold:** blaze rods, wither skeleton skulls, shulker shells, ancient debris, netherite, elytra, dragon's breath, the dragon egg, chorus fruit, diamonds, ingots and ores, combat or loot enchanted books, and enchanted gear.
 - **The Engineer** is a new villager who sells redstone. His job block is the Crafter.
 
@@ -60,7 +60,13 @@ See [Villages and Raids](Villages-and-Raids).
 | 3 | Ocean explorer map | vanilla price (Emeralds and a Compass) |  |
 | 3 | Trial explorer map | vanilla price (Emeralds and a Compass) |  |
 | 4 | Packed ice | 4 for 1 Emerald | more per Emerald in snowy villages |
+| 4 | Sea lantern | 2 for 1 Emerald |  |
+| 4 | Glow item frame | 2 for 1 Emerald |  |
 | 5 | Blue ice | 2 Emeralds | more per Emerald in snowy villages |
+| 5 | End rod | 4 for 1 Emerald |  |
+| 5 | Ochre froglight | 4 for 1 Emerald |  |
+| 5 | Verdant froglight | 4 for 1 Emerald |  |
+| 5 | Pearlescent froglight | 4 for 1 Emerald |  |
 | 5 | Woodland explorer map | vanilla price (Emeralds and a Compass) |  |
 
 ## Fletcher
@@ -80,8 +86,11 @@ See [Villages and Raids](Villages-and-Raids).
 | 2 | Pale oak log | 16 for 1 Emerald |  |
 | 2 | Crossbow | 2 Emeralds |  |
 | 2 | Bamboo block | 8 for 1 Emerald | more per Emerald in jungle villages |
+| 3 | Scaffolding | 16 for 1 Emerald |  |
 | 4 | Crimson stem | 16 for 1 Emerald |  |
 | 4 | Warped stem | 16 for 1 Emerald |  |
+| 4 | Spectral arrow | 8 for 1 Emerald |  |
+| 5 | Firework rocket | 16 for 1 Emerald |  |
 
 ## Shepherd
 
@@ -101,6 +110,7 @@ See [Villages and Raids](Villages-and-Raids).
 | 3 | Lime dye | 8 for 1 Emerald |  |
 | 3 | Light blue dye | 8 for 1 Emerald |  |
 | 3 | Cyan dye | 8 for 1 Emerald |  |
+| 3 | Candle | 4 for 1 Emerald |  |
 | 4 | Purple dye | 8 for 1 Emerald |  |
 | 4 | Magenta dye | 8 for 1 Emerald |  |
 | 4 | Pink dye | 8 for 1 Emerald |  |
@@ -116,6 +126,9 @@ See [Villages and Raids](Villages-and-Raids).
 | 2 | Saddle | 6 Emeralds |  |
 | 2 | Bundle | 2 Emeralds |  |
 | 3 | Leather horse armor | 4 Emeralds |  |
+| 4 | Iron horse armor | 4 Emeralds |  |
+| 4 | Golden horse armor | 6 Emeralds |  |
+| 4 | Diamond horse armor | 10 Emeralds |  |
 
 ## Armorer
 
@@ -138,6 +151,7 @@ See [Villages and Raids](Villages-and-Raids).
 | 4 | Diamond chestplate | 40 Emeralds |  |
 | 4 | Diamond leggings | 35 Emeralds |  |
 | 4 | Diamond boots | 20 Emeralds |  |
+| 5 | Trim + " armor trim smithing template | 8 Emeralds |  |
 
 ## Toolsmith
 
@@ -162,6 +176,7 @@ See [Villages and Raids](Villages-and-Raids).
 | 4 | Diamond axe | 16 Emeralds |  |
 | 4 | Diamond shovel | 6 Emeralds |  |
 | 4 | Diamond hoe | 11 Emeralds |  |
+| 5 | Anvil | 12 Emeralds |  |
 
 ## Weaponsmith
 
@@ -198,6 +213,9 @@ See [Villages and Raids](Villages-and-Raids).
 | 3 | Golden carrot | 4 for 1 Emerald |  |
 | 4 | Quartz | 8 for 1 Emerald |  |
 | 4 | Glowstone | 4 for 1 Emerald |  |
+| 4 | Crying obsidian | 2 for 1 Emerald |  |
+| 4 | Magma block | 4 for 1 Emerald |  |
+| 5 | Ender chest | 6 Emeralds |  |
 
 ## Engineer (job block: Crafter)
 
@@ -246,8 +264,15 @@ See [Villages and Raids](Villages-and-Raids).
 | 2 | Melon seeds | 8 for 1 Emerald |  |
 | 2 | Oak sapling | 4 for 1 Emerald |  |
 | 2 | Sweet berries | 8 for 1 Emerald | more per Emerald in taiga villages |
+| 3 | Moss block | 8 for 1 Emerald |  |
+| 3 | Glow berries | 8 for 1 Emerald |  |
+| 3 | Cocoa beans | 8 for 1 Emerald | more per Emerald in jungle villages |
 | 4 | Nether wart | **buys** 16 for 1 Emerald | buys 64 a day at this price |
+| 4 | Crimson fungus | 4 for 1 Emerald |  |
+| 4 | Warped fungus | 4 for 1 Emerald |  |
 | 5 | Chorus fruit | **buys** 16 for 1 Emerald | buys 64 a day at this price |
+| 5 | Torchflower seeds | 4 for 1 Emerald |  |
+| 5 | Pitcher pod | 2 for 1 Emerald |  |
 
 ## Butcher
 
@@ -260,6 +285,8 @@ See [Villages and Raids](Villages-and-Raids).
 | 1 | Lead | 1 Emerald |  |
 | 2 | Rabbit | **buys** 2 for 1 Emerald | buys 16 a day at this price |
 | 2 | Dried kelp block | 8 for 1 Emerald |  |
+| 3 | Cooked porkchop | 6 for 1 Emerald |  |
+| 3 | Cooked mutton | 6 for 1 Emerald |  |
 
 ## Fisherman
 
@@ -274,6 +301,8 @@ See [Villages and Raids](Villages-and-Raids).
 | 2 | Tropical fish | **buys** 8 for 1 Emerald | buys 16 a day at this price |
 | 3 | Prismarine shard | 8 for 1 Emerald |  |
 | 3 | Lily pad | 8 for 1 Emerald | more per Emerald in swamp villages |
+| 4 | Sea pickle | 4 for 1 Emerald |  |
+| 5 | Sponge | 4 Emeralds |  |
 
 ## Librarian
 
@@ -291,6 +320,7 @@ See [Villages and Raids](Villages-and-Raids).
 | 2 | Depth strider I book | 4 Emeralds |  |
 | 2 | Step assist I book | 4 Emeralds |  |
 | 2 | Magnetism I book | 4 Emeralds |  |
+| 3 | Name tag | 4 Emeralds |  |
 | 3 | Frost walker I book | 6 Emeralds |  |
 | 3 | Soul speed I book | 4 Emeralds |  |
 | 3 | Harvesting I book | 4 Emeralds |  |

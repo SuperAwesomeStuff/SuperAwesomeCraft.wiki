@@ -6,7 +6,7 @@ Every quest a Village can offer, when it starts appearing, how much it asks for 
 
 ## How quests work
 
-- **The board** shows 6 fresh quests, swapped for new ones every real hour. When a quest is finished, a new one appears straight away.
+- **The board** shows 6 fresh quests, swapped for new ones every real hour. When a quest is finished, a new one appears straight away. The board never shows more than 2 quests of one kind (gathering, crafting, fighting, exploring, animals), and from level 3 it always has 1 or 2 Nether or End quests, never more.
 - **Anyone can work on any quest.** Up to 6 quests can be in progress at once.
 - **Pay:** half of a quest's Emeralds are paid as you contribute (handing items in, kills, breeding). The other half is a bonus when the quest is finished, split by how much each person did. Your standing with the Village goes up by the same number.
 - **Reroll:** don't like a quest? Anyone can swap any quest on the board for a new one for **2 Emeralds**. If people already worked on it, they keep what they were paid, but the finished-quest bonus is lost. A rerolled quest doesn't count toward the next level.
@@ -24,8 +24,8 @@ A quest starts appearing at its own level and keeps appearing at every level aft
 | ---: | ---: | ---: | --- | --- |
 | 2 | 5 | 5 |  | Raid Omen I, at most 3 waves |
 | 3 | 10 | 15 |  | Raid Omen II, at most 5 waves |
-| 4 | 16 | 30 | 6 Nether quests (marked below) | Raid Omen III |
-| 5 | 24 | 50 | 8 End quests (marked below) | Raid Omen IV |
+| 4 | 16 | 25 | 6 Nether quests (marked below) | Raid Omen III |
+| 5 | 24 | 35 | 6 End quests (marked below) | Raid Omen IV |
 
 ## Level 1: Passing through
 
@@ -82,7 +82,7 @@ A quest starts appearing at its own level and keeps appearing at every level aft
 | Bake Cakes | Crafting | 2 for 5 | 3 for 8 | 4 for 10 | 5 for 13 |
 | Make Bookshelves | Crafting | 3 for 5 | 5 for 8 | 6 for 10 | 8 for 13 |
 | Make Lanterns | Crafting | 4 for 5 | 6 for 8 | 8 for 10 | 10 for 13 |
-| Kill Pillagers near the outpost at X, Z | Combat, near a named outpost | 10 for 10 | 15 for 15 | 20 for 20 | 25 for 25 |
+| Kill Pillagers at X, Z | Combat, near a named outpost | 10 for 10 | 15 for 15 | 20 for 20 | 25 for 25 |
 | Kill Creepers | Combat | 5 for 5 | 8 for 8 | 10 for 10 | 13 for 13 |
 | Kill Witches | Combat | 2 for 6 | 3 for 9 | 4 for 12 | 5 for 15 |
 | Visit a shipwreck | Exploration | 6 Emeralds | 6 Emeralds | 6 Emeralds | 6 Emeralds |
@@ -121,7 +121,7 @@ A quest starts appearing at its own level and keeps appearing at every level aft
 | Visit a warped forest (counts toward level 4) | Exploration | 8 Emeralds | 8 Emeralds | 8 Emeralds |
 | Visit a soul sand valley (counts toward level 4) | Exploration | 8 Emeralds | 8 Emeralds | 8 Emeralds |
 | Visit the basalt deltas (counts toward level 4) | Exploration | 8 Emeralds | 8 Emeralds | 8 Emeralds |
-| Kill Pillagers near the outpost at X, Z | Combat, near a named outpost | 20 for 16 | 30 for 24 | 40 for 32 |
+| Kill Pillagers at X, Z | Combat, near a named outpost | 20 for 16 | 30 for 24 | 40 for 32 |
 | Visit a woodland mansion | Exploration | 20 Emeralds | 20 Emeralds | 20 Emeralds |
 | Visit an ocean monument | Exploration | 15 Emeralds | 15 Emeralds | 15 Emeralds |
 | Visit trial chambers | Exploration | 12 Emeralds | 12 Emeralds | 12 Emeralds |
