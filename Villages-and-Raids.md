@@ -144,12 +144,12 @@ The ghost looks like a Litematica schematic: see-through blocks with a blue film
 - **Don't like a quest?** Anyone can **reroll** any quest on the board at the Steward for **2 Emeralds**, and a new one takes its place. If people already worked on it, they keep what they were paid; only the bonus is lost.
 - **Quests never ask for ores.**
 
-**Helping gets you discounts.** The more you help a village, the more **standing** you have there, and the better its trades get for you: up to 30% better prices. On things sold by the stack you get more for the same Emerald (16 Cobblestone becomes 23 at the top); single items like tools cost fewer Emeralds.
+**Helping gets you discounts.** The more you help a village, the more **standing** you have there, and the better its trades get for you: up to 50% better prices as a Legend. On things sold by the stack you get more for the same Emerald (16 Cobblestone becomes 23 for a Hero and 32 for a Legend); single items like tools cost fewer Emeralds.
 
 - **What gives standing:** quests, helping win raids and handing items to the village.
 - **Hanging around and fighting off mobs at night count a little too,** up to a small daily amount, so AFKing or a mob farm won't get you far.
 - **The Steward always shows where your standing came from** and how big your discount is.
-- **Newcomers catch up fast.** The top discount takes a few days of helping, not the whole Season.
+- **Newcomers catch up fast.** Hero (30%) takes a few days of helping, not the whole Season. Champion and Legend take weeks and add the last 20%.
 - **There's no daily pay.** Nobody earns Emeralds just for having been around longer.
 
 ![The Steward's You tab: your standing, discount and where it came from](images/steward-you.png)
