@@ -4,7 +4,7 @@
 
 Every villager of a job sells the same things at the same prices. A village's level decides how far down each list its villagers go: a level 3 village sells everything marked level 1 to 3. Villagers outside a village only sell level 1.
 
-- **Discounts for helping** (up to 30% off) and **crowding** (up to 50% more) change what villagers sell you. What they pay you never changes.
+- **Discounts for helping** (up to 30% better prices) and **crowding** (up to 50% worse) change what villagers sell you. On things sold by the stack you get more (or fewer) items for the same Emerald: at the top discount, 16 Cobblestone becomes 23. On single items, like tools and books, the Emerald price changes instead. What villagers pay you never changes.
 - **Buying from you:** villagers only buy farmed and hunted stuff. Each village buys a set amount of each thing per day at the listed price (see the Steward's **Market** tab). After that it pays almost nothing until the next day.
 - **Never sold:** blaze rods, wither skeleton skulls, shulker shells, ancient debris, netherite, elytra, dragon's breath, the dragon egg, chorus fruit, diamonds, ingots and ores, combat or loot enchanted books, and enchanted gear.
 - **The Engineer** is a new villager who sells redstone. His job block is the Crafter.

@@ -4,7 +4,7 @@
 
 ## What's built so far
 
-The latest test build (0.2.11) has every part of villages:
+The latest test build (0.2.12) has every part of villages:
 
 - **You can craft bells**, and a villager with no job near a bell becomes its **Steward**. He wears a blue robe and hat trimmed with gold, so he's easy to spot.
 - **The first Steward to take a bell starts a village,** and the bell gets that village's name.
@@ -12,11 +12,11 @@ The latest test build (0.2.11) has every part of villages:
 - **Talk to the Steward** to see the village's level and what the next level needs.
 - **Villagers trade at their village's level.** Villagers outside a village only sell level 1 trades.
 - **Villagers don't level up from trading,** and **prices don't change:** trading a lot doesn't make things dearer, and curing villagers, gossip and Hero of the Village no longer give discounts. (Hero of the Village still gives its gifts.)
-- **Quests.** Open the Steward's **Quests** tab. Hand in items with the button, and kills, breeding and visits count wherever you are. Exploring quests are visits: just go stand in the place. Animal quests count the animals you breed.
+- **Quests.** Open the Steward's **Quests** tab. Hand in items with the button, and kills, breeding and visits count wherever you are. Exploring quests are visits: just go stand in the place. Animal quests count the animals you breed. Every quest is listed on [Village Quests](Village-Quests).
 
 - **Levelling up.** When the Steward's Village tab is all green, press **Start the level-up**. Raiders notice and attack: win the raid and the village goes up a level. Lose and nothing is lost; try again.
 
-- **Discounts for helping.** Quests, winning raids, and spending time in the village and fighting off mobs near it give you standing there. More standing means cheaper trades: 10% off as a Friend, 20% as Trusted, 30% as a Hero. The Steward's **You** tab shows where your standing comes from.
+- **Discounts for helping.** Quests, winning raids, and spending time in the village and fighting off mobs near it give you standing there. More standing means better prices: 10% as a Friend, 20% as Trusted, 30% as a Hero. The Steward's **You** tab shows where your standing comes from.
 
 - **Villager Charters.** Right-click a Wandering Trader and he hands you a Charter (4 per visit). Use it on the ground and a grown-up villager with no job appears.
 - **Leads work on villagers.**
@@ -75,25 +75,24 @@ Villages have **5 levels**, the same as villagers in vanilla (Novice to Master).
 **To level up, the village needs:**
 
 - enough villagers with a bed and a job (any bed and any job block, built however you like),
-- enough different jobs,
 - enough finished quests. Nothing else to pay, and never Emeralds.
 
 Then you start the level-up and **raiders notice the village is doing well**.
 
 - **Win the raid** and the village levels up.
 - **Lose** and nothing breaks; your finished quests still count, so just try again.
-- **It's a normal Minecraft raid,** just like vanilla. Friends can help, and raids never break your builds.
+- **It's a normal Minecraft raid,** just like vanilla, except the first two are shorter: **at most 3 waves** to reach level 2 and **at most 5** to reach level 3. After that it's vanilla's full raid. On Easy, where vanilla raids are already short, nothing changes. Friends can help, and raids never break your builds.
 
 **Levels 1 to 3 only need overworld stuff.** Level 4 is the Nether level and level 5 is the End level: they need quests in those dimensions, and unlock their building blocks (Nether bricks, basalt and blackstone at level 4, End stone and purpur at level 5).
 
 **First guess at what each level needs** (we'll change these after playtesting):
 
-| Level | Villagers with a bed and a job | Different jobs | Quests finished |
-| --- | ---: | ---: | --- |
-| 2 | 5 | 3 | 5 |
-| 3 | 10 | 5 | 15 |
-| 4 | 16 | 8 | 30, including 6 Nether quests |
-| 5 | 24 | 11 | 50, including 8 End quests |
+| Level | Villagers with a bed and a job | Quests finished | Raid |
+| --- | ---: | --- | --- |
+| 2 | 5 | 5 | at most 3 waves |
+| 3 | 10 | 15 | at most 5 waves |
+| 4 | 16 | 30, including 6 Nether quests | normal |
+| 5 | 24 | 50, including 8 End quests | normal |
 
 **Most normal villages start at level 1.** About 1 in 5 is already big enough for level 2, so you just finish a few quests and win the raid.
 
@@ -101,7 +100,7 @@ Then you start the level-up and **raiders notice the village is doing well**.
 
 **Build however you like.** Nothing checks your buildings. A villager counts as soon as he has a bed and a job block, just like vanilla.
 
-**Villagers don't like sleeping crammed together.** If more than 3 other villagers sleep within about 6 blocks of one, he gets grumpy and his prices go up (up to 50% more) until the next night. A villager who can't sleep (no bed, or he can't reach it) is grumpy too, so shutting villagers in tiny cells doesn't work. Normal village houses never cause this; a wall of beds does.
+**Villagers don't like sleeping crammed together.** If a villager's bed has more than 3 other beds within about 6 blocks, he gets grumpy and his prices go up (up to 50% more). It goes by where the beds are, so sleeping through the night never catches villagers on their way to bed, and spreading the beds out fixes it straight away. A villager with no bed is grumpy too. Shutting villagers in tiny cells away from their beds doesn't work either, because a villager who can't reach his bed soon gives it up. Normal village houses never cause this; a wall of beds does.
 
 **Don't like building?** Hire a **Builder villager**.
 
@@ -131,8 +130,10 @@ The ghost looks like a Litematica schematic: see-through blocks with a blue film
 
 **How the board works:**
 
-- **6 new quests every hour.** There's a mix of gathering, cooking and crafting, fighting, exploring, and animals.
-- **New kinds of quests unlock as the village levels up.** Pillager outposts and overworld structures at level 2, brewing and the Nether at level 3, getting to the End at level 4, and the End itself at level 5. When the next level needs Nether or End quests, there's always at least one on the board.
+- **6 new quests every hour, and a new one as soon as a quest is finished,** so a busy server never runs out. There's a mix of gathering, cooking and crafting, fighting, exploring, and animals.
+- **Quests match how far along you are.** Level 1 quests are things you could do while passing through in your first few hours. Level 2 expects some mining and maybe a small farm. Level 3 is getting ready for the Nether and exploring it, level 4 getting ready for the End, and level 5 is for after the dragon. When the next level needs Nether or End quests, there's always at least one on the board.
+- **Bigger villages ask for more.** Early quests keep showing up, but ask for more (and pay more) the bigger the village gets.
+- **Every quest, with its amount and pay at each level, is on the [Village Quests](Village-Quests) page.**
 - **Fighting quests point you at a place,** like "kill 15 pillagers near the outpost at X, Z". One outpost only ever has one quest, so clearing it once never pays twice.
 - **Quests never run out.** Once anyone has started a quest, it stays until it's done.
 - **Hand in what you already have.** Stuff you gathered earlier counts.
@@ -140,10 +141,10 @@ The ghost looks like a Litematica schematic: see-through blocks with a blue film
 **Quest pay.** You're paid for everything you hand in or kill, straight away, and there's a bonus for everyone who helped when the quest is finished.
 
 - **Up to 6 quests in progress** at once. When that's full, finish one before starting another.
-- **Stuck on a quest?** Anyone can drop it at the Steward. You keep what you were already paid; only the bonus is lost.
+- **Don't like a quest?** Anyone can **reroll** any quest on the board at the Steward for **2 Emeralds**, and a new one takes its place. If people already worked on it, they keep what they were paid; only the bonus is lost.
 - **Quests never ask for ores.**
 
-**Helping gets you discounts.** The more you help a village, the more **standing** you have there, and the cheaper its trades get for you: up to 30% off.
+**Helping gets you discounts.** The more you help a village, the more **standing** you have there, and the better its trades get for you: up to 30% better prices. On things sold by the stack you get more for the same Emerald (16 Cobblestone becomes 23 at the top); single items like tools cost fewer Emeralds.
 
 - **What gives standing:** quests, helping win raids and handing items to the village.
 - **Hanging around and fighting off mobs at night count a little too,** up to a small daily amount, so AFKing or a mob farm won't get you far.
