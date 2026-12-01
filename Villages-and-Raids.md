@@ -4,7 +4,7 @@
 
 ## What's built so far
 
-The latest test build (0.2.13) has every part of villages:
+The latest test build (0.2.14) has every part of villages:
 
 - **You can craft bells**, and a villager with no job near a bell becomes its **Steward**. He wears a blue robe and hat trimmed with gold, so he's easy to spot.
 - **The first Steward to take a bell starts a village,** and the bell gets that village's name.
@@ -26,7 +26,7 @@ The latest test build (0.2.13) has every part of villages:
 - **Selling to villagers.** Farmers, Butchers, Fishermen, Shepherds and Clerics buy farmed and hunted stuff, up to a daily amount per village (the Steward's **Market** tab shows it).
 - **The Engineer,** a new villager who sells redstone. His job block is the Crafter.
 
-- **The Builder.** Craft a **Builder's Bench** (2 paper on top, a brick and a crafting table below) and a villager with no job will take it. See below.
+- **The Builder** is turned off in the test build for now while we work on him. Server owners can turn him back on (see [Playing the Test Build](Playing-the-Test-Build)). Then you craft a **Builder's Bench** (2 paper on top, a brick and a crafting table below) and a villager with no job will take it. See below.
 
 ## The basics
 
@@ -102,7 +102,7 @@ Then you start the level-up and **raiders notice the village is doing well**.
 
 **Villagers don't like sleeping crammed together.** If a villager's bed has more than 3 other beds within about 6 blocks, he gets grumpy and his prices go up (up to 50% more). It goes by where the beds are, so sleeping through the night never catches villagers on their way to bed, and spreading the beds out fixes it straight away. A villager with no bed is grumpy too. Shutting villagers in tiny cells away from their beds doesn't work either, because a villager who can't reach his bed soon gives it up. Normal village houses never cause this; a wall of beds does.
 
-**Don't like building?** Hire a **Builder villager**.
+**Don't like building?** Hire a **Builder villager**. *(Turned off in the test build for now; this is how he works when he's on.)*
 
 - Right-click him and pick any vanilla village building, from any biome. Every design is available from the start.
 - See it in 3D on his screen first, and drag the picture to turn it.

@@ -28,6 +28,18 @@ When a new build comes out, import the new `.mrpack` the same way.
 
 All enchanting costs are in `config/superawesomecraft/enchanting.json`. It appears the first time the server (or a singleplayer world) starts. Edit it and run `/reload`; players see the new costs straight away. Delete the file to get the defaults back. After installing a new build, delete it once so you get that build's costs.
 
+## Changing village settings
+
+Village numbers are in `config/superawesomecraft/villages.json`, which works the same way as the enchanting file: it appears the first time the server (or a singleplayer world) starts, you edit it and run `/reload`, and you delete it to get the defaults back. You can change:
+
+- **The Builder:** `builder.enabled` turns him on or off. He's **off** for now. While he's off, his bench can't be crafted and villagers won't take it as a job, and any Builder loses the job. You can also change how fast he builds and how far away he works.
+- **Levelling up:** how many villagers and quests each level needs, the raid's Raid Omen level, and the most waves it can have (0 means a normal raid).
+- **The quest board:** how many quests it offers, how many can be in progress, how often it refreshes, the reroll fee, and how much quests grow in bigger villages.
+- **Every quest:** its amount, pay and the level it starts at, or `"enabled": false` to stop offering it.
+- **Standing bands, crowding, Hero of the Village's discount** (on or off) and **free Charters** per Wandering Trader.
+
+If the file has a mistake, the server keeps the old settings and says so in the log. Turning the Builder on or off needs a `/reload` (or restart) for the recipe to appear or go.
+
 ## What the server writes down
 
 To learn how the new systems get played, a server running the mod keeps a log in `world/superawesomecraft/playtest/`. It records:

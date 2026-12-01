@@ -12,6 +12,7 @@ Every quest a Village can offer, when it starts appearing, how much it asks for 
 - **Reroll:** don't like a quest? Anyone can swap any quest on the board for a new one for **2 Emeralds**. If people already worked on it, they keep what they were paid, but the finished-quest bonus is lost. A rerolled quest doesn't count toward the next level.
 - **Visits** count once per person. The first player to stand in the place finishes the quest.
 - **Kills near the Village** count within 64 blocks of its bell. Outpost quests name an outpost, and kills within 48 blocks of it count.
+- **Server owners can change every number on this page** in `config/superawesomecraft/villages.json` (see [Playing the Test Build](Playing-the-Test-Build)). This page shows the defaults.
 
 ## Bigger villages ask for more
 

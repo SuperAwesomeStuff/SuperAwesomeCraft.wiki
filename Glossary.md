@@ -12,7 +12,7 @@
 | **Power** | Combat gear and extra hearts. Earned through Eras. |
 | **Village** | A normal Minecraft village, either one that spawned or one players started, that can level up. Its bell is what makes it that village. See [Villages and Raids](Villages-and-Raids). |
 | **Steward** | A villager whose job block is the bell. You go to him for quests and levelling the village up. The village keeps working without him. |
-| **Builder** | A villager whose job block is the Builder's Bench. He builds any vanilla village building for you, using the blocks you put in the chest by his bench. |
+| **Builder** | A villager whose job block is the Builder's Bench. He builds any vanilla village building for you, using the blocks you put in the chest by his bench. Turned off in the test build for now. |
 | **Prosperity** | A village's level, from 1 to 5. Raising it levels up its villagers and unlocks better trades. |
 | **Standing** | How much you've helped a village. The more you have, the cheaper that village's trades are for you. |
 | **Crowding** | When too many villagers sleep close together. It makes their trades cost more. |
