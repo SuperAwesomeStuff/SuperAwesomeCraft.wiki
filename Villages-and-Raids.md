@@ -4,7 +4,7 @@
 
 ## What's built so far
 
-The latest test build (0.2.15) has every part of villages:
+The latest test build (0.2.16) has every part of villages:
 
 - **You can craft bells**, and a villager with no job near a bell becomes its **Steward**. He wears a blue robe and hat trimmed with gold, so he's easy to spot.
 - **The first Steward to take a bell starts a village,** and the bell gets that village's name.
@@ -22,7 +22,7 @@ The latest test build (0.2.15) has every part of villages:
 - **Leads work on villagers.**
 - **Crowding.** Villagers that sleep crammed together (or can't sleep at all) get grumpy and charge more until the next night.
 
-- **The new trades.** Every villager of a job sells the same things, with more unlocking as the village levels up: lots of building blocks, tools and armor, Nether blocks, diamond gear and horse armor at level 4, and End blocks, Ender Chests, firework rockets, sponges and more at level 5. See [Village Trades](Village-Trades) for the full lists.
+- **The new trades.** Every villager of a job sells the same things, with more unlocking as the village levels up: lots of building blocks, tools and armor, Nether blocks and diamond gear at level 4, and late-game things like froglights, sponges and firework rockets at level 5. See [Village Trades](Village-Trades) for the full lists.
 - **Selling to villagers.** Farmers, Butchers, Fishermen, Shepherds and Clerics buy farmed and hunted stuff, up to a daily amount per village that resets every Minecraft day, 20 minutes of play (the Steward's **Market** tab shows it and counts down to the next day).
 - **The Engineer,** a new villager who sells redstone. His job block is the Crafter.
 
@@ -163,8 +163,8 @@ The ghost looks like a Litematica schematic: see-through blocks with a blue film
 ## Trading
 
 - **Lots of building blocks,** cheap, from level 1.
-- **Better trades at each level.** Most villagers get something new at levels 3, 4 and 5: diamond tools, weapons, armor (not enchanted) and horse armor from level 4, and after the dragon things like Ender Chests, firework rockets, sponges, froglights, an anvil and armor trims. When a village levels up, it tells you how many new trades it unlocked.
-- **Shorter menus:** villager menus are kept short, with new kinds of villager for the extra trades (the Engineer sells redstone). Full lists: [Village Trades](Village-Trades).
+- **Better trades at each level.** Most villagers get something new at every level, and when a village levels up it tells you how many new trades it unlocked.
+- **Each level matches how far along you are.** Level 1 has food, copper gear, a bucket and bulk blocks for anyone passing through. Level 2 has iron gear, base blocks, saplings and colours (concrete, stained glass and terracotta). Level 3 has obsidian, gold armor for piglins, an anvil, and cave and farm blocks. Level 4 has Nether blocks, diamond gear, Ender Chests, golden apples and blue ice. Level 5 has End blocks, froglights, sponges, firework rockets, armor trims and other late-game things. The Engineer sells redstone. Full lists: [Village Trades](Village-Trades).
 - **Fixed prices.** Prices never change from curing villagers or gossip. Your standing discount and Hero of the Village (as in vanilla) are the only things that make them cheaper, and crowding is the only thing that makes them pricier.
 - **Enchanted books:** librarians only sell books for comfort enchantments (like Efficiency or Silk Touch), never combat or loot ones.
 - **Never sold:** things that make you stronger, like blaze rods, wither skeleton skulls, shulker shells, netherite and combat enchanted books.
