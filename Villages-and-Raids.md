@@ -4,7 +4,7 @@
 
 ## What's built so far
 
-The latest test build (0.2.19) has every part of villages:
+The latest test build (0.2.20) has every part of villages:
 
 - **You can craft bells**, and a villager with no job near a bell becomes its **Steward**. He wears a blue robe and hat trimmed with gold, so he's easy to spot.
 - **The first Steward to take a bell starts a village,** and the bell gets that village's name.
@@ -27,7 +27,7 @@ The latest test build (0.2.19) has every part of villages:
 - **Selling to villagers.** Farmers, Butchers, Fishermen, Shepherds and Clerics buy farmed and hunted stuff, up to a daily amount per village that resets every Minecraft day, 20 minutes of play. Pick one of their buy trades and the bar under their name shows how much more the village wants today.
 - **The Engineer,** a new villager who sells redstone. His job block is the Crafter.
 
-- **The Builder** is turned off in the test build for now while we work on him. Server owners can turn him back on (see [Playing the Test Build](Playing-the-Test-Build)). Then you craft a **Builder's Bench** (2 paper on top, a brick and a crafting table below) and a villager with no job will take it. See below.
+- **The Builder.** Craft a **Builder's Bench** (2 paper on top, a brick and a crafting table below) and a villager with no job will take it. Then use **blueprints** to tell him what to build and where, or to copy your own builds. See below.
 
 ## The basics
 
@@ -103,20 +103,26 @@ Then you start the level-up and **raiders notice the village is doing well**.
 
 **Villagers don't like sleeping crammed together.** If a villager's bed has more than 3 other beds within about 6 blocks, he gets grumpy and his prices go up (up to 50% more). It goes by where the beds are, so sleeping through the night never catches villagers on their way to bed, and spreading the beds out fixes it straight away. A villager with no bed is grumpy too. Shutting villagers in tiny cells away from their beds doesn't work either, because a villager who can't reach his bed soon gives it up. Normal village houses never cause this; a wall of beds does.
 
-**Don't like building?** Hire a **Builder villager**. *(Turned off in the test build for now; this is how he works when he's on.)*
+**Don't like building?** Hire a **Builder villager**. You tell him what to build with a **blueprint**.
 
-- Right-click him and pick any vanilla village building, from any biome. Every design is available from the start.
-- See it in 3D on his screen first, and drag the picture to turn it.
-- Press **Plan it in front of me**. A **ghost** of the building appears 2 blocks in front of you, with its door facing you. Walk around it to check it's the right way round, then **Turn** it or move it up and down. Anything in the way shows red.
-- Put the materials in a chest next to his bench. His screen lists what's still missing. Then press **Build** and he builds it block by block.
+- **Craft a Blank Blueprint** from paper and blue dye.
+- **Right-click the Builder's Bench with it** and pick any vanilla village building, from any biome. See it in 3D first, and drag the picture to turn it.
+- **Right-click a block to place it.** A **ghost** of the building appears there with its door facing you. Walk around it to check; right-click somewhere else to move it. Anything in the way shows red.
+- **Give the blueprint to the Builder** (right-click him with it). He looks it over, hands it straight back and gets to work. You can place the same blueprint again for another one.
+- Put the materials in a chest next to his bench. Right-click him empty-handed to see what's still missing and how far he's got.
+- **He works on site.** He walks over to the building and stays there while he works, goes to bed at night, and carries on in the morning.
 - It costs the same blocks as building it yourself, nothing more. Chests come empty.
 - He never breaks your blocks. If something's in the way he waits and tells you where.
 
-![The Builder's screen: every vanilla village building, a 3D preview you can drag to turn, and what to put in his chest](images/builder-screen.png)
+**Copy your own builds.** With a blank blueprint, right-click one corner of something you built and then the opposite corner. Stand facing where the door should be and shift-right-click to lock it in. Now the Builder can build copies of it anywhere (up to 32 blocks on each side). Put a blueprint in the crafting grid on its own to wipe it.
+
+![The Builder's Bench: pick a building for your blueprint](images/builder-bench.png)
+
+![The Builder's screen: his job in 3D, where it is, and what to put in his chest](images/builder-screen.png)
 
 The ghost looks like a Litematica schematic: see-through blocks with a blue film where nothing's built yet, red where something's in the way, orange where the right block faces the wrong way, and a yellow box around the whole building.
 
-![A planned house's ghost, with one block in the way (red)](images/builder-ghost.png)
+![A placed house's ghost, with one block in the way (red)](images/builder-ghost.png)
 
 ![The same house after the Builder finished it](images/builder-finished.png)
 

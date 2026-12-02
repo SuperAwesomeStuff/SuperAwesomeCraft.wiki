@@ -32,7 +32,7 @@ All enchanting costs are in `config/superawesomecraft/enchanting.json`. It appea
 
 Village numbers are in `config/superawesomecraft/villages.json`, which works the same way as the enchanting file: it appears the first time the server (or a singleplayer world) starts, you edit it and run `/reload`, and you delete it to get the defaults back. You can change:
 
-- **The Builder:** `builder.enabled` turns him on or off. He's **off** for now. While he's off, his bench can't be crafted and villagers won't take it as a job, and any Builder loses the job. You can also change how fast he builds and how far away he works.
+- **The Builder:** `builder.enabled` turns him, his bench and blueprints on or off (on by default). While he's off, his bench and blueprints can't be crafted, villagers won't take the bench as a job, and any Builder loses the job. `builder.work_range` is how close to a building he has to be to work on it, and `builder.max_blueprint_size` the longest side of a copied build.
 - **Levelling up:** how many villagers and quests each level needs, the raid's Raid Omen level, and the most waves it can have (0 means a normal raid).
 - **The quest board:** how many quests it offers, how many can be in progress, how often it refreshes, the reroll fee, and how much quests grow in bigger villages.
 - **Every quest:** its amount, pay and the level it starts at, or `"enabled": false` to stop offering it.
