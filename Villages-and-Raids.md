@@ -4,7 +4,7 @@
 
 ## What's built so far
 
-The latest test build (0.2.18) has every part of villages:
+The latest test build (0.2.19) has every part of villages:
 
 - **You can craft bells**, and a villager with no job near a bell becomes its **Steward**. He wears a blue robe and hat trimmed with gold, so he's easy to spot.
 - **The first Steward to take a bell starts a village,** and the bell gets that village's name.
@@ -13,9 +13,9 @@ The latest test build (0.2.18) has every part of villages:
 - **Villagers trade at their village's level.** Villagers outside a village only sell level 1 trades.
 - **Villagers don't level up from trading,** and **prices don't change:** trading a lot doesn't make things dearer, and curing villagers and gossip no longer give discounts. **Hero of the Village works like vanilla:** win a raid and the village's prices drop for 40 minutes, and villagers throw you gifts.
 - **Steward and Builder wait for you.** While you're in their menu they come over and stand still, looking at you, like a villager you're trading with. All village messages show in chat.
-- **Quests.** Open the Steward's **Quests** tab. Hand in items with the button, and kills, breeding and visits count wherever you are. Exploring quests are visits: just go stand in the place. Animal quests count the animals you breed. Every quest is listed on [Village Quests](Village-Quests).
+- **Quests.** Talk to the Steward: his screen looks like a villager's trade screen, and his trades are the quests. To hand something in, pick the quest and take the Emeralds, like doing a trade. Kills, breeding and visits count wherever you are. Exploring quests are visits: just go stand in the place. Animal quests count the animals you breed. Every quest is listed on [Village Quests](Village-Quests).
 
-- **Levelling up.** When the Steward's Village tab is all green, press **Start the level-up**. Raiders notice and attack: win the raid and the village goes up a level. Lose and nothing is lost; try again.
+- **Levelling up.** The bar under the Steward's name shows how close the village is to the next level (hover it for the checklist). When it's ready, his first trade turns from a red X to a bell: take the bell to start the level-up. Raiders notice and attack: win the raid and the village goes up a level. Lose and nothing is lost; try again.
 
 - **Discounts for helping.** Quests, winning raids, and spending time in the village and fighting off mobs near it give you standing there. More standing means better prices: 10% as a Friend, 20% as Trusted, 30% as a Hero, 40% as a Champion and 50% as a Legend. Hero takes a few days; Champion and Legend take weeks, mostly in bigger villages where quests pay more. The Steward's **You** tab shows where your standing comes from.
 
@@ -24,7 +24,7 @@ The latest test build (0.2.18) has every part of villages:
 - **Crowding.** Villagers whose beds are crammed together (or who have no bed) charge more. Spread the beds out and prices drop straight away. A crowded villager shakes his head and grumbles when you go to trade, and a chat message says why.
 
 - **The new trades.** Every villager of a job sells the same things, with more unlocking as the village levels up: lots of building blocks, tools and armor, Nether blocks and diamond gear at level 4, and late-game things like froglights, sponges and firework rockets at level 5. See [Village Trades](Village-Trades) for the full lists.
-- **Selling to villagers.** Farmers, Butchers, Fishermen, Shepherds and Clerics buy farmed and hunted stuff, up to a daily amount per village that resets every Minecraft day, 20 minutes of play (the Steward's **Market** tab shows it and counts down to the next day).
+- **Selling to villagers.** Farmers, Butchers, Fishermen, Shepherds and Clerics buy farmed and hunted stuff, up to a daily amount per village that resets every Minecraft day, 20 minutes of play. Pick one of their buy trades and the bar under their name shows how much more the village wants today.
 - **The Engineer,** a new villager who sells redstone. His job block is the Crafter.
 
 - **The Builder** is turned off in the test build for now while we work on him. Server owners can turn him back on (see [Playing the Test Build](Playing-the-Test-Build)). Then you craft a **Builder's Bench** (2 paper on top, a brick and a crafting table below) and a villager with no job will take it. See below.
@@ -48,7 +48,7 @@ The latest test build (0.2.18) has every part of villages:
 - levelling the village up,
 - seeing how the village is doing and how much you've helped.
 
-![The Steward's Village tab: the level and what the next one needs](images/steward-village.png)
+![The Steward's screen: his trades are the quests, the first one starts the level-up, and the bar shows how close the next level is](images/steward.png)
 
 **The bell is the village.** The first Steward to claim a bell makes it that village's bell, and the village's level, quests and your standing are tied to it.
 
@@ -124,7 +124,10 @@ The ghost looks like a Litematica schematic: see-through blocks with a blue film
 
 **Quests belong to the whole village.**
 
-![The Steward's Quests tab](images/steward-quests.png)
+![Handing in a quest: pick it and take the Emeralds, like a trade](images/steward-hand-in.png)
+
+- **Handing in works like a trade.** Pick the quest, your items go in the slot, and taking the Emeralds hands them in.
+- **Reroll** a quest by shift-clicking it twice.
 
 - **No setup:** anyone can work on any quest, with no signing up or inviting friends.
 - **Everyone gets paid** for what they put in. Two people working on the same quest are teaming up, not competing.
@@ -149,17 +152,16 @@ The ghost looks like a Litematica schematic: see-through blocks with a blue film
 
 - **What gives standing:** quests, helping win raids and handing items to the village.
 - **Hanging around and fighting off mobs at night count a little too,** up to a small daily amount, so AFKing or a mob farm won't get you far.
-- **The Steward always shows where your standing came from** and how big your discount is.
+- **The Steward always shows where your standing came from** and how big your discount is: hover the village's name on his screen.
 - **Newcomers catch up fast.** Hero (30%) takes a few days of helping, not the whole Season. Champion and Legend take weeks and add the last 20%.
 - **There's no daily pay.** Nobody earns Emeralds just for having been around longer.
 
-![The Steward's You tab: your standing, discount and where it came from](images/steward-you.png)
 
 **Selling to villagers.** Villagers buy farmed and hunted stuff (crops, meat, fish, wool, mob drops), but never ores or diamonds.
 
-- **Each village wants a set amount of each thing per day,** shown on the Steward's Market tab. Past that, it pays almost nothing until the next day.
+- **Each village wants a set amount of each thing per day.** Pick a buy trade and the bar under the villager's name shows how much the village has bought today and how much more it wants. Past that, it pays almost nothing until the next day (every 20 minutes of play).
 
-![The Steward's Market tab: what the village still buys today](images/steward-market.png)
+![A Farmer's trades: the bar shows the village wants 24 more Wheat today](images/trade-demand.png)
 
 ## Trading
 
