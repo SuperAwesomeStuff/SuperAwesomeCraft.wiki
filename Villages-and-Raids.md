@@ -4,7 +4,7 @@
 
 ## What's built so far
 
-The latest test build (0.2.20) has every part of villages:
+The latest test build (0.2.21) has every part of villages:
 
 - **You can craft bells**, and a villager with no job near a bell becomes its **Steward**. He wears a blue robe and hat trimmed with gold, so he's easy to spot.
 - **The first Steward to take a bell starts a village,** and the bell gets that village's name.
@@ -28,6 +28,7 @@ The latest test build (0.2.20) has every part of villages:
 - **The Engineer,** a new villager who sells redstone. His job block is the Crafter.
 
 - **The Builder.** Craft a **Builder's Bench** (2 paper on top, a brick and a crafting table below) and a villager with no job will take it. Then use **blueprints** to tell him what to build and where, or to copy your own builds. See below.
+- **Stewards first.** A village with no Steward gets one before its other jobs: a villager heading for a workstation takes a free bell instead.
 
 ## The basics
 
@@ -106,15 +107,14 @@ Then you start the level-up and **raiders notice the village is doing well**.
 **Don't like building?** Hire a **Builder villager**. You tell him what to build with a **blueprint**.
 
 - **Craft a Blank Blueprint** from paper and blue dye.
-- **Right-click the Builder's Bench with it** and pick any vanilla village building, from any biome. See it in 3D first, and drag the picture to turn it.
-- **Right-click a block to place it.** A **ghost** of the building appears there with its door facing you. Walk around it to check; right-click somewhere else to move it. Anything in the way shows red.
-- **Give the blueprint to the Builder** (right-click him with it). He looks it over, hands it straight back and gets to work. You can place the same blueprint again for another one.
-- Put the materials in a chest next to his bench. Right-click him empty-handed to see what's still missing and how far he's got.
+- **Open the Builder's Bench**, put the blueprint in its slot, pick any vanilla village building (see it in 3D and drag to turn it) and press **Choose**. The blueprint now shows a little map.
+- **Right-click a block with it to place it.** A **ghost** of the building appears there with its door facing you. Walk around it to check; right-click somewhere else to move it. Anything in the way shows red.
+- **Open the Builder and put the blueprint in his slot.** He shows the building, what's still missing from the chest next to his bench, and anything in the way. Press **Start**, and you can take the blueprint back out to place it again for another one. If you leave it with him, he keeps it and its ghost stays up for everyone to see.
 - **He works on site.** He walks over to the building and stays there while he works, goes to bed at night, and carries on in the morning.
 - It costs the same blocks as building it yourself, nothing more. Chests come empty.
 - He never breaks your blocks. If something's in the way he waits and tells you where.
 
-**Copy your own builds.** With a blank blueprint, right-click one corner of something you built and then the opposite corner. Stand facing where the door should be and shift-right-click to lock it in. Now the Builder can build copies of it anywhere (up to 32 blocks on each side). Put a blueprint in the crafting grid on its own to wipe it.
+**Copy your own builds.** With a blank blueprint, right-click two opposite corners of something you built (any blocks, natural ones too). A box outline shows what will be copied. **Sneak and scroll** to grow or shrink the side of the box you're facing, so it can reach up to a roof or out over air without placing marker blocks. Then stand facing where the door should be and shift-right-click to lock it in. Now the Builder can build copies of it anywhere (up to 32 blocks on each side). Put a blueprint in the crafting grid on its own to wipe it.
 
 ![The Builder's Bench: pick a building for your blueprint](images/builder-bench.png)
 
