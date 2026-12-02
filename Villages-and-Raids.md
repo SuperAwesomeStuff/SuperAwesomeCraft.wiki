@@ -4,7 +4,7 @@
 
 ## What's built so far
 
-The latest test build (0.2.17) has every part of villages:
+The latest test build (0.2.18) has every part of villages:
 
 - **You can craft bells**, and a villager with no job near a bell becomes its **Steward**. He wears a blue robe and hat trimmed with gold, so he's easy to spot.
 - **The first Steward to take a bell starts a village,** and the bell gets that village's name.
@@ -12,6 +12,7 @@ The latest test build (0.2.17) has every part of villages:
 - **Talk to the Steward** to see the village's level and what the next level needs.
 - **Villagers trade at their village's level.** Villagers outside a village only sell level 1 trades.
 - **Villagers don't level up from trading,** and **prices don't change:** trading a lot doesn't make things dearer, and curing villagers and gossip no longer give discounts. **Hero of the Village works like vanilla:** win a raid and the village's prices drop for 40 minutes, and villagers throw you gifts.
+- **Steward and Builder wait for you.** While you're in their menu they come over and stand still, looking at you, like a villager you're trading with. All village messages show in chat.
 - **Quests.** Open the Steward's **Quests** tab. Hand in items with the button, and kills, breeding and visits count wherever you are. Exploring quests are visits: just go stand in the place. Animal quests count the animals you breed. Every quest is listed on [Village Quests](Village-Quests).
 
 - **Levelling up.** When the Steward's Village tab is all green, press **Start the level-up**. Raiders notice and attack: win the raid and the village goes up a level. Lose and nothing is lost; try again.
@@ -20,7 +21,7 @@ The latest test build (0.2.17) has every part of villages:
 
 - **Villager Charters.** Right-click a Wandering Trader and he hands you a Charter (4 per visit). Use it on the ground and a grown-up villager with no job appears.
 - **Leads work on villagers.**
-- **Crowding.** Villagers that sleep crammed together (or can't sleep at all) get grumpy and charge more until the next night.
+- **Crowding.** Villagers whose beds are crammed together (or who have no bed) charge more. Spread the beds out and prices drop straight away. A crowded villager shakes his head and grumbles when you go to trade, and a chat message says why.
 
 - **The new trades.** Every villager of a job sells the same things, with more unlocking as the village levels up: lots of building blocks, tools and armor, Nether blocks and diamond gear at level 4, and late-game things like froglights, sponges and firework rockets at level 5. See [Village Trades](Village-Trades) for the full lists.
 - **Selling to villagers.** Farmers, Butchers, Fishermen, Shepherds and Clerics buy farmed and hunted stuff, up to a daily amount per village that resets every Minecraft day, 20 minutes of play (the Steward's **Market** tab shows it and counts down to the next day).
