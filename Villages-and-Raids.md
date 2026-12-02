@@ -4,7 +4,7 @@
 
 ## What's built so far
 
-The latest test build (0.2.21) has every part of villages:
+The latest test build (0.2.22) has every part of villages:
 
 - **You can craft bells**, and a villager with no job near a bell becomes its **Steward**. He wears a blue robe and hat trimmed with gold, so he's easy to spot.
 - **The first Steward to take a bell starts a village,** and the bell gets that village's name.
@@ -104,17 +104,17 @@ Then you start the level-up and **raiders notice the village is doing well**.
 
 **Villagers don't like sleeping crammed together.** If a villager's bed has more than 3 other beds within about 6 blocks, he gets grumpy and his prices go up (up to 50% more). It goes by where the beds are, so sleeping through the night never catches villagers on their way to bed, and spreading the beds out fixes it straight away. A villager with no bed is grumpy too. Shutting villagers in tiny cells away from their beds doesn't work either, because a villager who can't reach his bed soon gives it up. Normal village houses never cause this; a wall of beds does.
 
-**Don't like building?** Hire a **Builder villager**. You tell him what to build with a **blueprint**.
+**Don't like building?** Hire a **Builder villager**, and tell him what to build with a **blueprint** (paper and blue dye).
 
-- **Craft a Blank Blueprint** from paper and blue dye.
-- **Open the Builder's Bench**, put the blueprint in its slot, pick any vanilla village building (see it in 3D and drag to turn it) and press **Choose**. The blueprint now shows a little map.
-- **Right-click a block with it to place it.** A **ghost** of the building appears there with its door facing you. Walk around it to check; right-click somewhere else to move it. Anything in the way shows red.
-- **Open the Builder and put the blueprint in his slot.** He shows the building, what's still missing from the chest next to his bench, and anything in the way. Press **Start**, and you can take the blueprint back out to place it again for another one. If you leave it with him, he keeps it and its ghost stays up for everyone to see.
-- **He works on site.** He walks over to the building and stays there while he works, goes to bed at night, and carries on in the morning.
-- It costs the same blocks as building it yourself, nothing more. Chests come empty.
-- He never breaks your blocks. If something's in the way he waits and tells you where.
+1. **Pick a building:** put the blueprint in the Builder's Bench, choose any vanilla village building, press **Choose**.
+2. **Place it:** right-click a block. A ghost shows where it goes, door facing you.
+3. **Hand it over:** put the blueprint in the Builder's slot, check what he needs, press **Start**. Take the blueprint back to reuse it.
 
-**Copy your own builds.** With a blank blueprint, right-click two opposite corners of something you built (any blocks, natural ones too). A box outline shows what will be copied. **Sneak and scroll** to grow or shrink the side of the box you're facing, so it can reach up to a roof or out over air without placing marker blocks. Then stand facing where the door should be and shift-right-click to lock it in. Now the Builder can build copies of it anywhere (up to 32 blocks on each side). Put a blueprint in the crafting grid on its own to wipe it.
+- Materials go in the chest next to his bench. They cost the same as building it yourself.
+- He builds on site during the day and never breaks your blocks.
+- If he dies, he drops the blueprint. A new Builder can finish the job.
+
+**Copy your own builds:** right-click two corners with a blank blueprint, **sneak and scroll** to resize the box, then shift-right-click facing the door. Craft a blueprint on its own to wipe it.
 
 ![The Builder's Bench: pick a building for your blueprint](images/builder-bench.png)
 
