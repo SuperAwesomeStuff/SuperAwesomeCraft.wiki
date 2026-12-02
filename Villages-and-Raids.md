@@ -4,7 +4,7 @@
 
 ## What's built so far
 
-The latest test build (0.2.22) has every part of villages:
+The latest test build (0.2.23) has every part of villages:
 
 - **You can craft bells**, and a villager with no job near a bell becomes its **Steward**. He wears a blue robe and hat trimmed with gold, so he's easy to spot.
 - **The first Steward to take a bell starts a village,** and the bell gets that village's name.
@@ -106,7 +106,7 @@ Then you start the level-up and **raiders notice the village is doing well**.
 
 **Don't like building?** Hire a **Builder villager**, and tell him what to build with a **blueprint** (paper and blue dye).
 
-1. **Pick a building:** put the blueprint in the Builder's Bench, choose any vanilla village building, press **Choose**.
+1. **Pick a building:** put the blueprint in the Builder's Bench, pick a building (tabs on top for each village type), and take the drawn blueprint out.
 2. **Place it:** right-click a block. A ghost shows where it goes, door facing you.
 3. **Hand it over:** put the blueprint in the Builder's slot, check what he needs, press **Start**. Take the blueprint back to reuse it.
 
