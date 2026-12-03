@@ -40,6 +40,17 @@ Village numbers are in `config/superawesomecraft/villages.json`, which works the
 
 If the file has a mistake, the server keeps the old settings and says so in the log. Turning the Builder on or off needs a `/reload` (or restart) for the recipe to appear or go.
 
+## Changing grave settings
+
+Grave settings are in `config/superawesomecraft/graves.json`, which works the same way: it appears on the first start, you edit it and run `/reload`, and you delete it to get the defaults back. You can change:
+
+- `enabled`: turn graves off, so things drop on the ground as in normal Minecraft.
+- `owner_only`: whether only the owner can open or mine a grave (on by default). Creative players always can, so admins can clear graves.
+- `restore_slots`: whether sneak-right-clicking puts things back in the slots they came from.
+- `location_in_chat`: whether you're told where your grave is when you die.
+- `search_distance`: how far from where you died the game looks for room for the grave.
+- `protect_void_deaths` and `protect_lava_deaths`: whether falling into the void or dying in lava leaves a grave.
+
 ## What the server writes down
 
 To learn how the new systems get played, a server running the mod keeps a log in `world/superawesomecraft/playtest/`. It records:
@@ -58,5 +69,7 @@ To learn how the new systems get played, a server running the mod keeps a log in
 - when you get or use a Villager Charter
 - when you start a Builder's job, and when he finishes
 - what you sell to villagers, and for how much
+- when you die and leave a grave, and when you collect or mine it (and how long it took)
+- which graves are still waiting to be picked up when the server stops
 
 It doesn't record chat or anything outside the game. It stays on the server; we only read it to see what to change. Singleplayer worlds don't keep it. To turn it off on your own server, set `"enabled": false` in `config/superawesomecraft/playtest-log.json` and restart.

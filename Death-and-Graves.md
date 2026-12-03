@@ -9,9 +9,11 @@ Dying should sting, but it shouldn't make you quit.
 
 So exploring far from home is risky, but not "lose everything and rage quit" risky.
 
-## Season 1 graves (Leaning)
+## Season 1 graves (Decided)
 
-This is what we're planning to build for the Season 1 test. It works like the Vanilla Tweaks graves you already know, but your grave looks like **your body**.
+**In the test build from 0.3.0.** It works like the Vanilla Tweaks graves you already know, but your grave looks like **your body**.
+
+![Graves after dying in different ways: frozen (left), burnt (middle), full of arrows (right), and more behind](images/graves.png)
 
 ### When you die
 
@@ -22,14 +24,14 @@ This is what we're planning to build for the Season 1 test. It works like the Va
 
 ### What it looks like
 
-- Your body, in your skin, lying where you died. It's wearing your armour and holding what you were holding.
-- **It's posed by how you died.** Shot by skeletons? You're full of arrows. Froze to death? You're frosted over. Blown up? You're thrown back from the crater. Drowned, burnt, fell, crushed by an anvil, stung by bees, pricked by a cactus... each one looks different.
+- Your body, in your skin, lying where you died. It's wearing your armour, with whatever you were holding lying by its hands.
+- **It's posed by how you died.** Shot by skeletons? You're full of arrows. Froze to death? You're curled up and frosted over. Burnt or withered? You're covered in soot. Fell? You're flat on your back with your arms out. Blown up? You're thrown back from the crater. Drowned, crushed by an anvil, stung by bees, pricked by a cactus, hit by dripstone, killed by a slime... each one looks different.
 - Arms and legs flop over ledges, and every body lands a little differently.
 - You can see it from 128 blocks away, so it's easy to spot.
 
 ### Getting your stuff back
 
-- **Sneak and right-click** your body and everything goes back in the slot it came from. Anything that doesn't fit drops at your feet, and only you can pick it up.
+- **Sneak and right-click** your body and everything goes back in the slot it came from. A normal right-click just tells you whose grave it is, and if you're holding a block you can still build next to it. Anything that doesn't fit drops at your feet, and only you can pick it up.
 - **Or mine it** and everything spills on the ground.
 - **Only you can open it.** Nobody else can mine it or take from it.
 - It **never disappears**. Creepers, the Wither and the Dragon can't break it, and hoppers can't pull from it.

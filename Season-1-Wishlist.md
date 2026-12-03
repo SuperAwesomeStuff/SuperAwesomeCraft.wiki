@@ -1,6 +1,6 @@
 # Season 1 Wishlist
 
-**Status:** Decided that all of these are in Season 1. How each one works is still an **Idea**, except villages, which are decided (see [Villages and Raids](Villages-and-Raids)).
+**Status:** Decided that all of these are in Season 1. How each one works is still an **Idea**, except villages and graves, which are decided and in the test build (see [Villages and Raids](Villages-and-Raids) and [Death and Graves](Death-and-Graves)).
 
 Everything on this page is coming in Season 1, alongside the new enchanting. Most of them aren't designed yet, so the details can still change.
 
@@ -9,7 +9,7 @@ Everything on this page is coming in Season 1, alongside the new enchanting. Mos
 - **Better beacons.** How far a beacon reaches would depend on the blocks you build it from. There might be a way to make its effects stronger, and maybe some new effects.
 - **Villages that grow.** A Steward at the bell, quests, discounts for helping, village levels that unlock better trades, Builder villagers and raids. Trading keeps the spirit of the Super Awesome Villagers datapack from last time. See [Villages and Raids](Villages-and-Raids).
 - **Better ways to get around:** the horse changes, the fast travel cart, maybe a glider or a grapple hook. See [Getting Around](Getting-Around).
-- **Graves**, with ways to find them, get your stuff back from far away, or go back to them. See [Death and Graves](Death-and-Graves).
+- **Graves** that look like your body, posed by how you died. Only you can open yours, and it never disappears. Ways to find them from far away, get your stuff back remotely, or go back to them come later. See [Death and Graves](Death-and-Graves).
 - **Getting home, getting to spawn and reaching friends** without typing commands, using normal survival items or blocks.
 
 ## Also in Season 1
