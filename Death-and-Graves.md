@@ -9,16 +9,42 @@ Dying should sting, but it shouldn't make you quit.
 
 So exploring far from home is risky, but not "lose everything and rage quit" risky.
 
-## Ideas
+## Season 1 graves (Leaning)
 
-Nothing here is decided yet. We're aiming to have graves in for the Season 1 test.
+This is what we're planning to build for the Season 1 test. It works like the Vanilla Tweaks graves you already know, but your grave looks like **your body**.
 
-- **Start from the Vanilla Tweaks graves you already know.** Right-click your grave and everything goes back in the slot it came from. Only you can open it, it never disappears, it never breaks blocks, and your death coordinates show up in chat. The tools below would be extra.
-- **The grave won't hold XP**, because XP is gone in SuperAwesomeCraft.
+### When you die
 
-- **Your grave looks like you.** A body in your skin, lying where you died, that you can see from far away. That way you can find it early on, before you have any tools for it.
+- Everything you're carrying goes into your grave: hotbar, inventory, armour and offhand. Each item remembers which slot it came from.
+- Your grave's coordinates show up in chat, and only you can see them.
+- Items with Curse of Vanishing still vanish, like normal.
+- **There's no XP in your grave**, because XP is gone in SuperAwesomeCraft.
+
+### What it looks like
+
+- Your body, in your skin, lying where you died. It's wearing your armour and holding what you were holding.
+- **It's posed by how you died.** Shot by skeletons? You're full of arrows. Froze to death? You're frosted over. Blown up? You're thrown back from the crater. Drowned, burnt, fell, crushed by an anvil, stung by bees, pricked by a cactus... each one looks different.
+- Arms and legs flop over ledges, and every body lands a little differently.
+- You can see it from 128 blocks away, so it's easy to spot.
+
+### Getting your stuff back
+
+- **Sneak and right-click** your body and everything goes back in the slot it came from. Anything that doesn't fit drops at your feet, and only you can pick it up.
+- **Or mine it** and everything spills on the ground.
+- **Only you can open it.** Nobody else can mine it or take from it.
+- It **never disappears**. Creepers, the Wither and the Dragon can't break it, and hoppers can't pull from it.
+
+### Where it ends up
+
+- It never breaks or replaces blocks. If the spot you died in is full, it moves up or to the side until it finds room.
+- Die in lava and your body floats on top of the lava. Die in water and it lies on the bottom.
+- **Fall into the void** (even in the End) and your body floats at the very bottom of the world, just above the void. Build down to it and sneak-right-click it.
+
+## Later (Idea)
+
+Not in the first version. These come after:
+
 - **A death compass** that points to your grave.
 - **An item that brings your stuff back to you** from anywhere, for a price. It costs items, not XP, since XP is gone.
 - **Teleporting to your grave** is trickier. It could let people skip into places they're meant to fight their way into. Bringing your items to you doesn't have that problem.
-- **Only you can open your grave**, or nobody else can for a long while.
-- **What about falling into the End's void?** Your grave would end up somewhere you can't walk to, so that's a good place for the item that brings your stuff back.
+- Letting a friend pick up your grave for you.
