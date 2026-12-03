@@ -25,8 +25,8 @@ So exploring far from home is risky, but not "lose everything and rage quit" ris
 ### What it looks like
 
 - Your body, in your skin, lying where you died. It's wearing your armour, and whatever you were holding has fallen on the ground beside it.
-- **It's posed by how you died.** Shot by skeletons? You're full of arrows. Froze to death? You're curled up and frosted over. Burnt or withered? You're covered in soot. Fell? You're flat on your back with your arms out. Blown up? You're thrown back from the crater. Drowned, crushed by an anvil, stung by bees, pricked by a cactus, hit by dripstone, killed by a slime... each one looks different.
-- Arms and legs flop over ledges, and every body lands a little differently: an arm across the chest, a knee up, legs crossed. Die at the bottom of a 1x1 hole and you're crumpled up with your legs up the wall.
+- **It's posed by how you died.** Shot by skeletons? You're full of arrows. Froze to death? You're huddled with your arms crossed, frosted over. Burnt or withered? You're covered in soot. Fell? You're flat on your back with your arms out. Blown up? You're thrown back from the crater. Drowned, crushed by an anvil, stung by bees, pricked by a cactus, hit by dripstone, killed by a slime... each one looks different.
+- Arms and legs flop over ledges, and every body lands a little differently: an arm across the chest, an arm flung up, legs crossed. Nothing floats: limbs always rest on the ground or hang down over an edge. Die at the bottom of a 1x1 hole and you're crumpled up with your legs up the wall.
 - You can see it from 128 blocks away, so it's easy to spot.
 
 ### Getting your stuff back
