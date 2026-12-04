@@ -31,11 +31,13 @@ A new enchantment for **fishing rods**:
 
 It's a **rope**, made for climbing cliffs, getting around caves and swinging under the Nether's ceiling:
 
-- Cast your rod at a block and the hook **sticks**. You hang from the rope and **swing**; use your movement keys to swing higher.
+- Cast your rod like normal: it throws just as far as any fishing rod. Wherever the hook lands on a block, it **sticks**. You hang from the rope and **swing**; use your movement keys to swing higher.
 - **Hold right-click to winch yourself up**, slowly. **Hold sneak to let rope out** and lower yourself down.
 - **Jump to let go.** Let go at the right moment and your swing throws you forward.
+- **Climbing over an edge:** winch up close to the hook and jump, and you hop up onto the block. (On the ground, jumping just lets go.)
+- Missed? If the hook lands on the floor it sticks there too. Jump to drop it.
 - You don't take fall damage while you're on the rope, but you do if you let go high up.
-- Level I reaches about 24 blocks, level II about 40 and winches faster.
+- Level II winches faster and lets out more rope.
 - In water it still fishes normally.
 
 ## Nether highways (Decided)
