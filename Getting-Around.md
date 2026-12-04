@@ -1,35 +1,45 @@
 # Getting Around
 
-**Status:** Decided for the overall direction. The exact items are still ideas.
+**Status:** Decided (December 2026). Not in the test build yet.
 
-Travel should be **painless but not free**.
+Travel should be **painless but not free**. In the last playtest almost everyone walked everywhere, so these changes make horses and minecarts worth using from early on.
 
-## Decided
+## Your character (Decided)
 
-- **Your character moves exactly like vanilla.** No higher jumps, no automatic step-ups.
-- **Horses get better:**
-  - Breeding stays (it's satisfying), but improves **faster**, and every horse and donkey starts **stronger**.
-  - **Horses can carry chests. Donkeys can wear armor.**
-  - Mounts **don't get stuck on leaves** anymore.
-- **Something between horses and Elytra.** Right now you go from horse straight to Elytra with nothing in between. We want a step in the middle, like a **glider** that lets you sail off mountains.
-- **Two kinds of minecart:**
-  - **Vanilla minecarts stay exactly the same** so farms and contraptions keep working.
-  - A separate **travel cart** that's actually fast and takes corners smoothly, for getting around.
+- **You move exactly like vanilla.** No higher jumps, no automatic step-ups.
+
+## Horses, donkeys and mules (Decided)
+
+We're changing horses as little as possible:
+
+- **No more bad horses.** Every horse, donkey and mule is at least **faster than sprinting** and can **jump 3 blocks**. The best possible horse is the same as in vanilla.
+- **Wild horses** are about 11 blocks a second on average (vanilla's average is under 10).
+- **Donkeys and mules** start at the bottom (still faster than sprinting, 3-block jump), but you can breed them all the way up to the same top speed as horses.
+- **Breeding is easier.** Plain **carrots and apples** work, not just golden ones, and foals vary more, so a great foal turns up sooner.
+- **See how fast your horse is.** While you ride, the number above your bar shows the horse's top speed in blocks a second.
+- **No more getting stuck in trees.** A horse you're riding goes straight through leaves.
+
+## Minecarts (Decided)
+
+- **Powered rails are made from copper** instead of gold, so long rail lines are cheap.
+- **Normal minecarts get the new minecart physics** from vanilla's experiment: they stay on the track at high speed, take corners and hills smoothly, and go much faster than 8 blocks a second. That includes chest, hopper, furnace and TNT minecarts.
+- **Classic minecarts** keep the old vanilla physics for farms and contraptions that need them. Craft one like a minecart, but with **copper ingots** instead of iron. Add a chest, hopper, furnace or TNT to get the classic version of that cart.
+
+## Grapple (Decided)
+
+A new enchantment for **fishing rods**:
+
+- Cast your rod at a block and the hook **sticks**. Use the rod again and it **pulls you** to it.
+- Level I reaches about 24 blocks, level II about 40.
+- In water it still fishes normally.
+- It won't save you from falling if you let go in mid-air.
+
+## Nether highways (Decided)
+
 - **Nether ice-boat highways stay.**
 
-## Rails (Leaning)
+## Maybe later (Idea)
 
-- **Powered rails are made with copper** instead of gold, so long rail lines are cheap.
-- A new **gold rail** is much stronger. It only makes travel carts go faster; vanilla carts behave the same on it.
-
-| | Powered rail (copper) | Gold rail |
-| --- | --- | --- |
-| Vanilla cart | Normal speed | Normal speed |
-| Travel cart | 2× normal | 3× normal, maybe more |
-
-## Ideas
-
-- Ways to get **back home** or to **another player** quickly (recall items, teleport items).
-- What should the glider actually be, and how do you get one?
-- A **grapple hook**.
-- Ways to do what **/home**, **/spawn** and **/tp** do, but as normal survival items or blocks instead of commands.
+- **Feeding horses golden food to train them** (glistering melon, golden carrots, golden apples), if horses still go unused after the playtest.
+- **A glider** between horses and Elytra. Dropped for now.
+- Ways to get **back home** or to **another player** quickly, and to do what **/home**, **/spawn** and **/tp** do as survival items or blocks instead of commands.
