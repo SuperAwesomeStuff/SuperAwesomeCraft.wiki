@@ -5,7 +5,7 @@
 Dying should sting, but it shouldn't make you quit.
 
 - When you die, your items go into a **grave** that **never despawns**. Lava, the void, explosions: your stuff is safe in the grave.
-- Mid-game items let you **find your grave from far away**, **pull your items back remotely**, or **teleport back** to it.
+- To get back to it, you follow the coordinates in chat and look for your body, which you can see from far away.
 
 So exploring far from home is risky, but not "lose everything and rage quit" risky.
 
@@ -42,9 +42,9 @@ So exploring far from home is risky, but not "lose everything and rage quit" ris
 - Die in lava and your body floats on top of the lava. Die in water and it lies on the bottom.
 - **Fall into the void** (even in the End) and your body floats at the very bottom of the world, just above the void. Build down to it and sneak-right-click it.
 
-## Later (Idea)
+## Maybe later (on hold)
 
-Not in the first version. These come after:
+We're holding off on these to see how plain graves play first. If the playtest shows finding or reaching your grave is too hard, we might add:
 
 - **A death compass** that points to your grave.
 - **An item that brings your stuff back to you** from anywhere, for a price. It costs items, not XP, since XP is gone.
