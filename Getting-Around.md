@@ -36,6 +36,7 @@ It's a **rope**, made for climbing cliffs, getting around caves and swinging und
 - **Jump to let go.** Let go at the right moment and your swing throws you forward.
 - **Climbing over an edge:** winch up close to the hook and jump, and you hop up onto the block. (On the ground, jumping just lets go.)
 - Missed? If the hook lands on the floor it sticks there too. Jump to drop it.
+- **You can only cast with your feet on something:** the ground, a ladder or vine, or in water. Not while hanging or falling, so it's one swing at a time.
 - You don't take fall damage while you're on the rope, but you do if you let go high up.
 - Level II winches faster and lets out more rope.
 - In water it still fishes normally.
