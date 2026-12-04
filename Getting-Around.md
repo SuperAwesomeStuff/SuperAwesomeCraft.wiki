@@ -1,6 +1,6 @@
 # Getting Around
 
-**Status:** Decided (December 2026). Not in the test build yet.
+**Status:** Decided (December 2026). In the test build from 0.4.0.
 
 Travel should be **painless but not free**. In the last playtest almost everyone walked everywhere, so these changes make horses and minecarts worth using from early on.
 
