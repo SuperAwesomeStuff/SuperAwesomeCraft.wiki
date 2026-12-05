@@ -12,7 +12,7 @@ These are the big things we haven't figured out. **This is where your input matt
 
 ## Smaller stuff
 
-6. What should the **glider** (the step between horse and Elytra) be?
+6. How should you **get home, get to spawn and reach friends** without commands? What would you want to craft or build for it?
 7. How much should village quests pay, and how big should the discounts for helping be?
 8. What **builder tools** would make big projects easier?
 9. What should the **sky dimension** be like?

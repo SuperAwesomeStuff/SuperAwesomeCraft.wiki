@@ -23,4 +23,4 @@ This is being designed **with** the group, not just for it. Nothing here is fina
 
 ## Where things stand
 
-Season 1 (Gear) is being built. Its first part, the new enchanting, durability and repair, is playable in the [test build](Playing-the-Test-Build). Everything on the [Season 1 Wishlist](Season-1-Wishlist) (beacons, villages, getting around, graves and more) is coming in Season 1 too. The rest of the game is still being designed.
+Season 1 (Gear) is being built. The new enchanting, durability and repair, [villages](Villages-and-Raids), [graves](Death-and-Graves) and [getting around](Getting-Around) (horses and minecarts) are playable in the [test build](Playing-the-Test-Build). Still to design from the [Season 1 Wishlist](Season-1-Wishlist): beacons, getting home and to friends without commands, brewing, and earlier Shulker boxes. The rest of the game is still being designed.

@@ -73,3 +73,7 @@ To learn how the new systems get played, a server running the mod keeps a log in
 - which graves are still waiting to be picked up when the server stops
 
 It doesn't record chat or anything outside the game. It stays on the server; we only read it to see what to change. Singleplayer worlds don't keep it. To turn it off on your own server, set `"enabled": false` in `config/superawesomecraft/playtest-log.json` and restart.
+
+## Changing minecart speed
+
+The top speed of normal minecarts is `max_speed` in `config/superawesomecraft/minecarts.json`, in blocks a second (1 to 1000, starting at 1000, so in practice the track decides). Classic copper minecarts always keep vanilla's 8. Edit it and run `/reload`, or restart the server.
