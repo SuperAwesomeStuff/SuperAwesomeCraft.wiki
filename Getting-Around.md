@@ -8,6 +8,10 @@ Travel should be **painless but not free**. In the last playtest almost everyone
 
 - **You move exactly like vanilla.** No higher jumps, no automatic step-ups.
 
+## Finding your friends (Decided)
+
+- **The locator bar shows faces.** The bar above your hotbar that points toward other players shows each player's face instead of a coloured dot, with a thin border in their colour. In the test build from 0.5.2.
+
 ## Horses, donkeys and mules (Decided)
 
 We're changing horses as little as possible:
@@ -37,6 +41,19 @@ What we tried:
 - **0.4.3:** you could only cast with your feet on something, so one swing at a time. It still made climbing too easy.
 
 Every version was a lot of fun, but each one made getting up cliffs and around caves trivial. It might come back somewhere free movement is the point, like an arena or minigame.
+
+## Armored Elytra (Decided)
+
+So you don't have to choose between your chestplate and your wings:
+
+- **Put an Elytra and a chestplate in an anvil** to make an **Armored Elytra**. It flies like an Elytra and protects like the chestplate, enchantments and all. You can see the chestplate on your character, with the wings behind.
+- **Put it in a grindstone** to take the chestplate back out. You get both back exactly as they were.
+- **The two halves wear out separately.** Getting hit wears the chestplate, flying wears the wings. If one breaks, only that half stops working. The tooltip shows both.
+- **Fix each half with its own material** in the crafting grid: Phantom Membrane for the wings, the chestplate's material (Diamonds for Netherite) for the chestplate.
+- You can't enchant it while it's combined: take it apart, enchant the piece, and put it back together.
+- **Phantom Membrane can be crafted** from Leather and Chorus Fruit, so you don't need Phantoms.
+
+In the test build from 0.5.2.
 
 ## Nether highways (Decided)
 

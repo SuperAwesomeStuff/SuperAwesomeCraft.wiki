@@ -1,6 +1,6 @@
 # Season 1 Wishlist
 
-**Status:** Decided that all of these are in Season 1. Villages, graves and getting around are decided and in the test build (see [Villages and Raids](Villages-and-Raids), [Death and Graves](Death-and-Graves) and [Getting Around](Getting-Around)). [Beacons](Beacons) are decided and in the test build too. Getting home and to friends, brewing and earlier Shulker boxes are still **Ideas**.
+**Status:** Decided that all of these are in Season 1. Villages, graves and getting around are decided and in the test build (see [Villages and Raids](Villages-and-Raids), [Death and Graves](Death-and-Graves) and [Getting Around](Getting-Around)). [Beacons](Beacons) are decided and in the test build too. Brewing is decided too. Getting home and to friends is still an **Idea**.
 
 Everything on this page is coming in Season 1, alongside the new enchanting. The ones that aren't designed yet can still change a lot.
 
@@ -14,5 +14,5 @@ Everything on this page is coming in Season 1, alongside the new enchanting. The
 
 ## Also in Season 1
 
-- **Potions and brewing.** Hardly anyone brewed last time. See [What Went Wrong Last Time](What-Went-Wrong-Last-Time).
-- **Shulker boxes, or something like them, earlier**, around when you first reach the Nether. Shulker Shells would still come from the End, because the last enchanting upgrade needs them.
+- **Potions and brewing (Decided).** Hardly anyone brewed last time. The change: **identical potions stack up to 16**. The brewing stand works exactly like vanilla. In the test build from 0.5.2.
+- ~~Shulker boxes earlier~~ **Dropped.** Shulker boxes stay in the End, but every Shulker drops two shells. See [Small Tweaks](Small-Tweaks).

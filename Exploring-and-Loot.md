@@ -12,8 +12,10 @@
 
 **Loot chests roll separately for each player.** If someone beats you to a dungeon or End Ship, you still get your own loot (and your own Elytra). No more "someone already looted it."
 
+From test build 0.5.2 this is done by the [Lootr](https://modrinth.com/mod/lootr) mod, which comes with the modpack. Every chest, barrel, shulker box or minecart that starts with loot gives each player their own copy. They look a little different from normal chests: gold until you've opened one, then blue.
+
 ## Storage
 
 - **Backpacks** that expand your inventory as you progress.
-- **Shulker boxes earlier** in the game.
+- **Shulker boxes stay in the End,** but every Shulker drops two shells.
 - **Quick-dump and sort** buttons as standard.

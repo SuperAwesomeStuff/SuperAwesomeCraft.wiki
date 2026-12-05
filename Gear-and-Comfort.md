@@ -23,7 +23,7 @@ XP is gone. No XP bar, no orbs, nothing costs levels. No more AFK-ing at an XP f
 
 Tools, weapons and armor **wear out but never break**. At zero they just stop working until you fix them, so you never lose anything.
 
-- **Fixing is easy.** Put the item in a crafting grid with the material it's made of. Each one fixes half. Netherite gear uses diamonds. The item's tooltip tells you what repairs it (bows use string, tridents prismarine shards, shields iron, elytra popped chorus fruit). Free, no XP, no anvil.
+- **Fixing is easy.** Put the item in a crafting grid with the material it's made of. Each one fixes half. Netherite gear uses diamonds. The item's tooltip tells you what repairs it (bows use string, tridents prismarine shards, shields iron, elytra phantom membrane, which you can craft from leather and chorus fruit). Free, no XP, no anvil.
 - **Unbreaking is back**, so you repair less often.
 - **No Mending.** Repairs are cheap enough that you won't miss it.
 

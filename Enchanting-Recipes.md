@@ -81,7 +81,7 @@ Put the item in a crafting grid with its material. Each one fixes half. Most gea
 | Trident | Prismarine Shards |
 | Shield, shears, flint and steel | Iron Ingots |
 | Brush | Copper Ingots |
-| Elytra | Popped Chorus Fruit |
+| Elytra | Phantom Membrane (craft one from Leather and Chorus Fruit) |
 | Carrot on a stick | Carrot |
 | Warped fungus on a stick | Warped Fungus |
 

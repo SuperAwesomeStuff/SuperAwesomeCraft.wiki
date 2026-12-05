@@ -23,4 +23,4 @@ This is being designed **with** the group, not just for it. Nothing here is fina
 
 ## Where things stand
 
-Season 1 (Gear) is being built. The new enchanting, durability and repair, [villages](Villages-and-Raids), [graves](Death-and-Graves) and [getting around](Getting-Around) (horses and minecarts) and [beacons](Beacons) are playable in the [test build](Playing-the-Test-Build). Still to design from the [Season 1 Wishlist](Season-1-Wishlist): getting home and to friends without commands, brewing, and earlier Shulker boxes. The rest of the game is still being designed.
+Season 1 (Gear) is being built. The new enchanting, durability and repair, [villages](Villages-and-Raids), [graves](Death-and-Graves) and [getting around](Getting-Around) (horses and minecarts) and [beacons](Beacons) are playable in the [test build](Playing-the-Test-Build). Still to design from the [Season 1 Wishlist](Season-1-Wishlist): getting home and to friends without commands. Stacking potions, Armored Elytra and the [small tweaks](Small-Tweaks) from the data packs we always use are in from 0.5.2. The rest of the game is still being designed.
