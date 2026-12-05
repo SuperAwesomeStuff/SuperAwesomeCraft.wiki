@@ -1,6 +1,6 @@
 # In the Test Build
 
-**Status:** In the build (test build 0.5.2). Everything on this page is in the mod right now. Things we haven't built yet are on [Coming Later](Coming-Later), and things we tried and dropped are on [Retired Designs](Retired-Designs).
+**Status:** In the build (test build 0.6.0). Everything on this page is in the mod right now. Things we haven't built yet are on [Coming Later](Coming-Later), and things we tried and dropped are on [Retired Designs](Retired-Designs).
 
 How to play it: [Playing the Test Build](Playing-the-Test-Build).
 
@@ -21,6 +21,10 @@ How to play it: [Playing the Test Build](Playing-the-Test-Build).
 - **Minecarts:** fast new physics for normal carts, copper "classic" carts with the old physics, and copper powered rails.
 - **Armored Elytra:** combine an Elytra and a chestplate at the anvil.
 - **Locator bar** shows players' faces.
+
+## Teleportation ([Teleportation](Teleportation))
+
+- **Potion of Teleportation** (Awkward Potion and an Ender Pearl): hold it, look at a friend's floating face and drink to go to them, or look straight down and drink to go home.
 
 ## Beacons ([Beacons](Beacons))
 

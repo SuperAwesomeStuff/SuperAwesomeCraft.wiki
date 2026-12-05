@@ -2,10 +2,6 @@
 
 **Status:** Not in the build yet. Everything here is either **Planned** (we've agreed to do it), **Idea** (just an idea) or **Still to decide**. What's already in the mod is on [In the Test Build](In-the-Test-Build).
 
-## Planned for Season 1
-
-- **Getting home, to spawn and to friends without commands** (Planned, not designed yet): survival items or blocks that do what /home, /spawn and /tp do.
-
 ## The bigger plan
 
 - **Eras** (Leaning): the game split into dimensions, each opened by beating a Stronghold. See [Eras](Eras).

@@ -26,4 +26,4 @@ The sidebar is split the same way: **In the test build now**, **Not built yet** 
 
 ## Where things stand
 
-Season 1 (Gear) is nearly built. **Everything the mod changes right now is on one page: [In the Test Build](In-the-Test-Build).** Still to come in Season 1: getting home, to spawn and to friends without commands. Everything else not built yet is on [Coming Later](Coming-Later).
+Everything on the Season 1 wishlist is built. **Everything the mod changes right now is on one page: [In the Test Build](In-the-Test-Build).** What's not built yet is on [Coming Later](Coming-Later).

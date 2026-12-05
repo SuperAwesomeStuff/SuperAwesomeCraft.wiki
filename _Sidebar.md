@@ -15,6 +15,7 @@
   - [Village Quests](Village-Quests)
 - [Getting Around](Getting-Around)
 - [Beacons](Beacons)
+- [Teleportation](Teleportation)
 - [Death and Graves](Death-and-Graves)
 - [Small Tweaks](Small-Tweaks)
 
