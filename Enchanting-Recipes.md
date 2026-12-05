@@ -4,6 +4,8 @@
 
 ## How costs work
 
+Better levels also need **bookshelves** around the table: see [Gear and Comfort](Gear-and-Comfort#bookshelves).
+
 - **Most enchantments get pricier each level.** Level I costs 16 of its material, and every level after costs 16 more: 16, 32, 48, 64, 80.
 - **A few use something rare** and cost a flat 4 per level.
 - **Levels IV and V also need 4 Blaze Rods each.** Efficiency is the exception.

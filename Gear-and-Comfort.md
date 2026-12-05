@@ -64,6 +64,17 @@ Enchanting is how you **shape your gear to how you play**. It's built on what we
 
 Enchanting went through several designs before this one. See [Retired Enchanting Designs](Retired-Enchanting-Designs) for what we tried.
 
+
+### Bookshelves
+
+Bookshelves around the table matter again (from 0.7.0). Each bookshelf adds power, the vanilla way, up to 15:
+
+- **Better enchantments need more bookshelves.** Efficiency I needs 1, Efficiency II 6, Silk Touch 8, Unbreaking III 11, Fortune II 12.
+- **The top levels need all 15** (like Efficiency V, Protection IV and Fortune III), and so do enchantments you'd normally only find as loot.
+- **Our new enchantments** like Excavating and Felling need 5.
+- **A found enchanted book doesn't need any bookshelves.**
+- If you don't have enough, the Enchant button is greyed out and tells you how many you need.
+
 ## Potions
 
 - **Identical potions stack up to 16** (drinkable, splash and lingering). The brewing stand works exactly like vanilla.

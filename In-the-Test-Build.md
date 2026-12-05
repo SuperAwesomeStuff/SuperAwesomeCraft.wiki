@@ -1,6 +1,6 @@
 # In the Test Build
 
-**Status:** In the build (test build 0.6.0). Everything on this page is in the mod right now. Things we haven't built yet are on [Coming Later](Coming-Later), and things we tried and dropped are on [Retired Designs](Retired-Designs).
+**Status:** In the build (test build 0.7.0). Everything on this page is in the mod right now. Things we haven't built yet are on [Coming Later](Coming-Later), and things we tried and dropped are on [Retired Designs](Retired-Designs).
 
 How to play it: [Playing the Test Build](Playing-the-Test-Build).
 
@@ -8,7 +8,7 @@ How to play it: [Playing the Test Build](Playing-the-Test-Build).
 
 - **No XP.** No XP bar or orbs, and nothing costs levels.
 - **Gear never breaks.** At 0 durability it stops working until you fix it in the crafting grid with its own material (half per item). No Mending.
-- **Enchanting with slots.** Every item has a few slots set by its material; each enchantment takes one slot and costs one material, more for each level. A dozen new enchantments. Costs: [Enchanting Recipes](Enchanting-Recipes).
+- **Enchanting with slots.** Every item has a few slots set by its material; each enchantment takes one slot and costs one material, more for each level. A dozen new enchantments. **Bookshelves** around the table unlock the better levels. Costs: [Enchanting Recipes](Enchanting-Recipes).
 - **Potions stack** to 16. The brewing stand works like vanilla.
 
 ## Villages ([Villages and Raids](Villages-and-Raids))
