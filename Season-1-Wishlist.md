@@ -8,7 +8,7 @@ Everything on this page is coming in Season 1, alongside the new enchanting. Mos
 
 - **Better beacons.** How far a beacon reaches would depend on the blocks you build it from. There might be a way to make its effects stronger, and maybe some new effects.
 - **Villages that grow.** A Steward at the bell, quests, discounts for helping, village levels that unlock better trades, Builder villagers and raids. Trading keeps the spirit of the Super Awesome Villagers datapack from last time. See [Villages and Raids](Villages-and-Raids).
-- **Better ways to get around:** better wild horses and easier breeding, fast minecarts with the new physics (and classic ones for contraptions), copper powered rails, and a Grapple enchantment for fishing rods. See [Getting Around](Getting-Around).
+- **Better ways to get around:** better wild horses and easier breeding, fast minecarts with the new physics (and classic ones for contraptions), and copper powered rails. (A Grapple for fishing rods was tried and dropped.) See [Getting Around](Getting-Around).
 - **Graves** that look like your body, posed by how you died. Only you can open yours, and it never disappears. Ways to find them from far away, get your stuff back remotely, or teleport to them are on hold for now. See [Death and Graves](Death-and-Graves).
 - **Getting home, getting to spawn and reaching friends** without typing commands, using normal survival items or blocks.
 

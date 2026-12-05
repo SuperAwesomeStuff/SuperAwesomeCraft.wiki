@@ -25,21 +25,18 @@ We're changing horses as little as possible:
 - **Normal minecarts get the new minecart physics** from vanilla's experiment: they stay on the track at high speed, take corners and hills smoothly, and go much faster than 8 blocks a second. That includes chest, hopper, furnace and TNT minecarts.
 - **Classic minecarts** keep the old vanilla physics for farms and contraptions that need them. Craft one like a minecart, but with **copper ingots** instead of iron. Add a chest, hopper, furnace or TNT to get the classic version of that cart.
 
-## Grapple (Decided)
+## Grapple (Dropped)
 
-A new enchantment for **fishing rods**:
+We tried a **Grapple** enchantment for fishing rods in test builds 0.4.0 to 0.4.3, and took it out in 0.4.4. If you have a rod with it, it now shows as "Grapple (removed)" and does nothing.
 
-It's a **rope**, made for climbing cliffs, getting around caves and swinging under the Nether's ceiling:
+What we tried:
 
-- Cast your rod like normal: it throws just as far as any fishing rod. Wherever the hook lands on a block, it **sticks**. You hang from the rope and **swing**; use your movement keys to swing higher.
-- **Hold right-click to winch yourself up**, slowly. **Hold sneak to let rope out** and lower yourself down.
-- **Jump to let go.** Let go at the right moment and your swing throws you forward.
-- **Climbing over an edge:** winch up close to the hook and jump, and you hop up onto the block. (On the ground, jumping just lets go.)
-- Missed? If the hook lands on the floor it sticks there too. Jump to drop it.
-- **You can only cast with your feet on something:** the ground, a ladder or vine, or in water. Not while hanging or falling, so it's one swing at a time.
-- You don't take fall damage while you're on the rope, but you do if you let go high up.
-- Level II winches faster and lets out more rope.
-- In water it still fishes normally.
+- **0.4.0:** the hook stuck to blocks and using the rod again **threw you to it**. Way too strong.
+- **0.4.1:** a **rope** instead: you hung from it and swung, held right-click to winch up slowly, and jumped to let go. Swinging along the Nether's ceiling was basically flying.
+- **0.4.2:** the same rope, but it cast like a normal fishing rod, and you could hop over the edge when close to the hook. Still too easy to get to the Nether's roof and swing anywhere.
+- **0.4.3:** you could only cast with your feet on something, so one swing at a time. It still made climbing too easy.
+
+Every version was a lot of fun, but each one made getting up cliffs and around caves trivial. It might come back somewhere free movement is the point, like an arena or minigame.
 
 ## Nether highways (Decided)
 
