@@ -1,6 +1,6 @@
 # Beacons
 
-**Status:** Decided (December 2026). Being built; not in the test build yet.
+**Status:** Decided (December 2026). In the test build from 0.5.0.
 
 Nobody built a beacon last time. In vanilla, a beacon is done the moment it's built: two effects, 50 blocks, nothing left to improve. Ours keeps growing for as long as you keep adding to it.
 
@@ -36,7 +36,7 @@ There's **no limit** on levels. Haste X? If you've got the blocks.
 ## Which effects (Decided)
 
 - **Speed, Haste, Jump Boost, Strength, Resistance and Regeneration**, at any level.
-- **Fire Resistance, Water Breathing, Night Vision, Invisibility and Slow Falling**, at level I (higher levels don't do anything).
+- **Fire Resistance, Night Vision, Invisibility and Slow Falling**, at level I (higher levels don't do anything).
 
 **Resistance works differently:** each level takes 20% off whatever damage is left, instead of adding 20% each time. Level I is the same as vanilla, level V blocks about two thirds of damage, and level XX about 99%. It never makes you unkillable. This also applies to Resistance from potions.
 

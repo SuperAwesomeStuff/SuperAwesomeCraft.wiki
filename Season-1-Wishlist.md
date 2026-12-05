@@ -1,6 +1,6 @@
 # Season 1 Wishlist
 
-**Status:** Decided that all of these are in Season 1. Villages, graves and getting around are decided and in the test build (see [Villages and Raids](Villages-and-Raids), [Death and Graves](Death-and-Graves) and [Getting Around](Getting-Around)). [Beacons](Beacons) are decided and being built. Getting home and to friends, brewing and earlier Shulker boxes are still **Ideas**.
+**Status:** Decided that all of these are in Season 1. Villages, graves and getting around are decided and in the test build (see [Villages and Raids](Villages-and-Raids), [Death and Graves](Death-and-Graves) and [Getting Around](Getting-Around)). [Beacons](Beacons) are decided and in the test build too. Getting home and to friends, brewing and earlier Shulker boxes are still **Ideas**.
 
 Everything on this page is coming in Season 1, alongside the new enchanting. The ones that aren't designed yet can still change a lot.
 

@@ -77,3 +77,7 @@ It doesn't record chat or anything outside the game. It stays on the server; we 
 ## Changing minecart speed
 
 The top speed of normal minecarts is `max_speed` in `config/superawesomecraft/minecarts.json`, in blocks a second (1 to 1000, starting at 1000, so in practice the track decides). Classic copper minecarts always keep vanilla's 8. Edit it and run `/reload`, or restart the server.
+
+## Changing beacon settings
+
+Beacon numbers are in `config/superawesomecraft/beacons.json`: how much power each pyramid block gives (`block_power`), the range with no power left over (`base_range`, 20), what each extra effect or level costs (`step_cost`, 100) and the most pyramid layers counted (`max_layers`, 6). Edit it and run `/reload`, or restart the server. See [Beacons](Beacons).
