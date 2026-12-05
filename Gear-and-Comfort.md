@@ -1,6 +1,6 @@
 # Gear and Comfort
 
-**Status:** Leaning. Apart from no XP, everything about gear could still change after the first playtest. Enchanting, durability and repair are in the [test build](Playing-the-Test-Build).
+**Status:** Decided for no XP, durability and enchanting, which are all in the [test build](Playing-the-Test-Build). The numbers are a first guess the playtest will tune. Where raw stats come from is still an Idea.
 
 Gear is split into two kinds.
 
@@ -19,7 +19,7 @@ That also makes combat gear about being **strong**, not just comfortable.
 
 XP is gone. No XP bar, no orbs, nothing costs levels. No more AFK-ing at an XP farm just so you can enchant. The anvil is free now, and only does three things: renaming, combining two enchanted books (two level I books make a level II), and moving enchantments onto a new item.
 
-## Durability, but it's never a big deal (Leaning)
+## Durability, but it's never a big deal (Decided)
 
 Tools, weapons and armor **wear out but never break**. At zero they just stop working until you fix them, so you never lose anything.
 
@@ -27,7 +27,7 @@ Tools, weapons and armor **wear out but never break**. At zero they just stop wo
 - **Unbreaking is back**, so you repair less often.
 - **No Mending.** Repairs are cheap enough that you won't miss it.
 
-## Enchanting (Leaning)
+## Enchanting (Decided)
 
 ![The enchanting table: pick an enchantment, then put its materials or a book in the slots](images/enchanting.png)
 
