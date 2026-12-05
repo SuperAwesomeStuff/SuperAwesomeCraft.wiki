@@ -17,6 +17,7 @@
   - [Village Trades](Village-Trades)
   - [Village Quests](Village-Quests)
 - [Getting Around](Getting-Around)
+- [Beacons](Beacons)
 - [Exploring and Loot](Exploring-and-Loot)
 - [Death and Graves](Death-and-Graves)
 
