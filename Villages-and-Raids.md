@@ -1,10 +1,12 @@
 # Villages and Raids
 
-**Status:** Decided. The numbers will change once we've playtested. Villages are coming in Season 1.
+**Status:** In the build (from 0.2.0). The numbers will change once we've playtested.
+
+Not built yet: [Coming Later](Coming-Later). Tried and dropped: [Retired Designs](Retired-Designs).
 
 ## What's built so far
 
-The latest test build (0.2.25) has every part of villages:
+The test build has every part of villages:
 
 - **You can craft bells**, and a villager with no job near a bell becomes its **Steward**. He wears a blue robe and hat trimmed with gold, so he's easy to spot.
 - **The first Steward to take a bell starts a village,** and the bell gets that village's name.
@@ -178,13 +180,3 @@ The ghost looks like a Litematica schematic: see-through blocks with a blue film
 - **Fixed prices.** Prices never change from curing villagers or gossip. Your standing discount and Hero of the Village (as in vanilla) are the only things that make them cheaper, and crowding is the only thing that makes them pricier.
 - **Enchanted books:** librarians only sell books for comfort enchantments (like Efficiency or Silk Touch), never combat or loot ones.
 - **Never sold:** things that make you stronger, like blaze rods, wither skeleton skulls, shulker shells, netherite and combat enchanted books.
-
-## Not coming in Season 1
-
-- **Guards** (villagers you turn into archers). People could use them for mob farms.
-
-## Still to decide
-
-- Whether the numbers for each level are right, and what each villager sells.
-- Whether the Builder's bench recipe (2 paper, a brick and a crafting table) and the bell recipe (5 gold ingots and a stick) are right, and whether he builds too fast or too slow.
-- Which quests there are, how much they pay, and how much standing each discount needs.

@@ -1,6 +1,6 @@
 # Village Quests
 
-**Status:** Decided for the test builds. The numbers will change once we've playtested.
+**Status:** In the build. The numbers will change once we've playtested.
 
 Every quest a Village can offer, when it starts appearing, how much it asks for and what it pays. This page is made from the mod's code, so it's always up to date. How quests work in general is on [Villages and Raids](Villages-and-Raids).
 

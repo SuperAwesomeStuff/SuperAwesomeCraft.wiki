@@ -1,6 +1,6 @@
 # Enchanting Recipes
 
-**Status:** Decided. These are the numbers in the current test build. They're a first guess, and the playtest will tell us what to change. The rules are on [Gear and Comfort](Gear-and-Comfort#enchanting-decided).
+**Status:** In the build. These are the numbers in the current test build. They're a first guess, and the playtest will tell us what to change. The rules are on [Gear and Comfort](Gear-and-Comfort#enchanting).
 
 ## How costs work
 

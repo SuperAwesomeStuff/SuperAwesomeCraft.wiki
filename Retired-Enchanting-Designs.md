@@ -1,6 +1,6 @@
 # Retired Enchanting Designs
 
-**Status:** Retired. None of these are happening. They're here so you can see what we tried and why we moved on. The current plan is on [Gear and Comfort](Gear-and-Comfort#enchanting-decided).
+**Status:** Retired. None of these are happening. They're here so you can see what we tried and why we moved on. The current plan is on [Gear and Comfort](Gear-and-Comfort#enchanting).
 
 Enchanting went through four designs before the slot system. First came three candidates, written side by side so we could compare them. Parts of them were merged into the library design, which was then replaced by slots.
 

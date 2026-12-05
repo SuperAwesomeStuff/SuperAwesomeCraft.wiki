@@ -1,6 +1,6 @@
 # Village Trades
 
-**Status:** Decided for the test builds. The prices will change once we've playtested.
+**Status:** In the build. The prices will change once we've playtested.
 
 Every villager of a job sells the same things at the same prices. A village's level decides how far down each list its villagers go: a level 3 village sells everything marked level 1 to 3. Villagers outside a village only sell level 1.
 

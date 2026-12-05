@@ -1,6 +1,8 @@
 # Gear and Comfort
 
-**Status:** Decided for no XP, durability and enchanting, which are all in the [test build](Playing-the-Test-Build). The numbers are a first guess the playtest will tune. Where raw stats come from is still an Idea.
+**Status:** In the build. No XP, durability, enchanting and stacking potions are all in the [test build](Playing-the-Test-Build). The numbers are a first guess the playtest will tune.
+
+Not built yet: [Coming Later](Coming-Later). Tried and dropped: [Retired Designs](Retired-Designs).
 
 Gear is split into two kinds.
 
@@ -15,11 +17,11 @@ Last server, the comfiest tools (unbreakable, instant mining) were at the very t
 
 That also makes combat gear about being **strong**, not just comfortable.
 
-## No more XP (Decided)
+## No more XP
 
 XP is gone. No XP bar, no orbs, nothing costs levels. No more AFK-ing at an XP farm just so you can enchant. The anvil is free now, and only does three things: renaming, combining two enchanted books (two level I books make a level II), and moving enchantments onto a new item.
 
-## Durability, but it's never a big deal (Decided)
+## Durability, but it's never a big deal
 
 Tools, weapons and armor **wear out but never break**. At zero they just stop working until you fix them, so you never lose anything.
 
@@ -27,7 +29,7 @@ Tools, weapons and armor **wear out but never break**. At zero they just stop wo
 - **Unbreaking is back**, so you repair less often.
 - **No Mending.** Repairs are cheap enough that you won't miss it.
 
-## Enchanting (Decided)
+## Enchanting
 
 ![The enchanting table: pick an enchantment, then put its materials or a book in the slots](images/enchanting.png)
 
@@ -62,14 +64,6 @@ Enchanting is how you **shape your gear to how you play**. It's built on what we
 
 Enchanting went through several designs before this one. See [Retired Enchanting Designs](Retired-Enchanting-Designs) for what we tried.
 
-## Where do raw stats come from? (Idea)
+## Potions
 
-Raw stats are things like mining speed, damage and protection. The first plan was **Augments**: parts you fit into gear at the smithing table. After trying the mod, they felt like a second enchanting system with extra steps, and you can't work out how to make them without looking it up. Some other options:
-
-- Speed and damage stay as enchantments, made at the table like everything else.
-- Better stats just come from better tools, made from each new Era's materials.
-- Keep a stat upgrade, but make it easy to find in the normal recipe book, with tooltips that explain it.
-
-## Gear choices
-
-We'd like gear to have **real choices**, sets with different strengths, instead of one obvious best set everyone ends up in.
+- **Identical potions stack up to 16** (drinkable, splash and lingering). The brewing stand works exactly like vanilla.

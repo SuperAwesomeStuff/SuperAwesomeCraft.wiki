@@ -6,7 +6,7 @@ To play, you import a modpack file into a launcher like the Modrinth App or Pris
 
 ## We want your ideas
 
-This is being designed **with** the group, not just for it. Nothing here is final unless it says **Decided**.
+This is being designed **with** the group, not just for it. Nothing here is final: even things in the build can change after the playtest.
 
 - 💬 **Got an idea or opinion?** Post it in [Discussions](https://github.com/SuperAwesomeStuff/SuperAwesomeCraft/discussions). Upvote ideas you like.
 - ❓ **Want to help shape it?** Start with the [Open Questions](Open-Questions).
@@ -16,11 +16,14 @@ This is being designed **with** the group, not just for it. Nothing here is fina
 
 | Label | Meaning |
 | --- | --- |
-| **Decided** | We've agreed on it. It can still change if playtesting says so. |
+| **In the build** | It's in the mod now. Play the [test build](Playing-the-Test-Build) to try it. |
+| **Decided** or **Planned** | We've agreed on it, but it isn't built yet. |
 | **Leaning** | The current plan, but open to pushback. |
 | **Idea** | Just an idea. Tell us what you think. |
 | **Retired** | Something we tried and dropped, kept so you can see why. |
 
+The sidebar is split the same way: **In the test build now**, **Not built yet** and **Retired**.
+
 ## Where things stand
 
-Season 1 (Gear) is being built. The new enchanting, durability and repair, [villages](Villages-and-Raids), [graves](Death-and-Graves) and [getting around](Getting-Around) (horses and minecarts) and [beacons](Beacons) are playable in the [test build](Playing-the-Test-Build). Still to design from the [Season 1 Wishlist](Season-1-Wishlist): getting home and to friends without commands. Stacking potions, Armored Elytra and the [small tweaks](Small-Tweaks) from the data packs we always use are in from 0.5.2. The rest of the game is still being designed.
+Season 1 (Gear) is nearly built. **Everything the mod changes right now is on one page: [In the Test Build](In-the-Test-Build).** Still to come in Season 1: getting home, to spawn and to friends without commands. Everything else not built yet is on [Coming Later](Coming-Later).

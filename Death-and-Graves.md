@@ -1,6 +1,8 @@
 # Death and Graves
 
-**Status:** Decided
+**Status:** In the build (from 0.3.0).
+
+Not built yet: [Coming Later](Coming-Later). Tried and dropped: [Retired Designs](Retired-Designs).
 
 Dying should sting, but it shouldn't make you quit.
 
@@ -9,7 +11,7 @@ Dying should sting, but it shouldn't make you quit.
 
 So exploring far from home is risky, but not "lose everything and rage quit" risky.
 
-## Season 1 graves (Decided)
+## Season 1 graves
 
 **In the test build from 0.3.0.** It works like the Vanilla Tweaks graves you already know, but your grave looks like **your body**.
 
@@ -41,12 +43,3 @@ So exploring far from home is risky, but not "lose everything and rage quit" ris
 - It never breaks or replaces blocks. If the spot you died in is full, it moves up or to the side until it finds room.
 - Die in lava and your body floats on top of the lava. Die in water and it lies on the bottom.
 - **Fall into the void** (even in the End) and your body floats at the very bottom of the world, just above the void. Build down to it and sneak-right-click it.
-
-## Maybe later (on hold)
-
-We're holding off on these to see how plain graves play first. If the playtest shows finding or reaching your grave is too hard, we might add:
-
-- **A death compass** that points to your grave.
-- **An item that brings your stuff back to you** from anywhere, for a price. It costs items, not XP, since XP is gone.
-- **Teleporting to your grave** is trickier. It could let people skip into places they're meant to fight their way into. Bringing your items to you doesn't have that problem.
-- Letting a friend pick up your grave for you.

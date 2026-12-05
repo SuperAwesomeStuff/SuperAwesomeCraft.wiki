@@ -1,6 +1,6 @@
 # Eras
 
-**Status:** Leaning. The structure is the plan, but the contents are wide open.
+**Status:** Leaning, not built yet. The structure is the plan, but the contents are wide open. See also [Coming Later](Coming-Later).
 
 Instead of one ladder ending at the Dragon, the game is split into a handful of **Eras**. Think Terraria's bosses, or Twilight Forest's chain of areas.
 
