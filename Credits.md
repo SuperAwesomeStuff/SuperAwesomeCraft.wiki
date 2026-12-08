@@ -1,0 +1,36 @@
+# Credits
+
+Super Awesome Craft wouldn't exist without other people's mods, data packs and games. Thank you to all of them.
+
+**Made something on this list?** If you'd prefer we don't use your work, would rather your name isn't on this page, or have any other concern about the project, please [open an issue](https://github.com/SuperAwesomeStuff/SuperAwesomeCraft/issues/new) and it'll be put right quickly.
+
+## Built into the mod
+
+These are copied or adapted into the mod, with their permission (their licence or terms).
+
+- **[Vanilla Tweaks](https://vanillatweaks.net/)**: most of the [Small Tweaks](Small-Tweaks) come from its data packs, and so do the mob heads.
+- **[Armored Elytra](https://github.com/DorkixAzIgazi/armored-elytra)** by DorkixAzIgazi: how the [Armored Elytra](Getting-Around#armored-elytra) looks, and taking it apart at the grindstone.
+- **[Leaf Me Alone](https://github.com/NordAct/Leaf-Me-Alone)** by NordAct: horses going through leaves.
+
+## In the modpack
+
+- **[Fabric](https://fabricmc.net/)**, which the mod runs on.
+- **[Lootr](https://modrinth.com/mod/lootr)**, which gives everyone their own loot chests.
+
+## Where ideas came from
+
+We borrowed ideas from these, but didn't copy any of their code.
+
+- **Tinkers' Construct**: enchanting slots and paying one material per enchantment, and many of the new enchantments.
+- **Ensorcellation**, **Apothic Enchanting** and **Enchancement**: more of the new enchantments.
+- **Ascendant Arcana**: how the enchanting table's screen is laid out.
+- **Simple Corpse**: graves that look like your body, posed by how you died.
+- **Vanilla Tweaks' Graves**: how graves work (only you can open them, and your things go back in their slots).
+- **Litematica**: how the Builder's ghost building looks.
+- **MineColonies** and **TekTopia**: the Builder and ready-made buildings.
+- **Terraria**: shops that get better as you progress, and ideas for later on like extra hearts.
+- **Matcha Flavoured**: the Wandering Trader's free Villager Charters.
+- **The Bottom Dweller's** modpack reviews: rules we try to follow, like "slower isn't harder".
+- **Super Awesome Villagers**, our own data pack from last time: fixed villager prices.
+
+The full list, with links, is in [CREDITS.md](https://github.com/SuperAwesomeStuff/SuperAwesomeCraft/blob/master/CREDITS.md).

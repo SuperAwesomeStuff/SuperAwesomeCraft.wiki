@@ -24,13 +24,19 @@ When a new build comes out, import the new `.mrpack` the same way.
 4. Run `start.bat` on Windows, or `start.sh` on Mac or Linux.
 5. The server uses port 25565. The zip's `README.txt` has the details.
 
+## Settings files
+
+The mod's settings are in `config/superawesomecraft/`, one file per system: `enchanting.json`, `villages.json`, `graves.json`, `beacons.json`, `minecarts.json` and `playtest-log.json`. Each one appears the first time the server (or a singleplayer world) starts. Edit it and run `/reload` (or restart); delete it to get the defaults back.
+
+**Updating to a new build:** your files are kept, so you keep any changes you made. If a new build changes a setting, its release notes say which file and what to do. If they don't mention settings, nothing changed and you can leave your files alone.
+
 ## Changing the enchanting costs
 
-All enchanting costs are in `config/superawesomecraft/enchanting.json`. It appears the first time the server (or a singleplayer world) starts. Edit it and run `/reload`; players see the new costs straight away. Delete the file to get the defaults back. After installing a new build, delete it once so you get that build's costs.
+All enchanting costs are in `config/superawesomecraft/enchanting.json`. Edit it and run `/reload`; players see the new costs straight away.
 
 ## Changing village settings
 
-Village numbers are in `config/superawesomecraft/villages.json`, which works the same way as the enchanting file: it appears the first time the server (or a singleplayer world) starts, you edit it and run `/reload`, and you delete it to get the defaults back. You can change:
+Village numbers are in `config/superawesomecraft/villages.json`, which works the same way. You can change:
 
 - **The Builder:** `builder.enabled` turns him, his bench and blueprints on or off (on by default). While he's off, his bench and blueprints can't be crafted, villagers won't take the bench as a job, and any Builder loses the job. `builder.work_range` is how close to a building he has to be to work on it, and `builder.max_blueprint_size` the longest side of a copied build.
 - **Levelling up:** how many villagers and quests each level needs, the raid's Raid Omen level, and the most waves it can have (0 means a normal raid).
@@ -42,7 +48,7 @@ If the file has a mistake, the server keeps the old settings and says so in the 
 
 ## Changing grave settings
 
-Grave settings are in `config/superawesomecraft/graves.json`, which works the same way: it appears on the first start, you edit it and run `/reload`, and you delete it to get the defaults back. You can change:
+Grave settings are in `config/superawesomecraft/graves.json`, which works the same way. You can change:
 
 - `enabled`: turn graves off, so things drop on the ground as in normal Minecraft.
 - `owner_only`: whether only the owner can open or mine a grave (on by default). Creative players always can, so admins can clear graves.
@@ -58,17 +64,20 @@ To learn how the new systems get played, a server running the mod keeps a log in
 - when you join and leave
 - what you enchant, remove and upgrade at the table, and what it cost
 - when your gear hits 0 durability, and when you repair it
-- when you combine books at the anvil
+- when you combine books at the anvil, move enchantments to a new item, or put together or take apart an Armored Elytra
 - where and how you die, and when you change dimension
 - every 5 minutes: where you are, your health, and the gear you're carrying
-- how much you use enchantments like Excavating, Felling and Magnetism
-- when villages start, move or end, and when a villager becomes a Steward
-- what you do for village quests: what you hand in, finish or drop, and what it paid
+- how much you use enchantments like Excavating, Felling and Magnetism, and how long you spend riding horses, minecarts and boats
+- when villages start, move or end, when a villager becomes a Steward, and when villagers take other jobs
+- what you do for village quests: what you hand in, finish or reroll, and what it paid
 - when a village's level-up raid starts, and whether it's won or lost
 - the standing you earn with a village by being there, and when you reach a new discount
 - when you get or use a Villager Charter
 - when you start a Builder's job, and when he finishes
-- what you sell to villagers, and for how much
+- what you buy from and sell to villagers, and for how much
+- when you breed a horse, donkey or mule, and how good the foal is
+- when you drink a Potion of Teleportation, and where it took you
+- when you place a beacon, change its effects, or its pyramid's power changes
 - when you die and leave a grave, and when you collect or mine it (and how long it took)
 - which graves are still waiting to be picked up when the server stops
 

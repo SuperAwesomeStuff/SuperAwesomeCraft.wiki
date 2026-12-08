@@ -32,3 +32,4 @@
 
 **Reference**
 - [Glossary](Glossary)
+- [Credits](Credits)

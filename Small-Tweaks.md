@@ -18,4 +18,4 @@ The little changes we always added to our servers with data packs are now built 
 - **The stonecutter strips logs** (and turns wood back into logs).
 - **Mob heads:** killing a mob has a small chance to drop its head, like the More Mob Heads pack. The Beheading enchantment adds more.
 
-These are adapted from [Vanilla Tweaks](https://vanillatweaks.net/) data packs. Thanks to them!
+These are adapted from [Vanilla Tweaks](https://vanillatweaks.net/) data packs. Thanks to them! Everyone else we borrowed from is on [Credits](Credits).

@@ -11,6 +11,7 @@ This is being designed **with** the group, not just for it. Nothing here is fina
 - 💬 **Got an idea or opinion?** Post it in [Discussions](https://github.com/SuperAwesomeStuff/SuperAwesomeCraft/discussions). Upvote ideas you like.
 - ❓ **Want to help shape it?** Start with the [Open Questions](Open-Questions).
 - 📖 **Just curious?** Read [The Big Idea](The-Big-Idea), then browse the sidebar.
+- 🙏 **Credits:** the mods and games we borrowed from are on [Credits](Credits).
 
 ## Page status labels
 

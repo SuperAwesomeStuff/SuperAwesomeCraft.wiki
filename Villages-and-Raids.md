@@ -19,7 +19,7 @@ The test build has every part of villages:
 
 - **Levelling up.** The bar under the Steward's name shows how close the village is to the next level (hover it for the checklist). When it's ready, his first trade turns from a red X to a bell: take the bell to start the level-up. Raiders notice and attack: win the raid and the village goes up a level. Lose and nothing is lost; try again.
 
-- **Discounts for helping.** Quests, winning raids, and spending time in the village and fighting off mobs near it give you standing there. More standing means better prices: 10% as a Friend, 20% as Trusted, 30% as a Hero, 40% as a Champion and 50% as a Legend. Hero takes a few days; Champion and Legend take weeks, mostly in bigger villages where quests pay more. The Steward's **You** tab shows where your standing comes from.
+- **Discounts for helping.** Quests, winning raids, and spending time in the village and fighting off mobs near it give you standing there. More standing means better prices: 10% as a Friend, 20% as Trusted, 30% as a Hero, 40% as a Champion and 50% as a Legend. Hero takes a few days; Champion and Legend take weeks, mostly in bigger villages where quests pay more. Hover the village's name on the Steward's screen to see where your standing comes from.
 
 - **Villager Charters.** Right-click a Wandering Trader and he hands you a Charter (4 per visit). Use it on the ground and a grown-up villager with no job appears.
 - **Leads work on villagers.**
