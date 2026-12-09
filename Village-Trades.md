@@ -23,6 +23,7 @@ See [Villages and Raids](Villages-and-Raids).
 | 1 | Diorite | 16 for 1 Emerald |  |
 | 1 | Granite | 16 for 1 Emerald |  |
 | 1 | Cobbled deepslate | 16 for 1 Emerald |  |
+| 1 | Amethyst block | 2 for 1 Emerald |  |
 | 1 | Sandstone | 8 for 1 Emerald | more per Emerald in desert villages |
 | 2 | Stone bricks | 8 for 1 Emerald |  |
 | 2 | Deepslate | 16 for 1 Emerald |  |
@@ -65,7 +66,6 @@ See [Villages and Raids](Villages-and-Raids).
 | 3 | Chiseled stone bricks | 8 for 1 Emerald |  |
 | 3 | Calcite | 8 for 1 Emerald |  |
 | 3 | Dripstone block | 8 for 1 Emerald |  |
-| 3 | Amethyst block | 2 for 1 Emerald |  |
 | 3 | Calcite pillar | 8 for 1 Emerald |  |
 | 3 | Polished calcite | 8 for 1 Emerald |  |
 | 3 | Polished calcite bricks | 8 for 1 Emerald |  |

@@ -12,7 +12,7 @@ The little changes we always added to our servers with data packs are now built 
 - **The Ender Dragon drops an Elytra and its egg** every time it's killed, so everyone can get one.
 - **Leaves fall fast** once you cut down the tree.
 - **Tools work on more blocks:** pickaxes on glass, glowstone, sea lanterns and heads; axes on beds, candles and cactus; hoes on carpet; shovels on cake.
-- **One person sleeping skips the night,** and chat says who went to bed.
+- **Sleeping doesn't skip the night any more** (it used to: one person sleeping was enough). Beds still set where you respawn. The day is longer to make up for it: see [Day and Night](Day-and-Night).
 - **Player heads:** killing another player drops their head, signed with who did it.
 - **Every recipe is unlocked** in the recipe book.
 - **The stonecutter strips logs** (and turns wood back into logs).

@@ -21,7 +21,8 @@ We're changing horses as little as possible:
 - **No more bad horses.** Every horse, donkey and mule is at least **faster than sprinting** and can **jump 3 blocks**. The best possible horse is the same as in vanilla.
 - **Wild horses** are about 11 blocks a second on average (vanilla's average is under 10).
 - **Donkeys and mules** start at the bottom (still faster than sprinting, 3-block jump), but you can breed them all the way up to the same top speed as horses.
-- **Breeding is easier.** Plain **carrots and apples** work, not just golden ones, and foals vary more, so a great foal turns up sooner.
+- **Breeding is easier.** Plain **carrots and apples** work, not just golden ones. A foal takes after its **better** parent, give or take a little, so about half your foals beat your best horse and you can breed your way to the top.
+- **A saddled horse stays where you left it.** Hop off to look around and it won't wander away (or run off if something hits it). Take the saddle off and it roams again, so horses in a pen still move about.
 - **See how fast your horse is.** While you ride, the number above your bar shows the horse's top speed in blocks a second.
 - **No more getting stuck in trees.** A horse you're riding goes straight through leaves.
 

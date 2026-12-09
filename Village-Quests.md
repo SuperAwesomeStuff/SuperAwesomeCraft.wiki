@@ -10,8 +10,9 @@ Every quest a Village can offer, when it starts appearing, how much it asks for 
 - **Anyone can work on any quest.** Up to 6 quests can be in progress at once.
 - **Pay:** half of a quest's Emeralds are paid as you contribute (handing items in, kills, breeding). The other half is a bonus when the quest is finished, split by how much each person did. Your standing with the Village goes up by the same number.
 - **Reroll:** don't like a quest? Anyone can swap any quest on the board for a new one for **2 Emeralds**. If people already worked on it, they keep what they were paid, but the finished-quest bonus is lost. A rerolled quest doesn't count toward the next level.
-- **Visits** count once per person. The first player to stand in the place finishes the quest.
-- **Kills near the Village** count within 64 blocks of its bell. Outpost quests name an outpost, and kills within 48 blocks of it count.
+- **Visits** count once per person. The first player to stand in the place finishes the quest. The board only offers a visit if there's such a place within about 1,500 blocks of the bell (400 in the Nether), and the quest says roughly where ("About 700 blocks north-east of the bell"). For places in the Overworld, the Steward gives you a free map to it (an Abandoned Camp Map for the camp quest).
+- **Kills** of zombies, skeletons and spiders count anywhere. **Hunt monsters at night** counts monsters anywhere on the surface at night. Outpost quests name an outpost, and kills within 48 blocks of it count.
+- **Riding and fishing quests** count blocks ridden and fish caught. **Recently finished quests wait their turn:** the last 8 kinds finished aren't offered again straight away.
 - **Server owners can change every number on this page** in `config/superawesomecraft/villages.json` (see [Playing the Test Build](Playing-the-Test-Build)). This page shows the defaults.
 
 ## Bigger villages ask for more
@@ -44,9 +45,13 @@ A quest starts appearing at its own level and keeps appearing at every level aft
 | Bake Bread | Crafting | 6 for 3 | 9 for 5 | 12 for 6 | 15 for 8 | 18 for 9 |
 | Cook Steak | Crafting | 6 for 3 | 9 for 5 | 12 for 6 | 15 for 8 | 18 for 9 |
 | Make Beds | Crafting | 2 for 3 | 3 for 5 | 4 for 6 | 5 for 8 | 6 for 9 |
-| Kill Zombies near the Village | Combat, near the Village | 5 for 3 | 8 for 5 | 10 for 6 | 13 for 8 | 15 for 9 |
-| Kill Skeletons near the Village | Combat, near the Village | 4 for 3 | 6 for 5 | 8 for 6 | 10 for 8 | 12 for 9 |
-| Kill Spiders near the Village | Combat, near the Village | 4 for 3 | 6 for 5 | 8 for 6 | 10 for 8 | 12 for 9 |
+| Kill Zombies | Combat | 5 for 3 | 8 for 5 | 10 for 6 | 13 for 8 | 15 for 9 |
+| Kill Skeletons | Combat | 4 for 3 | 6 for 5 | 8 for 6 | 10 for 8 | 12 for 9 |
+| Kill Spiders | Combat | 4 for 3 | 6 for 5 | 8 for 6 | 10 for 8 | 12 for 9 |
+| Make Composters | Crafting | 2 for 3 | 3 for 5 | 4 for 6 | 5 for 8 | 6 for 9 |
+| Catch fish | Gathering | 5 for 4 | 8 for 6 | 10 for 8 | 13 for 10 | 15 for 12 |
+| Tame an animal | Animals | 4 Emeralds | 4 Emeralds | 4 Emeralds | 4 Emeralds | 4 Emeralds |
+| Visit an abandoned camp | Exploration | 4 Emeralds | 4 Emeralds | 4 Emeralds | 4 Emeralds | 4 Emeralds |
 | Visit a forest | Exploration | 3 Emeralds | 3 Emeralds | 3 Emeralds | 3 Emeralds | 3 Emeralds |
 | Visit a taiga | Exploration | 3 Emeralds | 3 Emeralds | 3 Emeralds | 3 Emeralds | 3 Emeralds |
 | Visit a river | Exploration | 3 Emeralds | 3 Emeralds | 3 Emeralds | 3 Emeralds | 3 Emeralds |
@@ -99,6 +104,14 @@ A quest starts appearing at its own level and keeps appearing at every level aft
 | Breed Horses | Animals | 2 for 6 | 3 for 9 | 4 for 12 | 5 for 15 |
 | Breed Rabbits | Animals | 3 for 5 | 5 for 8 | 6 for 10 | 8 for 13 |
 | Breed Goats | Animals | 2 for 5 | 3 for 8 | 4 for 10 | 5 for 13 |
+| Hunt monsters at night | Combat, on the surface at night | 12 for 6 | 18 for 9 | 24 for 12 | 30 for 15 |
+| Kill Squid | Combat | 5 for 5 | 8 for 8 | 10 for 10 | 13 for 13 |
+| Cure a Zombie Villager | Combat | 8 Emeralds | 8 Emeralds | 8 Emeralds | 8 Emeralds |
+| Ride a horse | Animals | 500 for 4 | 750 for 6 | 1000 for 8 | 1250 for 10 |
+| Bring Pottery Sherds | Gathering | 2 for 6 | 3 for 9 | 4 for 12 | 5 for 15 |
+| Bring a Goat Horn | Gathering | 6 Emeralds | 6 Emeralds | 6 Emeralds | 6 Emeralds |
+| Bring Honeycomb | Gathering | 6 for 5 | 9 for 8 | 12 for 10 | 15 for 13 |
+| Make Copper Chests | Crafting | 2 for 4 | 3 for 6 | 4 for 8 | 5 for 10 |
 
 ## Level 3: The Nether
 
@@ -125,6 +138,17 @@ A quest starts appearing at its own level and keeps appearing at every level aft
 | Visit a woodland mansion | Exploration | 20 Emeralds | 20 Emeralds | 20 Emeralds |
 | Visit an ocean monument | Exploration | 15 Emeralds | 15 Emeralds | 15 Emeralds |
 | Visit trial chambers | Exploration | 12 Emeralds | 12 Emeralds | 12 Emeralds |
+| Bring Trial Keys | Gathering | 3 for 8 | 5 for 13 | 6 for 16 |
+| Bring Breeze Rods | Gathering | 4 for 8 | 6 for 12 | 8 for 16 |
+| Bring Echo Shards | Gathering | 2 for 10 | 3 for 15 | 4 for 20 |
+| Bring Turtle Scutes | Gathering | 2 for 6 | 3 for 9 | 4 for 12 |
+| Bring a Heart of the Sea | Gathering | 10 Emeralds | 10 Emeralds | 10 Emeralds |
+| Make Soul Lanterns (counts toward level 4) | Crafting | 4 for 6 | 6 for 9 | 8 for 12 |
+| Bring Gilded Blackstone (counts toward level 4) | Gathering | 2 for 8 | 3 for 12 | 4 for 16 |
+| Kill Hoglins (counts toward level 4) | Combat | 5 for 8 | 8 for 13 | 10 for 16 |
+| Kill Magma Cubes (counts toward level 4) | Combat | 5 for 8 | 8 for 13 | 10 for 16 |
+| Ride a Strider (counts toward level 4) | Animals | 100 for 6 | 150 for 9 | 200 for 12 |
+| Visit a Nether fossil (counts toward level 4) | Exploration | 6 Emeralds | 6 Emeralds | 6 Emeralds |
 
 ## Level 4: Getting ready for the End
 
@@ -149,5 +173,7 @@ A quest starts appearing at its own level and keeps appearing at every level aft
 | Bring Chorus Flowers | Gathering | 6 for 10 |
 | Make Popped Chorus Fruit | Crafting | 16 for 8 |
 | Kill Shulkers | Combat | 6 for 12 |
+| Bring Shulker Shells | Gathering | 4 for 12 |
+| Bring Dragon's Breath | Gathering | 3 for 12 |
 | Visit an End city | Exploration | 20 Emeralds |
 | Visit the End's outer islands | Exploration | 12 Emeralds |

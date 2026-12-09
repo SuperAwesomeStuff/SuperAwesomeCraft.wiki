@@ -15,13 +15,13 @@ The test build has every part of villages:
 - **Villagers trade at their village's level.** Villagers outside a village only sell level 1 trades.
 - **Villagers don't level up from trading,** and **prices don't change:** trading a lot doesn't make things dearer, and curing villagers and gossip no longer give discounts. **Hero of the Village works like vanilla:** win a raid and the village's prices drop for 40 minutes, and villagers throw you gifts.
 - **Steward and Builder wait for you.** While you're in their menu they come over and stand still, looking at you, like a villager you're trading with. All village messages show in chat.
-- **Quests.** Talk to the Steward: his screen looks like a villager's trade screen, and his trades are the quests. To hand something in, pick the quest and take the Emeralds, like doing a trade. Kills, breeding and visits count wherever you are, for any village **you've been to in the last week**. Each kill, animal or trip counts **once**, for the nearest of those villages that wants it, so one cow can't finish the same quest for five villages. Exploring quests are visits: just go stand in the place (another village's quest for the same place needs another trip). Animal quests count the animals you breed. Kill quests near a village or an outpost only count there. Every quest is listed on [Village Quests](Village-Quests).
+- **Quests.** Talk to the Steward: his screen looks like a villager's trade screen, and his trades are the quests. To hand something in, pick the quest and take the Emeralds, like doing a trade. Kills, breeding and visits count wherever you are, for any village **you've been to in the last week**. Each kill, animal or trip counts **once**, for the nearest of those villages that wants it, so one cow can't finish the same quest for five villages. Exploring quests are visits: just go stand in the place (another village's quest for the same place needs another trip). Animal quests count the animals you breed. Kill quests near a village or an outpost only count there. Zombie, skeleton and spider quests count anywhere, and the **night quest** counts monsters you kill outside at night. **Visit quests only come up if there's such a place nearby**, and the quest tells you roughly where ("About 700 blocks north-east of the bell"). Pick the quest and the Steward gives you a free map to it. For the abandoned camp quest it's an Abandoned Camp Map, and the camp's chests have maps to more places. A village also remembers what you just finished and offers something else for a while. Every quest is listed on [Village Quests](Village-Quests).
 
 - **Levelling up.** The bar under the Steward's name shows how close the village is to the next level (hover it for the checklist). When it's ready, his first trade turns from a red X to a bell: take the bell to start the level-up. Raiders notice and attack: win the raid and the village goes up a level. Lose and nothing is lost; try again.
 
 - **Discounts for helping.** Quests, winning raids, and spending time in the village and fighting off mobs near it give you standing there. More standing means better prices: 10% as a Friend, 20% as Trusted, 30% as a Hero, 40% as a Champion and 50% as a Legend. Hero takes a few days; Champion and Legend take weeks, mostly in bigger villages where quests pay more. Hover the village's name on the Steward's screen to see where your standing comes from.
 
-- **Villager Charters.** Right-click a Wandering Trader and he hands you a Charter (4 per visit). Use it on the ground and a grown-up villager with no job appears.
+- **Villager Charters.** The Wandering Trader's first trade is a free Charter (4 per visit). Use it on the ground and a grown-up villager with no job appears.
 - **Leads work on villagers.**
 - **Crowding.** Villagers whose beds are crammed together (or who have no bed) charge more. Spread the beds out and prices drop straight away. A crowded villager shakes his head and grumbles when you go to trade, and a chat message says why.
 
@@ -69,7 +69,7 @@ The bell still rings and warns about raiders like normal. A village can have mor
 
 ## Getting villagers
 
-- **Villager Charters.** The Wandering Trader gives away 4 Charters every visit: right-click him and he hands you one. Each one spawns a grown-up villager with no job, so you can start a village anywhere, even before you have any Emeralds.
+- **Villager Charters.** The Wandering Trader gives away 4 Charters every visit: they're the free trade at the top of his list. Each one spawns a grown-up villager with no job, so you can start a village anywhere, even before you have any Emeralds.
 - **Leads work on villagers,** so moving them is easy.
 
 ## Levelling up a village

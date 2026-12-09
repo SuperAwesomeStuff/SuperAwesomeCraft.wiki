@@ -7,8 +7,9 @@ How to play it: [Playing the Test Build](Playing-the-Test-Build).
 ## Gear ([Gear and Comfort](Gear-and-Comfort))
 
 - **No XP.** No XP bar or orbs, and nothing costs levels.
-- **Gear never breaks.** At 0 durability it stops working until you fix it in the crafting grid with its own material (half per item). No Mending.
-- **Enchanting with slots.** Every item has a few slots set by its material; each enchantment takes one slot and costs one material, more for each level. A dozen new enchantments. **Bookshelves** around the table unlock the better levels. Costs: [Enchanting Recipes](Enchanting-Recipes).
+- **Gear never breaks.** At 0 durability it stops working (you'll hear it and see it go red) until you fix it in the crafting grid with its own material (half per item) or a spare of the same tool. No Mending.
+- **Enchanting with slots.** Every item has a few slots set by its material; each enchantment takes one slot and costs one material, more for each level. A dozen new enchantments. **Bookshelves** around the table unlock the better levels; first levels work on a bare table. Costs: [Enchanting Recipes](Enchanting-Recipes).
+- **Shields** fully block arrows and explosions but only half of a hit up close, unless you **parry** it by raising the shield just in time.
 - **Potions stack** to 16. The brewing stand works like vanilla.
 
 ## Villages ([Villages and Raids](Villages-and-Raids))
@@ -17,10 +18,14 @@ How to play it: [Playing the Test Build](Playing-the-Test-Build).
 
 ## Getting around ([Getting Around](Getting-Around))
 
-- **Horses:** every horse beats sprinting and jumps 3 blocks, easier breeding with carrots and apples, the top speed shows while you ride, and ridden horses go through leaves.
+- **Horses:** every horse beats sprinting and jumps 3 blocks, easier breeding with carrots and apples (foals take after the better parent), the top speed shows while you ride, ridden horses go through leaves, and a saddled horse stays where you leave it.
 - **Minecarts:** fast new physics for normal carts, copper "classic" carts with the old physics, and copper powered rails.
 - **Armored Elytra:** combine an Elytra and a chestplate at the anvil.
 - **Locator bar** shows players' faces.
+
+## Day and night ([Day and Night](Day-and-Night))
+
+- **The day is half again as long** (15 minutes), the night is the same, and **sleeping doesn't skip the night**.
 
 ## Teleportation ([Teleportation](Teleportation))
 
@@ -37,4 +42,4 @@ How to play it: [Playing the Test Build](Playing-the-Test-Build).
 ## Small tweaks ([Small Tweaks](Small-Tweaks))
 
 - **Loot chests are per player**, End Ship Elytra too. Sneak to break one.
-- Endermen don't take blocks, ghast fireballs don't break blocks, concrete and mud in cauldrons, two Shulker shells, the dragon drops an Elytra and its egg, fast leaf decay, tools work on more blocks, one person sleeping skips the night, player and mob heads, every recipe unlocked, and the stonecutter strips logs.
+- Endermen don't take blocks, ghast fireballs don't break blocks, concrete and mud in cauldrons, two Shulker shells, the dragon drops an Elytra and its egg, fast leaf decay, tools work on more blocks, player and mob heads, every recipe unlocked, and the stonecutter strips logs.

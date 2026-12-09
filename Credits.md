@@ -29,7 +29,8 @@ We borrowed ideas from these, but didn't copy any of their code.
 - **Vanilla Tweaks' Graves**: how graves work (only you can open them, and your things go back in their slots).
 - **Litematica**: how the Builder's ghost building looks.
 - **MineColonies** and **TekTopia**: the Builder and ready-made buildings.
-- **Terraria**: shops that get better as you progress, and ideas for later on like extra hearts.
+- **Terraria**: shops that get better as you progress, the longer day (15 minutes of day, about 9 of night), and ideas for later on like extra hearts.
+- **Stardew Valley**: its help-wanted board only asks for things you can reach, which is why village visit quests only point at places nearby.
 - **Matcha Flavoured**: the Wandering Trader's free Villager Charters.
 - **The Bottom Dweller's** modpack reviews: rules we try to follow, like "slower isn't harder".
 - **Super Awesome Villagers**, our own data pack from last time: fixed villager prices.

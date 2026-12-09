@@ -21,11 +21,11 @@ Example: Sharpness V costs 16 + 32 + 48 + 64 + 80 = 240 Amethyst Shards, plus 8 
 | --- | --- |
 | Redstone | Efficiency, Quick Charge |
 | Copper Ingots | Unbreaking |
-| Iron Ingots | Protection, Felling, Magnetism, Bulwark |
+| Iron Ingots | Protection, Magnetism, Bulwark |
 | Lapis Lazuli | Fortune, Looting, Luck of the Sea |
 | Emeralds | Bane of Illagers |
 | Amethyst Shards | Sharpness, Power |
-| Flint | Piercing |
+| Flint | Piercing, Felling |
 | String | Lure, Multishot |
 | Gold Ingots | Density |
 | Bone Meal | Harvesting |

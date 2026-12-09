@@ -14,6 +14,7 @@
   - [Village Trades](Village-Trades)
   - [Village Quests](Village-Quests)
 - [Getting Around](Getting-Around)
+- [Day and Night](Day-and-Night)
 - [Beacons](Beacons)
 - [Teleportation](Teleportation)
 - [Death and Graves](Death-and-Graves)
