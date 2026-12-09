@@ -9,13 +9,14 @@ Super Awesome Craft wouldn't exist without other people's mods, data packs and g
 These are copied or adapted into the mod, with their permission (their licence or terms).
 
 - **[Vanilla Tweaks](https://vanillatweaks.net/)**: most of the [Small Tweaks](Small-Tweaks) come from its data packs, and so do the mob heads.
+- **[Minecraft Heads](https://minecraft-heads.com/)**: the Frostbite's head.
 - **[Armored Elytra](https://github.com/DorkixAzIgazi/armored-elytra)** by DorkixAzIgazi: how the [Armored Elytra](Getting-Around#armored-elytra) looks, and taking it apart at the grindstone.
 - **[Leaf Me Alone](https://github.com/NordAct/Leaf-Me-Alone)** by NordAct: horses going through leaves.
+- **[Lootr](https://github.com/noobanidus/lootr)** by noobanidus: everyone getting their own loot chests. It came with the modpack until Minecraft 26.4; now the mod does the same thing itself.
 
 ## In the modpack
 
 - **[Fabric](https://fabricmc.net/)**, which the mod runs on.
-- **[Lootr](https://modrinth.com/mod/lootr)**, which gives everyone their own loot chests.
 
 ## Where ideas came from
 

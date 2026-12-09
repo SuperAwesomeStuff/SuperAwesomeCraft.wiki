@@ -59,7 +59,7 @@ Enchanting is how you **shape your gear to how you play**. It's built on what we
 - **New enchantments**, each doing something no old one does:
   - **Excavating** digs 3×3 (a bit slower, unless you're fast enough to mine instantly anyway) and **Felling** chops a whole tree (crouch to break just one block).
   - **Reach** on chestplates (place and break blocks further away; doesn't help in fights), **Magnetism** (what you mine or kill goes straight into your inventory), **Smelting** (sand comes out as glass), **Harvesting** (your hoe works 3×3: it mines hay, leaves and moss 3×3, tills 3×3, and right-clicking ripe crops harvests and replants the 3×3), **Step Assist** (walk up blocks).
-  - **Beheading** (a better chance of mob heads, for every mob that has one), **Bane of Illagers**, **Frost Aspect** (slows instead of burns), **Rebounding** (armour that knocks attackers away) and **Bulwark** (shields: less knockback, and a chance to disarm whoever you block).
+  - **Beheading** (a better chance of mob heads, for every mob that has one), **Bane of Illagers**, **Frost Aspect** (freezes instead of burns, like powder snow: slower and slower, then it hurts, and it hurts Blazes and Magma Cubes most), **Rebounding** (armour that knocks attackers away) and **Bulwark** (shields: less knockback, and a chance to disarm whoever you block).
 - **Old names where it's the same thing.** Breach, the mace's armour piercing, can go on swords and axes too.
 
 Enchanting went through several designs before this one. See [Retired Enchanting Designs](Retired-Enchanting-Designs) for what we tried.

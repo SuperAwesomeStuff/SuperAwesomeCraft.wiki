@@ -21,4 +21,4 @@
 | **Potion of Teleportation** | Takes you to a friend or home. See [Teleportation](Teleportation). |
 | **Villager Charter** | Given out by the Wandering Trader. Use it to spawn a villager with no job. |
 | **Grave** | Where your items go when you die. Never despawns. See [Death and Graves](Death-and-Graves). |
-| **Per-player loot** | Loot chests that roll separately for each player (the Lootr mod). |
+| **Per-player loot** | Loot chests that roll separately for each player, so nobody arrives to an empty chest. |

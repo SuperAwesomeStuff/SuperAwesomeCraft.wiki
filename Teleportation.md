@@ -7,7 +7,7 @@ Instead of /home, /spawn and /tp, there's one potion: the **Potion of Teleportat
 ## Getting one
 
 - **Brew it:** an Awkward Potion and an **Ender Pearl**.
-- **Find it:** structure chests sometimes have a stack of 3 to 5, on top of their normal loot (and with Lootr, everyone gets their own).
+- **Find it:** structure chests sometimes have a stack of 3 to 5, on top of their normal loot (and everyone gets their own).
 - Like every potion, it stacks up to 16.
 
 ## Using it
