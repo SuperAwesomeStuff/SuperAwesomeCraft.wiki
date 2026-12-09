@@ -42,4 +42,4 @@ How to play it: [Playing the Test Build](Playing-the-Test-Build).
 ## Small tweaks ([Small Tweaks](Small-Tweaks))
 
 - **Loot chests are per player**, End Ship Elytra too. Sneak to break one.
-- Endermen don't take blocks, ghast fireballs don't break blocks, concrete and mud in cauldrons, two Shulker shells, the dragon drops an Elytra and its egg, fast leaf decay, tools work on more blocks, player and mob heads, every recipe unlocked, and the stonecutter strips logs.
+- Endermen don't take blocks, ghast fireballs don't break blocks, concrete and mud in cauldrons, two Shulker shells, the dragon drops an Elytra and its egg, fast leaf decay, tools work on more blocks, no Phantoms, player and mob heads, every recipe unlocked, and the stonecutter strips logs.

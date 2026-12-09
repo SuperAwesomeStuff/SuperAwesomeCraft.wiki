@@ -13,6 +13,7 @@ The little changes we always added to our servers with data packs are now built 
 - **Leaves fall fast** once you cut down the tree.
 - **Tools work on more blocks:** pickaxes on glass, glowstone, sea lanterns and heads; axes on beds, candles and cactus; hoes on carpet; shovels on cake.
 - **Sleeping doesn't skip the night any more** (it used to: one person sleeping was enough). Beds still set where you respawn. The day is longer to make up for it: see [Day and Night](Day-and-Night).
+- **No Phantoms.** They're turned off, since you can't sleep the night away any more. A server can turn them back on with the `spawn_phantoms` game rule.
 - **Player heads:** killing another player drops their head, signed with who did it.
 - **Every recipe is unlocked** in the recipe book.
 - **The stonecutter strips logs** (and turns wood back into logs).
