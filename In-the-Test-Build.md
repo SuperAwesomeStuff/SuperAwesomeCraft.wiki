@@ -1,6 +1,6 @@
 # In the Test Build
 
-**Status:** In the build (test build 0.7.0). Everything on this page is in the mod right now. Things we haven't built yet are on [Coming Later](Coming-Later), and things we tried and dropped are on [Retired Designs](Retired-Designs).
+**Status:** In the build (test build 0.9.1). Everything on this page is in the mod right now. Things we haven't built yet are on [Coming Later](Coming-Later), and things we tried and dropped are on [Retired Designs](Retired-Designs).
 
 How to play it: [Playing the Test Build](Playing-the-Test-Build).
 
