@@ -27,4 +27,4 @@ The sidebar is split the same way: **In the test build now**, **Not built yet** 
 
 ## Where things stand
 
-Everything on the Season 1 wishlist is built. **Everything the mod changes right now is on one page: [In the Test Build](In-the-Test-Build).** What's not built yet is on [Coming Later](Coming-Later).
+Everything planned for Season 1 is built. **Everything the mod changes right now is on one page: [In the Test Build](In-the-Test-Build).** What's not built yet is on [Coming Later](Coming-Later).

@@ -25,11 +25,9 @@
 - [Eras](Eras)
 - [Exploring and Loot](Exploring-and-Loot)
 - [Open Questions](Open-Questions)
-- [Season 1 Wishlist](Season-1-Wishlist)
 
 **Retired**
 - [Retired Designs](Retired-Designs)
-- [Retired Enchanting Designs](Retired-Enchanting-Designs)
 
 **Reference**
 - [Glossary](Glossary)

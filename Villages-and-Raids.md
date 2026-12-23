@@ -4,34 +4,6 @@
 
 Not built yet: [Coming Later](Coming-Later). Tried and dropped: [Retired Designs](Retired-Designs).
 
-## What's built so far
-
-The test build has every part of villages:
-
-- **You can craft bells**, and a villager with no job near a bell becomes its **Steward**. He wears a blue robe and hat trimmed with gold, so he's easy to spot.
-- **The first Steward to take a bell starts a village,** and the bell gets that village's name.
-- **Moving the bell moves the village,** and the bell can't be lost to lava, fire, explosions or the void. Craft it with paper to end the village.
-- **Talk to the Steward** to see the village's level and what the next level needs.
-- **Villagers trade at their village's level.** Villagers outside a village only sell level 1 trades.
-- **Villagers don't level up from trading,** and **prices don't change:** trading a lot doesn't make things dearer, and curing villagers and gossip no longer give discounts. **Hero of the Village works like vanilla:** win a raid and the village's prices drop for 40 minutes, and villagers throw you gifts.
-- **Steward and Builder wait for you.** While you're in their menu they come over and stand still, looking at you, like a villager you're trading with. All village messages show in chat.
-- **Quests.** Talk to the Steward: his screen looks like a villager's trade screen, and his trades are the quests. To hand something in, pick the quest and take the Emeralds, like doing a trade. Kills, breeding and visits count wherever you are, for any village **you've been to in the last week**. Each kill, animal or trip counts **once**, for the nearest of those villages that wants it, so one cow can't finish the same quest for five villages. Exploring quests are visits: just go stand in the place (another village's quest for the same place needs another trip). Animal quests count the animals you breed. Kill quests near a village or an outpost only count there. Zombie, skeleton and spider quests count anywhere, and the **night quest** counts monsters you kill outside at night. **Visit quests only come up if there's such a place nearby**, and the quest tells you roughly where ("About 700 blocks north-east of the bell"). Pick the quest and the Steward gives you a free map to it. For the abandoned camp quest it's an Abandoned Camp Map, and the camp's chests have maps to more places. A village also remembers what you just finished and offers something else for a while. Every quest is listed on [Village Quests](Village-Quests).
-
-- **Levelling up.** The bar under the Steward's name shows how close the village is to the next level (hover it for the checklist). When it's ready, his first trade turns from a red X to a bell: take the bell to start the level-up. Raiders notice and attack: win the raid and the village goes up a level. Lose and nothing is lost; try again.
-
-- **Discounts for helping.** Quests, winning raids, and spending time in the village and fighting off mobs near it give you standing there. More standing means better prices: 10% as a Friend, 20% as Trusted, 30% as a Hero, 40% as a Champion and 50% as a Legend. Hero takes a few days; Champion and Legend take weeks, mostly in bigger villages where quests pay more. Hover the village's name on the Steward's screen to see where your standing comes from.
-
-- **Villager Charters.** The Wandering Trader's first trade is a free Charter (4 per visit). Use it on the ground and a grown-up villager with no job appears.
-- **Leads work on villagers.**
-- **Crowding.** Villagers whose beds are crammed together (or who have no bed) charge more. Spread the beds out and prices drop straight away. A crowded villager shakes his head and grumbles when you go to trade, and a chat message says why.
-
-- **The new trades.** Every villager of a job sells the same things, with more unlocking as the village levels up: lots of building blocks, tools and armor, Nether blocks and diamond gear at level 4, and late-game things like froglights, sponges and firework rockets at level 5. See [Village Trades](Village-Trades) for the full lists.
-- **Selling to villagers.** Farmers, Butchers, Fishermen, Shepherds and Clerics buy farmed and hunted stuff, up to a daily amount per village that resets every Minecraft day, 20 minutes of play. Pick one of their buy trades and the bar under their name shows how much more the village wants today.
-- **The Engineer,** a new villager who sells redstone. His job block is the Crafter.
-
-- **The Builder.** Craft a **Builder's Bench** (2 paper on top, a brick and a crafting table below) and a villager with no job will take it. Then use **blueprints** to tell him what to build and where, or to copy your own builds. See below.
-- **Stewards first.** A village with no Steward gets one before its other jobs: a villager heading for a workstation takes a free bell instead.
-
 ## The basics
 
 - **Normal villages get an upgrade.** Every village counts, and you can start your own anywhere.
@@ -47,8 +19,8 @@ The test build has every part of villages:
 
 **The Steward** is a villager whose job block is the **bell**. He's who you talk to for:
 
-- quests,
-- levelling the village up,
+- quests (they look like a villager's trades),
+- levelling the village up (the first trade: take the bell when it's ready),
 - seeing how the village is doing and how much you've helped.
 
 ![The Steward's screen: his trades are the quests, the first one starts the level-up, and the bar shows how close the next level is](images/steward.png)
@@ -63,7 +35,9 @@ The test build has every part of villages:
 
 **You can craft bells** from 5 gold ingots and a stick, so you can start a village anywhere.
 
-The bell still rings and warns about raiders like normal. A village can have more than one Steward.
+The bell still rings and warns about raiders like normal. A village can have more than one Steward, and a village with none gets one before its other jobs.
+
+**Stewards and Builders wait for you.** While you're in their menu they come over and stand still. Village messages show in chat.
 
 **Until a Steward claims a bell,** a village's villagers only sell their level 1 trades, and there are no quests. Normal villages already have a bell, so a Steward usually turns up on his own.
 
@@ -98,7 +72,7 @@ Then you start the level-up and **raiders notice the village is doing well**.
 | 4 | 16 | 25, including 6 Nether quests | normal |
 | 5 | 24 | 35, including 6 End quests | normal |
 
-**Most normal villages start at level 1.** About 1 in 5 is already big enough for level 2, so you just finish a few quests and win the raid.
+**Most normal villages start at level 1.** About 1 in 4 is already big enough for level 2, so you just finish a few quests and win the raid.
 
 ## Buildings
 
@@ -106,7 +80,7 @@ Then you start the level-up and **raiders notice the village is doing well**.
 
 **Villagers don't like sleeping crammed together.** If a villager's bed has more than 3 other beds within about 6 blocks, he gets grumpy and his prices go up (up to 50% more). It goes by where the beds are, so sleeping through the night never catches villagers on their way to bed, and spreading the beds out fixes it straight away. A villager with no bed is grumpy too. Shutting villagers in tiny cells away from their beds doesn't work either, because a villager who can't reach his bed soon gives it up. Normal village houses never cause this; a wall of beds does.
 
-**Don't like building?** Hire a **Builder villager**, and tell him what to build with a **blueprint** (paper and blue dye).
+**Don't like building?** Craft a **Builder's Bench** (2 paper on top, a brick and a crafting table below) for a villager with no job, and tell him what to build with a **blueprint** (paper and blue dye).
 
 1. **Pick a building:** put the blueprint in the Builder's Bench, pick a building (tabs on top for each village type), and take the drawn blueprint out.
 2. **Place it:** right-click a block. A ghost shows where it goes, door facing you.
@@ -147,7 +121,10 @@ The ghost looks like a Litematica schematic: see-through blocks with a blue film
 - **Quests match how far along you are.** Level 1 quests are things you could do while passing through in your first few hours. Level 2 expects some mining and maybe a small farm. Level 3 is getting ready for the Nether and exploring it, level 4 getting ready for the End, and level 5 is for after the dragon. From level 3 there are always 1 or 2 Nether or End quests on the board, never more, and when the next level needs them at least one is the kind it needs.
 - **Bigger villages ask for more.** Early quests keep showing up, but ask for more (and pay more) the bigger the village gets.
 - **Every quest, with its amount and pay at each level, is on the [Village Quests](Village-Quests) page.**
-- **Fighting quests point you at a place,** like "Kill Pillagers at X, Z" (near the outpost there). One outpost only ever has one quest, so clearing it once never pays twice.
+- **Most fighting quests count anywhere.** The night quest counts monsters you kill outside at night. Outpost quests name a place, like "Kill Pillagers at X, Z", and one outpost only ever has one quest, so clearing it once never pays twice.
+- **Exploring quests are visits:** just go and stand in the place. They only come up if there's one nearby, and the quest tells you roughly where ("About 700 blocks north-east of the bell"). Pick it and the Steward gives you a free map, if it's in the Overworld.
+- **Kills, breeding and visits count wherever you are,** for any village you've been to in the last week. Each one counts once, for the nearest village that wants it, so one cow can't finish the same quest for five villages.
+- **A village remembers what you just finished** and offers something else for a while.
 - **Quests never run out.** Once anyone has started a quest, it stays until it's done.
 - **Hand in what you already have.** Stuff you gathered earlier counts.
 
@@ -159,7 +136,7 @@ The ghost looks like a Litematica schematic: see-through blocks with a blue film
 
 **Helping gets you discounts.** The more you help a village, the more **standing** you have there, and the better its trades get for you: up to 50% better prices as a Legend. On things sold by the stack you get more for the same Emerald (16 Cobblestone becomes 23 for a Hero and 32 for a Legend); single items like tools cost fewer Emeralds.
 
-- **What gives standing:** quests, helping win raids and handing items to the village.
+- **What gives standing:** quests and helping win raids.
 - **Hanging around and fighting off mobs at night count a little too,** up to a small daily amount, so AFKing or a mob farm won't get you far.
 - **The Steward always shows where your standing came from** and how big your discount is: hover the village's name on his screen.
 - **Newcomers catch up fast.** Hero (30%) takes a few days of helping, not the whole Season. Champion and Legend take weeks and add the last 20%.
@@ -168,7 +145,7 @@ The ghost looks like a Litematica schematic: see-through blocks with a blue film
 
 **Selling to villagers.** Villagers buy farmed and hunted stuff (crops, meat, fish, wool, mob drops), but never ores or diamonds.
 
-- **Each village wants a set amount of each thing per day.** Pick a buy trade and the bar under the villager's name shows how much the village has bought today and how much more it wants. Past that, it pays almost nothing until the next day (every 20 minutes of play).
+- **Each village wants a set amount of each thing per day.** Pick a buy trade and the bar under the villager's name shows how much the village has bought today and how much more it wants. Past that, it pays almost nothing until the next day (every 25 minutes of play).
 
 ![A Farmer's trades: the bar shows the village wants 24 more Wheat today](images/trade-demand.png)
 
@@ -176,7 +153,9 @@ The ghost looks like a Litematica schematic: see-through blocks with a blue film
 
 - **Lots of building blocks,** cheap, from level 1.
 - **Better trades at each level.** Most villagers get something new at every level, and when a village levels up it tells you how many new trades it unlocked.
-- **Each level matches how far along you are.** Level 1 has food, copper gear, a bucket and bulk blocks for anyone passing through. Level 2 has iron gear, base blocks, saplings and colours (concrete, stained glass and terracotta). Level 3 has obsidian, gold armor for piglins, an anvil, and cave and farm blocks. Level 4 has Nether blocks, diamond gear, Ender Chests, golden apples and blue ice. Level 5 has End blocks, froglights, sponges, firework rockets, armor trims and other late-game things. The Engineer sells redstone. Full lists: [Village Trades](Village-Trades).
-- **Fixed prices.** Prices never change from curing villagers or gossip. Your standing discount and Hero of the Village (as in vanilla) are the only things that make them cheaper, and crowding is the only thing that makes them pricier.
+- **Each level matches how far along you are.** Level 1 has food, copper gear, a bucket and bulk blocks for anyone passing through. Level 2 has iron gear, base blocks, saplings and colours (concrete, stained glass and terracotta). Level 3 has obsidian, gold armor for piglins, an anvil, and cave and farm blocks. Level 4 has Nether blocks, diamond gear, Ender Chests, golden apples and blue ice. Level 5 has End blocks, froglights, sponges, firework rockets, armor trims and other late-game things. The **Engineer**, a new villager whose job block is the Crafter, sells redstone. Full lists: [Village Trades](Village-Trades).
+- **Fixed prices.** Trading a lot, curing villagers and gossip never change them, and villagers don't level up from trading. Villagers outside a village only sell level 1 trades.
+- **Hero of the Village works like vanilla:** win a raid and prices drop for 40 minutes, and villagers throw you gifts.
+- **What moves a price:** your standing discount and Hero of the Village are the only things that make them cheaper, and crowding is the only thing that makes them pricier.
 - **Enchanted books:** librarians only sell books for comfort enchantments (like Efficiency or Silk Touch), never combat or loot ones.
 - **Never sold:** things that make you stronger, like blaze rods, wither skeleton skulls, shulker shells, netherite and combat enchanted books.

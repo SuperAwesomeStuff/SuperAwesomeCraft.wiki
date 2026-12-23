@@ -7,7 +7,6 @@
 | **Final fight** | The last fight of a Stronghold, in an arena built into the dungeon. |
 | **Shared progress** | Progress you can see and touch: once anyone clears a Stronghold, its portal is there for everyone. Nothing unlocks invisibly. |
 | **Comfort** | Quality-of-life gear and tools. Cheap and early. See [Gear and Comfort](Gear-and-Comfort). |
-| **Augment** | A part you'd slot into gear for raw stats like speed or protection. Retired: see [Retired Designs](Retired-Designs). |
 | **Slot** | Room on an item for one enchantment, at any level. Better materials have more. |
 | **Power** | Combat gear and extra hearts. Earned through Eras. |
 | **Village** | A normal Minecraft village, either one that spawned or one players started, that can level up. Its bell is what makes it that village. See [Villages and Raids](Villages-and-Raids). |

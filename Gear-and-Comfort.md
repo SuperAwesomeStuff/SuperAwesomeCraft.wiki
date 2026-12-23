@@ -43,7 +43,7 @@ Enchanting is how you **shape your gear to how you play**. It's built on what we
   | Material | Slots |
   | --- | --- |
   | Wood, stone, gold, leather | 1 |
-  | Copper, iron, chainmail, bow, crossbow, shield, fishing rod | 2 |
+  | Copper, iron, chainmail, bow, crossbow, shield, fishing rod, turtle shell | 2 |
   | Diamond, trident, mace | 3 |
   | Netherite | 4 |
 
@@ -63,8 +63,7 @@ Enchanting is how you **shape your gear to how you play**. It's built on what we
   - **Beheading** (a better chance of mob heads, for every mob that has one), **Bane of Illagers**, **Frost Aspect** (freezes instead of burns, like powder snow: slower and slower, then it hurts, and it hurts Blazes and Magma Cubes most), **Rebounding** (armour that knocks attackers away) and **Bulwark** (shields: less knockback, more time to parry, and every parry disarms the attacker for 5 seconds). See [Shields](#shields).
 - **Old names where it's the same thing.** Breach, the mace's armour piercing, can go on swords and axes too.
 
-Enchanting went through several designs before this one. See [Retired Enchanting Designs](Retired-Enchanting-Designs) for what we tried.
-
+Enchanting went through several designs before this one. See [Retired Designs](Retired-Designs#old-enchanting-designs) for what we tried.
 
 ### Picking an enchantment
 

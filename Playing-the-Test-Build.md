@@ -26,7 +26,7 @@ When a new build comes out, import the new `.mrpack` the same way.
 
 ## Settings files
 
-The mod's settings are in `config/superawesomecraft/`, one file per system: `enchanting.json`, `villages.json`, `graves.json`, `beacons.json`, `minecarts.json` and `playtest-log.json`. Each one appears the first time the server (or a singleplayer world) starts. Edit it and run `/reload` (or restart); delete it to get the defaults back.
+The mod's settings are in `config/superawesomecraft/`, one file per system: `enchanting.json`, `villages.json`, `graves.json`, `beacons.json`, `minecarts.json`, `day-and-night.json` and `playtest-log.json`. Each one appears the first time the server (or a singleplayer world) starts. Edit it and run `/reload` (or restart); delete it to get the defaults back.
 
 **Updating to a new build:** your files are kept, so you keep any changes you made. If a new build changes a setting, its release notes say which file and what to do. If they don't mention settings, nothing changed and you can leave your files alone.
 
