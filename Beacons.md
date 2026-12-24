@@ -44,7 +44,7 @@ There's **no limit** on levels. Haste X? If you've got the blocks.
 
 - No more paying an ingot or gem. Changing a beacon's effects is free.
 - The screen shows every effect. **Left-click** to add a level, **right-click** to take one off. The level shows in the corner of the icon.
-- The bottom of the screen shows the beacon's power, what you've spent and its range.
+- The bottom of the screen shows how much of the beacon's power is left, and its range.
 - Anyone can change any beacon, like in vanilla.
 
 The beam, stained glass colours and the recipe stay the same.

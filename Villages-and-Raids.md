@@ -110,7 +110,7 @@ The ghost looks like a Litematica schematic: see-through blocks with a blue film
 ![Handing in a quest: pick it and take the Emeralds, like a trade](images/steward-hand-in.png)
 
 - **Handing in works like a trade.** Pick the quest, your items go in the slot, and taking the Emeralds hands them in.
-- **Reroll** a quest by shift-clicking it twice.
+- **Reroll** a quest with the round-arrow button next to the Emeralds. Click it twice.
 
 - **No setup:** anyone can work on any quest, with no signing up or inviting friends.
 - **Everyone gets paid** for what they put in. Two people working on the same quest are teaming up, not competing.

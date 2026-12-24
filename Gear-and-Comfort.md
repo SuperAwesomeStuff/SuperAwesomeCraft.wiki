@@ -32,12 +32,12 @@ Tools, weapons and armor **wear out but never break**. At zero they just stop wo
 
 ## Enchanting
 
-![The enchanting table: pick an enchantment, then put its materials or a book in the slots](images/enchanting.png)
+![The enchanting table: every enchantment in a list, with what it costs](images/enchanting.png)
 
 Enchanting is how you **shape your gear to how you play**. It's built on what went wrong last time: everyone maxed out in a few hours, everyone ended up with the same gear, and you could just buy it all from Villagers.
 
 - **It starts early.** The enchanting table is the normal recipe with amethyst blocks instead of obsidian and lapis instead of diamonds.
-- **Everything happens at the table.** Put your item in, pick an enchantment from the list, put its materials in the two slots, and press Enchant. No random rolls.
+- **Everything happens at the table.** Put your item in, pick an enchantment from the list, and press Enchant. Its materials move from your inventory into the three slots by themselves, and anything you're missing shows up faded. No random rolls.
 - **Every enchantment takes one slot**, whatever its level. Better materials have more slots:
 
   | Material | Slots |
