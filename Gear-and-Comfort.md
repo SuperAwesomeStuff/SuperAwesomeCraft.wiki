@@ -60,7 +60,7 @@ Enchanting is how you **shape your gear to how you play**. It's built on what we
 - **New enchantments**, each doing something no old one does:
   - **Excavating** digs 3×3 (a bit slower, unless you're fast enough to mine instantly anyway) and **Felling** chops a whole tree (crouch to break just one block). Felling only works on real trees with leaves on them, so it won't knock down a log house.
   - **Reach** on chestplates (place and break blocks further away; doesn't help in fights), **Magnetism** (what you mine or kill goes straight into your inventory), **Smelting** (sand comes out as glass), **Harvesting** (your hoe works 3×3: it mines hay, leaves and moss 3×3, tills 3×3, and right-clicking ripe crops harvests and replants the 3×3), **Step Assist** (walk up blocks).
-  - **Beheading** (a better chance of mob heads, for every mob that has one), **Bane of Illagers**, **Frost Aspect** (freezes instead of burns, like powder snow: slower and slower, then it hurts, and it hurts Blazes and Magma Cubes most), **Rebounding** (armour that knocks attackers away) and **Bulwark** (shields: less knockback, more time to parry, and every parry disarms the attacker for 5 seconds). See [Shields](#shields).
+  - **Beheading** (a better chance of mob heads, for every mob that has one), **Bane of Illagers**, **Frost Aspect** (freezes instead of burns, like powder snow: slower and slower, then it hurts, and it hurts Blazes and Magma Cubes most), **Rebounding** (armour that knocks attackers away) and **Bulwark** (shields: less knockback, and when you block a mob's hit there's a chance its hits do nothing for 5 seconds).
 - **Old names where it's the same thing.** Breach, the mace's armour piercing, can go on swords and axes too.
 
 Enchanting went through several designs before this one. See [Retired Designs](Retired-Designs#old-enchanting-designs) for what we tried.
@@ -83,13 +83,3 @@ Bookshelves around the table matter again (from 0.7.0). Each bookshelf adds powe
 ## Potions
 
 - **Identical potions stack up to 16** (drinkable, splash and lingering). The brewing stand works exactly like vanilla.
-
-## Shields
-
-Shields work a bit differently, so holding right-click isn't the answer to everything.
-
-- **Arrows, other projectiles and explosions** are still blocked completely.
-- **A hit from a mob or player up close is only half blocked**, unless you **parry** it.
-- **To parry,** raise your shield just as the hit comes: within about a third of a second of the shield going up. A parry blocks the whole hit and knocks the attacker back with a clang. Too early and you only block half.
-- **Bulwark** gives you a bit more time to parry, and every parry with it disarms the attacker for 5 seconds.
-- Axes still knock your shield down, like vanilla.

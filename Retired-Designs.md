@@ -27,6 +27,10 @@ A glider between horses and Elytra. Dropped in December 2026: horses and fast mi
 
 A faster gold rail and a special "travel cart". Replaced by giving every normal minecart the fast new physics.
 
+## Shield parries (dropped)
+
+Shields used to block only half of a hit up close, unless you raised yours just before it landed (a **parry**). The timing was mostly guesswork, and it was hard to notice you'd been hurt. We also tried a shield that got tired and could shove mobs away. Neither felt good, so shields work like vanilla again.
+
 ## Earlier Shulker boxes (dropped)
 
 Getting Shulker boxes around the Nether. Dropped in December 2026: Shulker boxes stay in the End, but every Shulker drops two shells instead (see [Small Tweaks](Small-Tweaks)).

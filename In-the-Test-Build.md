@@ -9,7 +9,6 @@ How to play it: [Playing the Test Build](Playing-the-Test-Build).
 - **No XP.** No XP bar or orbs, and nothing costs levels.
 - **Gear never breaks.** At 0 durability it stops working (you'll hear it and see it go red) until you fix it in the crafting grid with its own material (half per item) or a spare of the same tool. No Mending.
 - **Enchanting with slots.** Every item has a few slots set by its material; each enchantment takes one slot and costs one material, more for each level. A dozen new enchantments. **Bookshelves** around the table unlock the better levels; first levels work on a bare table. Costs: [Enchanting Recipes](Enchanting-Recipes).
-- **Shields** fully block arrows and explosions but only half of a hit up close, unless you **parry** it by raising the shield just in time.
 - **Potions stack** to 16. The brewing stand works like vanilla.
 
 ## Villages ([Villages and Raids](Villages-and-Raids))
