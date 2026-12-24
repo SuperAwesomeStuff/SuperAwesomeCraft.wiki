@@ -42,10 +42,10 @@ Enchanting is how you **shape your gear to how you play**. It's built on what we
 
   | Material | Slots |
   | --- | --- |
-  | Wood, stone, gold, leather | 1 |
+  | Wood, stone, leather | 1 |
   | Copper, iron, chainmail, bow, crossbow, shield, fishing rod, turtle shell | 2 |
   | Diamond, trident, mace | 3 |
-  | Netherite | 4 |
+  | Gold, Netherite | 4 |
 
   A diamond pick fits Efficiency, Unbreaking, and then your choice: Silk Touch, Fortune or 3×3 digging?
 - **Each enchantment has one material, and each level costs more** ([full list](Enchanting-Recipes)). Level I is 16, level II is 32, level III is 48, and so on (redstone for Efficiency, amethyst for Sharpness, lapis for Fortune, copper for Unbreaking). A few rare ones cost 4 per level instead (blaze rods for Fire Aspect, TNT for 3×3 digging).
