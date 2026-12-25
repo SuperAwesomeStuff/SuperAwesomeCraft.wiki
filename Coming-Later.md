@@ -9,16 +9,13 @@
 - **Storage** (Decided, not built): backpacks that grow as you progress, and quick-dump and sort buttons.
 - **The big questions** are on [Open Questions](Open-Questions).
 
-## The Nether Stronghold's other half
+## More for the Nether Stronghold
 
-The fort is in the build (see [Nether Stronghold](Nether-Stronghold)), but its portal doesn't work yet. What comes next:
+The fort, the arena and the fight are in the build (see [Nether Stronghold](Nether-Stronghold)). What could come next:
 
-- **The fight is on the Nether side** (Decided), in one arena at 0, 0, like the Dragon's in the End. Every fort's portal leads there.
-- **Crying obsidian portals** (Decided) are their own kind and always go to that arena. Normal portals work like vanilla and never lead to a crying obsidian one.
-- **The piglin horde** (Leaning): two waves of angry piglins, then the **piglin necromancer** comes and raises the ones you killed. Gold armour won't calm them.
-- **Soul fire** (Decided) keeps piglins away, and nothing that dies near it can be raised. So lighting up the arena is a real job for anyone who'd rather not fight.
-- **Soul flint and steel** (Decided) lights normal Nether portals. Normal flint and steel won't any more. You need something from the Nether to make one, so somebody has to go through a fort first.
-- **Eye of Nether** (Leaning): like an Eye of Ender, but it points to the nearest fort.
+- **Fighting him again** (Decided): a ritual will bring him back, like respawning the Ender Dragon. We haven't worked out how yet.
+- **A harder version of him** (Idea), with almost nothing left but bones.
+- **What the other forts are for** (Still to decide), once he's been beaten.
 
 ## Gear
 

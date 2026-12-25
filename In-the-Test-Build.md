@@ -24,7 +24,10 @@ How to play it: [Playing the Test Build](Playing-the-Test-Build).
 
 ## The Nether Stronghold ([Nether Stronghold](Nether-Stronghold))
 
-- **New since 0.10.0, so it arrives with the next build.** A buried four-floor fort to explore, one of them within 500 blocks of 0, 0. New worlds only. Its portal doesn't work yet.
+- **New since 0.10.0, so it arrives with the next build.** A buried four-floor fort to explore, one of them within 500 blocks of 0, 0. New worlds only.
+- **Its portal leads to a boss fight** against the piglin necromancer, in an arena in the Nether.
+- **Normal flint and steel no longer lights Nether portals.** You need a soul flint and steel, which you get for beating him.
+- **Eye of Nether** (an Ender Pearl and a Gold Ingot) points to the nearest fort.
 
 ## Day and night ([Day and Night](Day-and-Night))
 

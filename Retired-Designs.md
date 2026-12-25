@@ -43,6 +43,10 @@ Dungeon walls you couldn't dig through, sealed doors, and no building or telepor
 
 We tried a fort around one huge shaft, forts laid out in rings or in one long line, and a second style with a keep on a lava lake. You could skip the shaft with a water bucket, and the rest looked worse than the one we kept. Its hallways did make it into the [Nether Stronghold](Nether-Stronghold).
 
+## Soul fire against the necromancer (dropped)
+
+The Nether arena was going to have big cold braziers. Lighting them would have stopped the piglin necromancer from raising the dead nearby. They got in the way and blocked stairs, and piglins stay away from soul fire, so they never came close enough for it to matter. Now you break his shield by killing his worshippers (see [Coming Later](Coming-Later)).
+
 ## Old enchanting designs
 
 Enchanting went through four designs before the slot system. First came three candidates, written side by side so we could compare them. Parts of them were merged into the library design, which was then replaced by slots.

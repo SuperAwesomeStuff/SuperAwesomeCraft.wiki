@@ -78,6 +78,7 @@ To learn how the new systems get played, a server running the mod keeps a log in
 - when you breed a horse, donkey or mule, and how good the foal is
 - when you drink a Potion of Teleportation, and where it took you
 - when you place a beacon, change its effects, or its pyramid's power changes
+- when you beat the piglin necromancer
 - when you die and leave a grave, and when you collect or mine it (and how long it took)
 - which graves are still waiting to be picked up when the server stops
 
