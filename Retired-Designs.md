@@ -35,6 +35,14 @@ Shields used to block only half of a hit up close, unless you raised yours just 
 
 Getting Shulker boxes around the Nether. Dropped in December 2026: Shulker boxes stay in the End, but every Shulker drops two shells instead (see [Small Tweaks](Small-Tweaks)).
 
+## Dungeons you can't cheese (dropped)
+
+Dungeon walls you couldn't dig through, sealed doors, and no building or teleporting in fights. Dropped in December 2026: it's still Minecraft, and the Dragon fight has none of that.
+
+## Other Nether Strongholds (dropped)
+
+We tried a fort around one huge shaft, forts laid out in rings or in one long line, and a second style with a keep on a lava lake. You could skip the shaft with a water bucket, and the rest looked worse than the one we kept. Its hallways did make it into the [Nether Stronghold](Nether-Stronghold).
+
 ## Old enchanting designs
 
 Enchanting went through four designs before the slot system. First came three candidates, written side by side so we could compare them. Parts of them were merged into the library design, which was then replaced by slots.

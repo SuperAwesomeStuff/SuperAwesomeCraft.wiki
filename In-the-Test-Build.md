@@ -22,6 +22,10 @@ How to play it: [Playing the Test Build](Playing-the-Test-Build).
 - **Armored Elytra:** combine an Elytra and a chestplate at the anvil.
 - **Locator bar** shows players' faces.
 
+## The Nether Stronghold ([Nether Stronghold](Nether-Stronghold))
+
+- **New since 0.10.0, so it arrives with the next build.** A buried four-floor fort to explore, one of them within 500 blocks of 0, 0. New worlds only. Its portal doesn't work yet.
+
 ## Day and night ([Day and Night](Day-and-Night))
 
 - **The day is half again as long** (15 minutes), the night is the same, and **sleeping doesn't skip the night**.

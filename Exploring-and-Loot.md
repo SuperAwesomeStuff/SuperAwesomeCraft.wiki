@@ -1,6 +1,6 @@
 # Exploring and Loot
 
-**Status:** Planned, not built yet. (Per-player loot chests are already in: see [Small Tweaks](Small-Tweaks).)
+**Status:** Planned, not built yet. (Already in: per-player loot chests, see [Small Tweaks](Small-Tweaks), and the first new structure, the [Nether Stronghold](Nether-Stronghold).)
 
 ## The world
 

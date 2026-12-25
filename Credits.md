@@ -32,6 +32,9 @@ We borrowed ideas from these, but didn't copy any of their code.
 - **Terraria**: shops that get better as you progress, the longer day (15 minutes of day, about 9 of night), and ideas for later on like extra hearts.
 - **Stardew Valley**: its help-wanted board only asks for things you can reach, which is why village visit quests only point at places nearby.
 - **Matcha Flavoured**: the Wandering Trader's free Villager Charters.
+- **YUNG's Better Strongholds**: how the [Nether Stronghold](Nether-Stronghold) sprawls.
+- **Horace's** video *How to Make EASY Spikes in Minecraft!*: the shape of the spikes above it.
+- **Sandia National Laboratories**: a real 1993 report on how to warn people away from nuclear waste for 10,000 years, which is where the warnings above it come from.
 - **The Bottom Dweller's** modpack reviews: rules we try to follow, like "slower isn't harder".
 - **Super Awesome Villagers**, our own data pack from last time: fixed villager prices.
 

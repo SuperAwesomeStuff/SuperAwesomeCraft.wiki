@@ -5,7 +5,7 @@ These are the big things we haven't figured out. **This is where your input matt
 ## The game
 
 1. **What's the theme?** What story or setting gives the [Eras](Eras) a reason to exist?
-2. **What should the dungeons be like?** What makes a fight fun for you? What makes one annoying?
+2. **What should the dungeons be like?** The first one is the [Nether Stronghold](Nether-Stronghold). What makes a fight fun for you? What makes one annoying?
 3. **What would keep you playing after week 2?** What made you stop on past servers?
 4. **What long-term projects do you want?** Big builds, collections, tunnels, giant storage systems. What would make them feel worth it?
 5. **How should villages grow?** What should each level need, and what quests would you actually do? See [Villages and Raids](Villages-and-Raids).

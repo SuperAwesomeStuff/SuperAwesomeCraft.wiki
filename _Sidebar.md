@@ -15,6 +15,7 @@
   - [Village Quests](Village-Quests)
 - [Getting Around](Getting-Around)
 - [Day and Night](Day-and-Night)
+- [Nether Stronghold](Nether-Stronghold)
 - [Beacons](Beacons)
 - [Teleportation](Teleportation)
 - [Death and Graves](Death-and-Graves)

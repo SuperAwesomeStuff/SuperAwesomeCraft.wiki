@@ -3,8 +3,8 @@
 | Term | Meaning |
 | --- | --- |
 | **Era** | A stage of the game with its own area, materials and gear. See [Eras](Eras). |
-| **Stronghold** | The dungeon at the end of an Era. Its final fight opens the first portal to the next dimension. |
-| **Final fight** | The last fight of a Stronghold, in an arena built into the dungeon. |
+| **Stronghold** | The dungeon at the end of an Era. Its final fight opens the next dimension. The first is the [Nether Stronghold](Nether-Stronghold). |
+| **Final fight** | The last fight of a Stronghold, in a place the game picks. |
 | **Shared progress** | Progress you can see and touch: once anyone clears a Stronghold, its portal is there for everyone. Nothing unlocks invisibly. |
 | **Comfort** | Quality-of-life gear and tools. Cheap and early. See [Gear and Comfort](Gear-and-Comfort). |
 | **Slot** | Room on an item for one enchantment, at any level. Better materials have more. |
