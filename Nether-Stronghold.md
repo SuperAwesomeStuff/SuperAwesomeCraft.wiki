@@ -1,6 +1,6 @@
 # Nether Stronghold
 
-**Status:** In the build, from the build after 0.10.0. This is now how you first get to the Nether: **normal flint and steel doesn't light Nether portals any more.**
+**Status:** In the build (new in 0.11.0). This is now how you first get to the Nether: **normal flint and steel doesn't light Nether portals any more.**
 
 ![Black stone spikes sticking out of a grassy field, warning people away from the fort below](images/nether-stronghold.png)
 
